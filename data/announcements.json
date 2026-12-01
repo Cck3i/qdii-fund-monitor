@@ -40,6 +40,50 @@
   "url": "https://fund.eastmoney.com/gonggao/161130,AN202612011832260186.html"
  },
  {
+  "date": "2026-12-02",
+  "title": "华宝纳斯达克精选股票型发起式证券投资基金(QDII)(A类份额)基金产品资料概要(更新)",
+  "code": "017436",
+  "tag": "合同/招募书更新",
+  "brief": "华宝纳斯达克精选股票型发起式基金(QDII)(A类份额)基金产品资料概要(更新)",
+  "facts": [
+   "A类"
+  ],
+  "fund": "华宝纳斯达克精选股票发起式(QDII)A",
+  "url": "https://fund.eastmoney.com/gonggao/017436,AN202612021832270836.html"
+ },
+ {
+  "date": "2026-12-02",
+  "title": "华宝纳斯达克精选股票型发起式证券投资基金(QDII)招募说明书(更新)",
+  "code": "017436",
+  "tag": "合同/招募书更新",
+  "brief": "华宝纳斯达克精选股票型发起式基金(QDII)招募说明书(更新)",
+  "facts": [],
+  "fund": "华宝纳斯达克精选股票发起式(QDII)A",
+  "url": "https://fund.eastmoney.com/gonggao/017436,AN202612021832270833.html"
+ },
+ {
+  "date": "2026-12-02",
+  "title": "华宝纳斯达克精选股票型发起式证券投资基金(QDII)(C类份额)基金产品资料概要(更新)",
+  "code": "017437",
+  "tag": "合同/招募书更新",
+  "brief": "华宝纳斯达克精选股票型发起式基金(QDII)(C类份额)基金产品资料概要(更新)",
+  "facts": [
+   "C类"
+  ],
+  "fund": "华宝纳斯达克精选股票发起式(QDII)C",
+  "url": "https://fund.eastmoney.com/gonggao/017437,AN202612021832270837.html"
+ },
+ {
+  "date": "2026-12-02",
+  "title": "华宝纳斯达克精选股票型发起式证券投资基金(QDII)招募说明书(更新)",
+  "code": "017437",
+  "tag": "合同/招募书更新",
+  "brief": "华宝纳斯达克精选股票型发起式基金(QDII)招募说明书(更新)",
+  "facts": [],
+  "fund": "华宝纳斯达克精选股票发起式(QDII)C",
+  "url": "https://fund.eastmoney.com/gonggao/017437,AN202612021832270833.html"
+ },
+ {
   "date": "2026-12-01",
   "title": "易方达纳斯达克100交易型开放式指数证券投资基金联接基金(LOF)二级市场交易价格溢价风险提示公告",
   "code": "003722",
@@ -158,45 +202,5 @@
   "facts": [],
   "fund": "广发纳斯达克100ETF联接人民币(QDII)C",
   "url": "https://fund.eastmoney.com/gonggao/006479,AN202611301832177458.html"
- },
- {
-  "date": "2026-11-30",
-  "title": "广发纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)(广发纳指100ETF联接(QDII)美元C)基金产品资料概要更新",
-  "code": "006480",
-  "tag": "合同/招募书更新",
-  "brief": "广发纳斯达克100ETF联接基金(QDII)(广发纳指100ETF联接(QDII)美元C)基金产品资料概要更新",
-  "facts": [],
-  "fund": "广发纳斯达克100ETF联接美元(QDII)C",
-  "url": "https://fund.eastmoney.com/gonggao/006480,AN202611301832178697.html"
- },
- {
-  "date": "2026-11-30",
-  "title": "广发纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)基金合同",
-  "code": "006480",
-  "tag": "合同/招募书更新",
-  "brief": "广发纳斯达克100ETF联接基金(QDII)基金合同",
-  "facts": [],
-  "fund": "广发纳斯达克100ETF联接美元(QDII)C",
-  "url": "https://fund.eastmoney.com/gonggao/006480,AN202611301832178160.html"
- },
- {
-  "date": "2026-11-30",
-  "title": "广发纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)托管协议",
-  "code": "006480",
-  "tag": "产品公告",
-  "brief": "广发纳斯达克100ETF联接基金(QDII)托管协议",
-  "facts": [],
-  "fund": "广发纳斯达克100ETF联接美元(QDII)C",
-  "url": "https://fund.eastmoney.com/gonggao/006480,AN202611301832177458.html"
- },
- {
-  "date": "2026-11-30",
-  "title": "建信纳斯达克100指数型证券投资基金(QDII)基金合同",
-  "code": "012751",
-  "tag": "合同/招募书更新",
-  "brief": "建信纳斯达克100指数基金(QDII)基金合同",
-  "facts": [],
-  "fund": "建信纳斯达克100指数(QDII)A美元现汇",
-  "url": "https://fund.eastmoney.com/gonggao/012751,AN202611301832180911.html"
  }
 ]
