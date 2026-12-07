@@ -1335,6 +1335,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-07",
+    "title": "华安基金管理有限公司基金产品风险等级划分规则和投资者风险承受能力说明",
+    "url": "https://fund.eastmoney.com/gonggao/014978,AN202612071832436312.html"
+   },
+   {
     "date": "2026-11-30",
     "title": "华安纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)更新的招募说明书(2026年第2号)",
     "url": "https://fund.eastmoney.com/gonggao/014978,AN202611301832177809.html"
@@ -1343,11 +1348,6 @@
     "date": "2026-11-30",
     "title": "华安纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)托管协议",
     "url": "https://fund.eastmoney.com/gonggao/014978,AN202611301832177614.html"
-   },
-   {
-    "date": "2026-11-30",
-    "title": "华安纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)基金合同",
-    "url": "https://fund.eastmoney.com/gonggao/014978,AN202611301832177572.html"
    }
   ],
   "changed": false
@@ -1419,15 +1419,15 @@
   },
   "holdings": [
    {
-    "code": "920157",
-    "name": "宇特光电",
+    "code": "920162",
+    "name": "莫森泰克",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
    },
    {
-    "code": "920162",
-    "name": "莫森泰克",
+    "code": "920157",
+    "name": "宇特光电",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
@@ -1445,6 +1445,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-04",
+    "title": "华夏基金管理有限公司关于暂停部分电子交易的服务提示",
+    "url": "https://fund.eastmoney.com/gonggao/015299,AN202612071832436481.html"
+   },
+   {
     "date": "2026-12-03",
     "title": "华夏基金管理有限公司关于旗下证券投资基金估值调整情况的公告",
     "url": "https://fund.eastmoney.com/gonggao/015299,AN202612031832319215.html"
@@ -1453,11 +1458,6 @@
     "date": "2026-11-27",
     "title": "华夏基金管理有限公司关于暂停部分电子交易的服务提示",
     "url": "https://fund.eastmoney.com/gonggao/015299,AN202611281832145305.html"
-   },
-   {
-    "date": "2026-11-21",
-    "title": "华夏基金管理有限公司关于旗下证券投资基金估值调整情况的公告",
-    "url": "https://fund.eastmoney.com/gonggao/015299,AN202611211831914967.html"
    }
   ],
   "changed": false
@@ -1555,6 +1555,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-04",
+    "title": "华夏基金管理有限公司关于暂停部分电子交易的服务提示",
+    "url": "https://fund.eastmoney.com/gonggao/015300,AN202612071832436481.html"
+   },
+   {
     "date": "2026-12-03",
     "title": "华夏基金管理有限公司关于旗下证券投资基金估值调整情况的公告",
     "url": "https://fund.eastmoney.com/gonggao/015300,AN202612031832319215.html"
@@ -1563,11 +1568,6 @@
     "date": "2026-11-27",
     "title": "华夏基金管理有限公司关于暂停部分电子交易的服务提示",
     "url": "https://fund.eastmoney.com/gonggao/015300,AN202611281832145305.html"
-   },
-   {
-    "date": "2026-11-21",
-    "title": "华夏基金管理有限公司关于旗下证券投资基金估值调整情况的公告",
-    "url": "https://fund.eastmoney.com/gonggao/015300,AN202611211831914967.html"
    }
   ],
   "changed": false
@@ -1639,15 +1639,15 @@
   },
   "holdings": [
    {
-    "code": "920162",
-    "name": "莫森泰克",
+    "code": "920157",
+    "name": "宇特光电",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
    },
    {
-    "code": "920157",
-    "name": "宇特光电",
+    "code": "920162",
+    "name": "莫森泰克",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
@@ -1665,6 +1665,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-04",
+    "title": "华夏基金管理有限公司关于暂停部分电子交易的服务提示",
+    "url": "https://fund.eastmoney.com/gonggao/015518,AN202612071832436481.html"
+   },
+   {
     "date": "2026-12-03",
     "title": "华夏基金管理有限公司关于旗下证券投资基金估值调整情况的公告",
     "url": "https://fund.eastmoney.com/gonggao/015518,AN202612031832319215.html"
@@ -1673,11 +1678,6 @@
     "date": "2026-11-27",
     "title": "华夏基金管理有限公司关于暂停部分电子交易的服务提示",
     "url": "https://fund.eastmoney.com/gonggao/015518,AN202611281832145305.html"
-   },
-   {
-    "date": "2026-11-21",
-    "title": "华夏基金管理有限公司关于旗下证券投资基金估值调整情况的公告",
-    "url": "https://fund.eastmoney.com/gonggao/015518,AN202611211831914967.html"
    }
   ],
   "changed": false
@@ -1759,6 +1759,11 @@
    "date": "2026-09-30"
   },
   "notices": [
+   {
+    "date": "2026-12-07",
+    "title": "博时纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)更新招募说明书",
+    "url": "https://fund.eastmoney.com/gonggao/016055,AN202612071832434230.html"
+   },
    {
     "date": "2026-12-05",
     "title": "博时基金管理有限公司关于旗下基金持有的长期停牌股票调整估值方法的公告",
@@ -1850,6 +1855,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-07",
+    "title": "博时纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)更新招募说明书",
+    "url": "https://fund.eastmoney.com/gonggao/016056,AN202612071832434230.html"
+   },
+   {
     "date": "2026-12-05",
     "title": "博时基金管理有限公司关于旗下基金持有的长期停牌股票调整估值方法的公告",
     "url": "https://fund.eastmoney.com/gonggao/016056,AN202612051832402949.html"
@@ -1940,6 +1950,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-07",
+    "title": "博时纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)更新招募说明书",
+    "url": "https://fund.eastmoney.com/gonggao/016057,AN202612071832434230.html"
+   },
+   {
     "date": "2026-12-05",
     "title": "博时基金管理有限公司关于旗下基金持有的长期停牌股票调整估值方法的公告",
     "url": "https://fund.eastmoney.com/gonggao/016057,AN202612051832402949.html"
@@ -2029,6 +2044,11 @@
    "date": "2026-09-30"
   },
   "notices": [
+   {
+    "date": "2026-12-07",
+    "title": "博时纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)更新招募说明书",
+    "url": "https://fund.eastmoney.com/gonggao/016058,AN202612071832434230.html"
+   },
    {
     "date": "2026-12-05",
     "title": "博时基金管理有限公司关于旗下基金持有的长期停牌股票调整估值方法的公告",
@@ -5110,7 +5130,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "",
+  "te": "1.82%",
   "feeTotal": "0.65%",
   "company": "宝盈基金",
   "manager": "蔡丹",
@@ -5271,7 +5291,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "",
+  "te": "1.82%",
   "feeTotal": "0.90%",
   "company": "宝盈基金",
   "manager": "蔡丹",
@@ -6378,6 +6398,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-07",
+    "title": "博时纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)更新招募说明书",
+    "url": "https://fund.eastmoney.com/gonggao/024237,AN202612071832434230.html"
+   },
+   {
     "date": "2026-12-05",
     "title": "博时基金管理有限公司关于旗下基金持有的长期停牌股票调整估值方法的公告",
     "url": "https://fund.eastmoney.com/gonggao/024237,AN202612051832402949.html"
@@ -6403,7 +6428,7 @@
   "te": "",
   "feeTotal": "0.45%",
   "company": "博时基金",
-  "manager": "--",
+  "manager": "万琼",
   "risk": "5",
   "estDate": "2026-12-07",
   "scale": null,
@@ -6468,19 +6493,19 @@
   },
   "notices": [
    {
+    "date": "2026-12-07",
+    "title": "博时纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)更新招募说明书",
+    "url": "https://fund.eastmoney.com/gonggao/030171,AN202612071832434230.html"
+   },
+   {
+    "date": "2026-12-07",
+    "title": "博时纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)(博时纳斯达克100ETF发起式联接(QDII)T人民币)基金产品资料概要",
+    "url": "https://fund.eastmoney.com/gonggao/030171,AN202612071832433992.html"
+   },
+   {
     "date": "2026-12-05",
     "title": "博时基金管理有限公司关于旗下基金持有的长期停牌股票调整估值方法的公告",
     "url": "https://fund.eastmoney.com/gonggao/030171,AN202612051832402949.html"
-   },
-   {
-    "date": "2026-12-05",
-    "title": "博时基金管理有限公司关于旗下基金所持停牌股票估值调整的公告",
-    "url": "https://fund.eastmoney.com/gonggao/030171,AN202612041832390162.html"
-   },
-   {
-    "date": "2026-12-04",
-    "title": "博时基金管理有限公司关于旗下部分基金增加T类基金份额开放日常申购、赎回、转换、定期定额投资业务公告",
-    "url": "https://fund.eastmoney.com/gonggao/030171,AN202612041832358969.html"
    }
   ],
   "changed": false
@@ -6590,7 +6615,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "",
+  "te": "1.74%",
   "feeTotal": "0.45%",
   "company": "汇添富基金",
   "manager": "乐无穹",
@@ -6685,7 +6710,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "",
+  "te": "0.98%",
   "feeTotal": "0.76%",
   "company": "华安基金",
   "manager": "倪斌",
@@ -6753,6 +6778,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-07",
+    "title": "华安基金管理有限公司基金产品风险等级划分规则和投资者风险承受能力说明",
+    "url": "https://fund.eastmoney.com/gonggao/030911,AN202612071832436312.html"
+   },
+   {
     "date": "2026-12-03",
     "title": "华安纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)(华安纳斯达克100ETF联接(QDII)T)基金产品资料概要",
     "url": "https://fund.eastmoney.com/gonggao/030911,AN202612031832322106.html"
@@ -6761,11 +6791,6 @@
     "date": "2026-11-30",
     "title": "华安纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)更新的招募说明书(2026年第2号)",
     "url": "https://fund.eastmoney.com/gonggao/030911,AN202611301832177809.html"
-   },
-   {
-    "date": "2026-11-30",
-    "title": "华安纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)托管协议",
-    "url": "https://fund.eastmoney.com/gonggao/030911,AN202611301832177614.html"
    }
   ],
   "changed": false
@@ -6970,7 +6995,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "",
+  "te": "2.26%",
   "feeTotal": "0.65%",
   "company": "万家基金",
   "manager": "杨坤,贺方舟",
@@ -7065,7 +7090,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "",
+  "te": "1.98%",
   "feeTotal": "0.65%",
   "company": "招商基金",
   "manager": "刘重杰",
@@ -7161,7 +7186,7 @@
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
   "te": "",
-  "feeTotal": "0.55%",
+  "feeTotal": "0.45%",
   "company": "南方基金",
   "manager": "张其思",
   "risk": "5",
@@ -7171,7 +7196,7 @@
   "shares": null,
   "mgrFee": "0.30%",
   "trustFee": "0.15%",
-  "salesFee": "0.10%",
+  "salesFee": "0.00%",
   "buyRate": "--",
   "rawBuyRate": "--",
   "sgzt": "--",
@@ -7228,6 +7253,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-07",
+    "title": "南方基金管理股份有限公司关于旗下部分基金T类基金份额开放日常申购、赎回等业务的公告",
+    "url": "https://fund.eastmoney.com/gonggao/032025,AN202612071832432259.html"
+   },
+   {
     "date": "2026-11-30",
     "title": "南方纳斯达克100指数发起式证券投资基金(QDII)(T类份额)基金产品资料概要",
     "url": "https://fund.eastmoney.com/gonggao/032025,AN202611301832169108.html"
@@ -7236,11 +7266,6 @@
     "date": "2026-11-30",
     "title": "南方纳斯达克100指数发起式证券投资基金(QDII)招募说明书(2026年11月更新)",
     "url": "https://fund.eastmoney.com/gonggao/032025,AN202611301832169106.html"
-   },
-   {
-    "date": "2026-11-30",
-    "title": "南方纳斯达克100指数发起式证券投资基金(QDII)托管协议",
-    "url": "https://fund.eastmoney.com/gonggao/032025,AN202611301832169105.html"
    }
   ],
   "changed": false
@@ -7255,7 +7280,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "",
+  "te": "1.67%",
   "feeTotal": "0.65%",
   "company": "华泰柏瑞基金",
   "manager": "李沐阳",
@@ -7418,6 +7443,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-07",
+    "title": "华安基金管理有限公司基金产品风险等级划分规则和投资者风险承受能力说明",
+    "url": "https://fund.eastmoney.com/gonggao/040046,AN202612071832436312.html"
+   },
+   {
     "date": "2026-11-30",
     "title": "华安纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)更新的招募说明书(2026年第2号)",
     "url": "https://fund.eastmoney.com/gonggao/040046,AN202611301832177809.html"
@@ -7426,11 +7456,6 @@
     "date": "2026-11-30",
     "title": "华安纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)托管协议",
     "url": "https://fund.eastmoney.com/gonggao/040046,AN202611301832177614.html"
-   },
-   {
-    "date": "2026-11-30",
-    "title": "华安纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)基金合同",
-    "url": "https://fund.eastmoney.com/gonggao/040046,AN202611301832177572.html"
    }
   ],
   "changed": false
@@ -7513,6 +7538,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-07",
+    "title": "华安基金管理有限公司基金产品风险等级划分规则和投资者风险承受能力说明",
+    "url": "https://fund.eastmoney.com/gonggao/040047,AN202612071832436312.html"
+   },
+   {
     "date": "2026-11-30",
     "title": "华安纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)更新的招募说明书(2026年第2号)",
     "url": "https://fund.eastmoney.com/gonggao/040047,AN202611301832177809.html"
@@ -7521,11 +7551,6 @@
     "date": "2026-11-30",
     "title": "华安纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)托管协议",
     "url": "https://fund.eastmoney.com/gonggao/040047,AN202611301832177614.html"
-   },
-   {
-    "date": "2026-11-30",
-    "title": "华安纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)基金合同",
-    "url": "https://fund.eastmoney.com/gonggao/040047,AN202611301832177572.html"
    }
   ],
   "changed": false
@@ -7608,6 +7633,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-07",
+    "title": "华安基金管理有限公司基金产品风险等级划分规则和投资者风险承受能力说明",
+    "url": "https://fund.eastmoney.com/gonggao/040048,AN202612071832436312.html"
+   },
+   {
     "date": "2026-11-30",
     "title": "华安纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)更新的招募说明书(2026年第2号)",
     "url": "https://fund.eastmoney.com/gonggao/040048,AN202611301832177809.html"
@@ -7616,11 +7646,6 @@
     "date": "2026-11-30",
     "title": "华安纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)托管协议",
     "url": "https://fund.eastmoney.com/gonggao/040048,AN202611301832177614.html"
-   },
-   {
-    "date": "2026-11-30",
-    "title": "华安纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)基金合同",
-    "url": "https://fund.eastmoney.com/gonggao/040048,AN202611301832177572.html"
    }
   ],
   "changed": false
@@ -8381,6 +8406,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-07",
+    "title": "博时标普500交易型开放式指数证券投资基金联接基金更新招募说明书",
+    "url": "https://fund.eastmoney.com/gonggao/006075,AN202612071832434123.html"
+   },
+   {
     "date": "2026-12-05",
     "title": "博时基金管理有限公司关于旗下基金持有的长期停牌股票调整估值方法的公告",
     "url": "https://fund.eastmoney.com/gonggao/006075,AN202612051832402949.html"
@@ -8657,15 +8687,15 @@
     "chgType": "不变"
    },
    {
-    "code": "ILMN",
-    "name": "Illumina Inc",
+    "code": "P",
+    "name": "Everpure Inc-A",
     "pct": 0.26,
     "chg": "0.26",
     "chgType": "新增"
    },
    {
-    "code": "P",
-    "name": "Everpure Inc-A",
+    "code": "ILMN",
+    "name": "Illumina Inc",
     "pct": 0.26,
     "chg": "0.26",
     "chgType": "新增"
@@ -9305,6 +9335,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-07",
+    "title": "博时标普500交易型开放式指数证券投资基金联接基金更新招募说明书",
+    "url": "https://fund.eastmoney.com/gonggao/013425,AN202612071832434123.html"
+   },
+   {
     "date": "2026-12-05",
     "title": "博时基金管理有限公司关于旗下基金持有的长期停牌股票调整估值方法的公告",
     "url": "https://fund.eastmoney.com/gonggao/013425,AN202612051832402949.html"
@@ -9394,6 +9429,11 @@
    "date": "2026-09-30"
   },
   "notices": [
+   {
+    "date": "2026-12-07",
+    "title": "博时标普500交易型开放式指数证券投资基金联接基金更新招募说明书",
+    "url": "https://fund.eastmoney.com/gonggao/013499,AN202612071832434123.html"
+   },
    {
     "date": "2026-12-05",
     "title": "博时基金管理有限公司关于旗下基金持有的长期停牌股票调整估值方法的公告",
@@ -11490,15 +11530,15 @@
   },
   "holdings": [
    {
-    "code": "920162",
-    "name": "莫森泰克",
+    "code": "920157",
+    "name": "宇特光电",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
    },
    {
-    "code": "920157",
-    "name": "宇特光电",
+    "code": "920162",
+    "name": "莫森泰克",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
@@ -11516,6 +11556,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-04",
+    "title": "华夏基金管理有限公司关于暂停部分电子交易的服务提示",
+    "url": "https://fund.eastmoney.com/gonggao/018064,AN202612071832436481.html"
+   },
+   {
     "date": "2026-12-03",
     "title": "华夏基金管理有限公司关于旗下证券投资基金估值调整情况的公告",
     "url": "https://fund.eastmoney.com/gonggao/018064,AN202612031832319215.html"
@@ -11524,11 +11569,6 @@
     "date": "2026-11-27",
     "title": "华夏基金管理有限公司关于暂停部分电子交易的服务提示",
     "url": "https://fund.eastmoney.com/gonggao/018064,AN202611281832145305.html"
-   },
-   {
-    "date": "2026-11-21",
-    "title": "华夏基金管理有限公司关于旗下证券投资基金估值调整情况的公告",
-    "url": "https://fund.eastmoney.com/gonggao/018064,AN202611211831914967.html"
    }
   ],
   "changed": false
@@ -11626,6 +11666,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-04",
+    "title": "华夏基金管理有限公司关于暂停部分电子交易的服务提示",
+    "url": "https://fund.eastmoney.com/gonggao/018065,AN202612071832436481.html"
+   },
+   {
     "date": "2026-12-03",
     "title": "华夏基金管理有限公司关于旗下证券投资基金估值调整情况的公告",
     "url": "https://fund.eastmoney.com/gonggao/018065,AN202612031832319215.html"
@@ -11634,11 +11679,6 @@
     "date": "2026-11-27",
     "title": "华夏基金管理有限公司关于暂停部分电子交易的服务提示",
     "url": "https://fund.eastmoney.com/gonggao/018065,AN202611281832145305.html"
-   },
-   {
-    "date": "2026-11-21",
-    "title": "华夏基金管理有限公司关于旗下证券投资基金估值调整情况的公告",
-    "url": "https://fund.eastmoney.com/gonggao/018065,AN202611211831914967.html"
    }
   ],
   "changed": false
@@ -11710,15 +11750,15 @@
   },
   "holdings": [
    {
-    "code": "920157",
-    "name": "宇特光电",
+    "code": "920162",
+    "name": "莫森泰克",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
    },
    {
-    "code": "920162",
-    "name": "莫森泰克",
+    "code": "920157",
+    "name": "宇特光电",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
@@ -11736,6 +11776,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-04",
+    "title": "华夏基金管理有限公司关于暂停部分电子交易的服务提示",
+    "url": "https://fund.eastmoney.com/gonggao/018066,AN202612071832436481.html"
+   },
+   {
     "date": "2026-12-03",
     "title": "华夏基金管理有限公司关于旗下证券投资基金估值调整情况的公告",
     "url": "https://fund.eastmoney.com/gonggao/018066,AN202612031832319215.html"
@@ -11744,11 +11789,6 @@
     "date": "2026-11-27",
     "title": "华夏基金管理有限公司关于暂停部分电子交易的服务提示",
     "url": "https://fund.eastmoney.com/gonggao/018066,AN202611281832145305.html"
-   },
-   {
-    "date": "2026-11-21",
-    "title": "华夏基金管理有限公司关于旗下证券投资基金估值调整情况的公告",
-    "url": "https://fund.eastmoney.com/gonggao/018066,AN202611211831914967.html"
    }
   ],
   "changed": false
@@ -11830,6 +11870,11 @@
    "date": "2026-09-30"
   },
   "notices": [
+   {
+    "date": "2026-12-07",
+    "title": "博时标普500交易型开放式指数证券投资基金联接基金更新招募说明书",
+    "url": "https://fund.eastmoney.com/gonggao/018738,AN202612071832434123.html"
+   },
    {
     "date": "2026-12-05",
     "title": "博时基金管理有限公司关于旗下基金持有的长期停牌股票调整估值方法的公告",
@@ -12270,7 +12315,7 @@
   "catName": "纳斯达克生物科技",
   "indexName": "纳斯达克生物科技指数",
   "indexCode": "NBI",
-  "te": "",
+  "te": "2.03%",
   "feeTotal": "0.45%",
   "company": "汇添富基金",
   "manager": "乐无穹",
@@ -12558,7 +12603,7 @@
   "te": "",
   "feeTotal": "0.56%",
   "company": "博时基金",
-  "manager": "--",
+  "manager": "万琼",
   "risk": "5",
   "estDate": "2026-12-07",
   "scale": null,
@@ -12623,19 +12668,19 @@
   },
   "notices": [
    {
+    "date": "2026-12-07",
+    "title": "博时标普500交易型开放式指数证券投资基金联接基金更新招募说明书",
+    "url": "https://fund.eastmoney.com/gonggao/031837,AN202612071832434123.html"
+   },
+   {
+    "date": "2026-12-07",
+    "title": "博时标普500交易型开放式指数证券投资基金联接基金(博时标普500ETF联接T(人民币))基金产品资料概要",
+    "url": "https://fund.eastmoney.com/gonggao/031837,AN202612071832434011.html"
+   },
+   {
     "date": "2026-12-05",
     "title": "博时基金管理有限公司关于旗下基金持有的长期停牌股票调整估值方法的公告",
     "url": "https://fund.eastmoney.com/gonggao/031837,AN202612051832402949.html"
-   },
-   {
-    "date": "2026-12-05",
-    "title": "博时基金管理有限公司关于旗下基金所持停牌股票估值调整的公告",
-    "url": "https://fund.eastmoney.com/gonggao/031837,AN202612041832390162.html"
-   },
-   {
-    "date": "2026-12-04",
-    "title": "博时基金管理有限公司关于旗下部分基金增加T类基金份额开放日常申购、赎回、转换、定期定额投资业务公告",
-    "url": "https://fund.eastmoney.com/gonggao/031837,AN202612041832358969.html"
    }
   ],
   "changed": false
@@ -12813,6 +12858,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-07",
+    "title": "博时标普500交易型开放式指数证券投资基金联接基金更新招募说明书",
+    "url": "https://fund.eastmoney.com/gonggao/050025,AN202612071832434123.html"
+   },
+   {
     "date": "2026-12-05",
     "title": "博时基金管理有限公司关于旗下基金持有的长期停牌股票调整估值方法的公告",
     "url": "https://fund.eastmoney.com/gonggao/050025,AN202612051832402949.html"
@@ -12934,15 +12984,15 @@
     "chgType": "新增"
    },
    {
-    "code": "CDNS",
-    "name": "铿腾电子",
+    "code": "MTD",
+    "name": "梅特勒-托利多",
     "pct": 0.23,
     "chg": "0.23",
     "chgType": "新增"
    },
    {
-    "code": "MTD",
-    "name": "梅特勒-托利多",
+    "code": "CDNS",
+    "name": "铿腾电子",
     "pct": 0.23,
     "chg": "0.23",
     "chgType": "新增"
