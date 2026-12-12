@@ -7545,7 +7545,23 @@
    "net": "78.527",
    "date": "2026-09-30"
   },
-  "notices": [],
+  "notices": [
+   {
+    "date": "2026-12-07",
+    "title": "华安基金管理有限公司基金产品风险等级划分规则和投资者风险承受能力说明",
+    "url": "https://fund.eastmoney.com/gonggao/040047,AN202612071832436312.html"
+   },
+   {
+    "date": "2026-11-30",
+    "title": "华安纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)更新的招募说明书(2026年第2号)",
+    "url": "https://fund.eastmoney.com/gonggao/040047,AN202611301832177809.html"
+   },
+   {
+    "date": "2026-11-30",
+    "title": "华安纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)托管协议",
+    "url": "https://fund.eastmoney.com/gonggao/040047,AN202611301832177614.html"
+   }
+  ],
   "changed": false
  },
  {
@@ -8710,15 +8726,15 @@
     "chgType": "新增"
    },
    {
-    "code": "AMD",
-    "name": "超威半导体",
+    "code": "CDNS",
+    "name": "铿腾电子",
     "pct": 0.23,
     "chg": "0.23",
     "chgType": "新增"
    },
    {
-    "code": "CDNS",
-    "name": "铿腾电子",
+    "code": "AMD",
+    "name": "超威半导体",
     "pct": 0.23,
     "chg": "0.23",
     "chgType": "新增"
@@ -9188,13 +9204,6 @@
     "chgType": "新增"
    },
    {
-    "code": "CDNS",
-    "name": "铿腾电子",
-    "pct": 0.23,
-    "chg": "0.23",
-    "chgType": "新增"
-   },
-   {
     "code": "AMD",
     "name": "超威半导体",
     "pct": 0.23,
@@ -9202,8 +9211,8 @@
     "chgType": "新增"
    },
    {
-    "code": "MTD",
-    "name": "梅特勒-托利多",
+    "code": "CDNS",
+    "name": "铿腾电子",
     "pct": 0.23,
     "chg": "0.23",
     "chgType": "新增"
@@ -9211,6 +9220,13 @@
    {
     "code": "PANW",
     "name": "派拓网络",
+    "pct": 0.23,
+    "chg": "0.23",
+    "chgType": "新增"
+   },
+   {
+    "code": "MTD",
+    "name": "梅特勒-托利多",
     "pct": 0.23,
     "chg": "0.23",
     "chgType": "新增"
@@ -11646,15 +11662,15 @@
   },
   "holdings": [
    {
-    "code": "920162",
-    "name": "莫森泰克",
+    "code": "920157",
+    "name": "宇特光电",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
    },
    {
-    "code": "920157",
-    "name": "宇特光电",
+    "code": "920162",
+    "name": "莫森泰克",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
@@ -12995,15 +13011,15 @@
     "chgType": "新增"
    },
    {
-    "code": "MTD",
-    "name": "梅特勒-托利多",
+    "code": "CDNS",
+    "name": "铿腾电子",
     "pct": 0.23,
     "chg": "0.23",
     "chgType": "新增"
    },
    {
-    "code": "CDNS",
-    "name": "铿腾电子",
+    "code": "MTD",
+    "name": "梅特勒-托利多",
     "pct": 0.23,
     "chg": "0.23",
     "chgType": "新增"
