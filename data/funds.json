@@ -1529,15 +1529,15 @@
   },
   "holdings": [
    {
-    "code": "920162",
-    "name": "莫森泰克",
+    "code": "920157",
+    "name": "宇特光电",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
    },
    {
-    "code": "920157",
-    "name": "宇特光电",
+    "code": "920162",
+    "name": "莫森泰克",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
@@ -3625,7 +3625,7 @@
     "url": "https://fund.eastmoney.com/gonggao/019172,AN202612081832465156.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "019173",
@@ -3786,7 +3786,7 @@
     "url": "https://fund.eastmoney.com/gonggao/019173,AN202612081832465156.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "019174",
@@ -3947,7 +3947,7 @@
     "url": "https://fund.eastmoney.com/gonggao/019174,AN202612081832465156.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "019175",
@@ -4108,7 +4108,7 @@
     "url": "https://fund.eastmoney.com/gonggao/019175,AN202612081832465156.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "019441",
@@ -6527,7 +6527,7 @@
     "url": "https://fund.eastmoney.com/gonggao/030171,AN202612141832680470.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "030178",
@@ -8706,15 +8706,15 @@
     "chgType": "不变"
    },
    {
-    "code": "P",
-    "name": "Everpure Inc-A",
+    "code": "ILMN",
+    "name": "Illumina Inc",
     "pct": 0.26,
     "chg": "0.26",
     "chgType": "新增"
    },
    {
-    "code": "ILMN",
-    "name": "Illumina Inc",
+    "code": "P",
+    "name": "Everpure Inc-A",
     "pct": 0.26,
     "chg": "0.26",
     "chgType": "新增"
@@ -8755,15 +8755,15 @@
     "chgType": "新增"
    },
    {
-    "code": "PANW",
-    "name": "派拓网络",
+    "code": "MTD",
+    "name": "梅特勒-托利多",
     "pct": 0.23,
     "chg": "0.23",
     "chgType": "新增"
    },
    {
-    "code": "MTD",
-    "name": "梅特勒-托利多",
+    "code": "PANW",
+    "name": "派拓网络",
     "pct": 0.23,
     "chg": "0.23",
     "chgType": "新增"
@@ -9219,13 +9219,6 @@
     "chgType": "新增"
    },
    {
-    "code": "CDNS",
-    "name": "铿腾电子",
-    "pct": 0.23,
-    "chg": "0.23",
-    "chgType": "新增"
-   },
-   {
     "code": "AMD",
     "name": "超威半导体",
     "pct": 0.23,
@@ -9233,8 +9226,8 @@
     "chgType": "新增"
    },
    {
-    "code": "MTD",
-    "name": "梅特勒-托利多",
+    "code": "CDNS",
+    "name": "铿腾电子",
     "pct": 0.23,
     "chg": "0.23",
     "chgType": "新增"
@@ -9242,6 +9235,13 @@
    {
     "code": "PANW",
     "name": "派拓网络",
+    "pct": 0.23,
+    "chg": "0.23",
+    "chgType": "新增"
+   },
+   {
+    "code": "MTD",
+    "name": "梅特勒-托利多",
     "pct": 0.23,
     "chg": "0.23",
     "chgType": "新增"
@@ -9551,15 +9551,15 @@
     "chgType": "新增"
    },
    {
-    "code": "RVTY",
-    "name": "Revvity Inc",
+    "code": "DDOG",
+    "name": "Datadog Inc-A",
     "pct": 0.24,
     "chg": "0.24",
     "chgType": "新增"
    },
    {
-    "code": "DDOG",
-    "name": "Datadog Inc-A",
+    "code": "RVTY",
+    "name": "Revvity Inc",
     "pct": 0.24,
     "chg": "0.24",
     "chgType": "新增"
@@ -10349,20 +10349,20 @@
   "canBuy": true,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "1.9170",
-  "navDate": "2026-12-16",
-  "dayChg": 3.92,
+  "nav": "2.0234",
+  "navDate": "2026-12-17",
+  "dayChg": 5.55,
   "r": {
-   "w1": -0.41,
-   "m1": -2.89,
-   "m3": -16.98,
-   "m6": -18.85,
-   "y1": -13.78,
-   "y2": -4.29,
-   "y3": 39.97,
+   "w1": 8.76,
+   "m1": 2.91,
+   "m3": -14.61,
+   "m6": -13.38,
+   "y1": -6.91,
+   "y2": 1.83,
+   "y3": 47.74,
    "y5": null,
-   "ytd": -13.45,
-   "since": 91.7
+   "ytd": -8.65,
+   "since": 102.34
   },
   "rank": {
    "m1": "24",
@@ -10459,11 +10459,6 @@
   },
   "notices": [
    {
-    "date": "2026-12-18",
-    "title": "华宝纳斯达克精选股票型发起式证券投资基金(QDII)T类份额暂停大额申购(含定投)业务的公告",
-    "url": "https://fund.eastmoney.com/gonggao/017436,AN202612181832841569.html"
-   },
-   {
     "date": "2026-12-12",
     "title": "华宝基金管理有限公司关于旗下基金持有的股票停牌后估值方法调整的公告",
     "url": "https://fund.eastmoney.com/gonggao/017436,AN202612121832640477.html"
@@ -10472,6 +10467,11 @@
     "date": "2026-12-10",
     "title": "关于华宝纳斯达克精选股票型发起式证券投资基金(QDII)2027年开放日的提示性公告",
     "url": "https://fund.eastmoney.com/gonggao/017436,AN202612101832536442.html"
+   },
+   {
+    "date": "2026-12-02",
+    "title": "华宝纳斯达克精选股票型发起式证券投资基金(QDII)(A类份额)基金产品资料概要(更新)",
+    "url": "https://fund.eastmoney.com/gonggao/017436,AN202612021832270836.html"
    }
   ],
   "changed": false
@@ -10515,20 +10515,20 @@
   "canBuy": true,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "1.8897",
-  "navDate": "2026-12-16",
-  "dayChg": 3.92,
+  "nav": "1.9946",
+  "navDate": "2026-12-17",
+  "dayChg": 5.55,
   "r": {
-   "w1": -0.42,
-   "m1": -2.93,
-   "m3": -17.06,
-   "m6": -19.01,
-   "y1": -14.12,
-   "y2": -5.05,
-   "y3": 38.3,
+   "w1": 8.74,
+   "m1": 2.88,
+   "m3": -14.69,
+   "m6": -13.56,
+   "y1": -7.28,
+   "y2": 1.02,
+   "y3": 45.97,
    "y5": null,
-   "ytd": -13.79,
-   "since": 88.97
+   "ytd": -9.0,
+   "since": 99.46
   },
   "rank": {
    "m1": "25",
@@ -10625,11 +10625,6 @@
   },
   "notices": [
    {
-    "date": "2026-12-18",
-    "title": "华宝纳斯达克精选股票型发起式证券投资基金(QDII)T类份额暂停大额申购(含定投)业务的公告",
-    "url": "https://fund.eastmoney.com/gonggao/017437,AN202612181832841569.html"
-   },
-   {
     "date": "2026-12-12",
     "title": "华宝基金管理有限公司关于旗下基金持有的股票停牌后估值方法调整的公告",
     "url": "https://fund.eastmoney.com/gonggao/017437,AN202612121832640477.html"
@@ -10638,6 +10633,11 @@
     "date": "2026-12-10",
     "title": "关于华宝纳斯达克精选股票型发起式证券投资基金(QDII)2027年开放日的提示性公告",
     "url": "https://fund.eastmoney.com/gonggao/017437,AN202612101832536442.html"
+   },
+   {
+    "date": "2026-12-02",
+    "title": "华宝纳斯达克精选股票型发起式证券投资基金(QDII)(C类份额)基金产品资料概要(更新)",
+    "url": "https://fund.eastmoney.com/gonggao/017437,AN202612021832270837.html"
    }
   ],
   "changed": false
@@ -10801,7 +10801,7 @@
     "url": "https://fund.eastmoney.com/gonggao/017641,AN202612081832465156.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "017642",
@@ -10962,7 +10962,7 @@
     "url": "https://fund.eastmoney.com/gonggao/017642,AN202612081832465156.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "017643",
@@ -11123,7 +11123,7 @@
     "url": "https://fund.eastmoney.com/gonggao/017643,AN202612081832465156.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "017894",
@@ -11572,15 +11572,15 @@
   },
   "holdings": [
    {
-    "code": "920162",
-    "name": "莫森泰克",
+    "code": "920157",
+    "name": "宇特光电",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
    },
    {
-    "code": "920157",
-    "name": "宇特光电",
+    "code": "920162",
+    "name": "莫森泰克",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
@@ -12250,7 +12250,7 @@
     "url": "https://fund.eastmoney.com/gonggao/019305,AN202612081832465156.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "022523",
@@ -12535,7 +12535,7 @@
     "url": "https://fund.eastmoney.com/gonggao/030815,AN202612161832785151.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "031530",
@@ -12720,7 +12720,7 @@
     "url": "https://fund.eastmoney.com/gonggao/031837,AN202612141832680470.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "032204",
@@ -13016,15 +13016,15 @@
     "chgType": "新增"
    },
    {
-    "code": "MTD",
-    "name": "梅特勒-托利多",
+    "code": "CDNS",
+    "name": "铿腾电子",
     "pct": 0.23,
     "chg": "0.23",
     "chgType": "新增"
    },
    {
-    "code": "CDNS",
-    "name": "铿腾电子",
+    "code": "MTD",
+    "name": "梅特勒-托利多",
     "pct": 0.23,
     "chg": "0.23",
     "chgType": "新增"
