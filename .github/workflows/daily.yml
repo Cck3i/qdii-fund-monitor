@@ -1,7 +1,7 @@
 # 把这个文件放到 GitHub 仓库的 .github/workflows/daily.yml
 # 作用：
 #   1) 每天北京时间 06:30（主触发，美股当日收盘后）与 09:30（兜底补跑）各自动扫描一次
-#      QDII 基金申购状态/限额，有变动才发邮件（无变动不打扰）；
+#      QDII 基金申购状态/限额；邮件提醒**当前默认关闭**，如需恢复见下方「有变动才发邮件」步骤注释；
 #   2) 同一次运行里重新生成监控页面，并自动部署到 GitHub Pages —— 手机上随时能打开最新页面；
 #   3) 任一环节失败时自动创建一条告警 Issue（同一天只开一张，当日重复失败改为追加评论），
 #      杜绝"静默停更"；告警步骤自身出错不会影响 / 掩盖原始的失败状态。
@@ -52,10 +52,17 @@ jobs:
       - name: 扫描（抓数据 + 比对快照 + 重生成页面）
         run: python scan.py
 
+      # ===== 邮件提醒：当前默认关闭，由仓库变量 SEND_MAIL 控制，无需改代码 =====
+      # 恢复方法（约 30 秒）：仓库页 Settings → Secrets and variables → Actions
+      #   → 切到 Variables 标签 → New repository variable
+      #   → Name 填 SEND_MAIL、Value 填 true → 保存。下一次运行起即恢复「有变动才发邮件」。
+      # 再次关闭：把该变量值改为 false，或直接删除该变量（条件不成立，步骤自动跳过）。
+      # 前提：下面 5 个 SMTP_* Secrets 需保留且有效，删除后将无法发信。
       - name: 有变动才发邮件
+        if: ${{ vars.SEND_MAIL == 'true' }}
         run: python notify.py
         env:
-          # 在仓库 Settings → Secrets and variables → Actions 里新增这 5 个 Secret
+          # 这 5 个 Secret 已配置好并保留，供日后恢复邮件时直接复用
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
           SMTP_SENDER: ${{ secrets.SMTP_SENDER }}
