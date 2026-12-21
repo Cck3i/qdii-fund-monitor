@@ -267,6 +267,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-21",
+    "title": "易方达纳斯达克100交易型开放式指数证券投资基金联接基金(LOF)二级市场交易价格溢价风险提示公告",
+    "url": "https://fund.eastmoney.com/gonggao/003722,AN202612201832924182.html"
+   },
+   {
     "date": "2026-12-19",
     "title": "关于易方达纳斯达克100交易型开放式指数证券投资基金联接基金(LOF)2027年因境外主要投资市场休市暂停赎回业务安排的公告",
     "url": "https://fund.eastmoney.com/gonggao/003722,AN202612181832880522.html"
@@ -275,11 +280,6 @@
     "date": "2026-12-18",
     "title": "易方达纳斯达克100交易型开放式指数证券投资基金联接基金(LOF)二级市场交易价格溢价风险提示公告",
     "url": "https://fund.eastmoney.com/gonggao/003722,AN202612171832832470.html"
-   },
-   {
-    "date": "2026-12-17",
-    "title": "易方达纳斯达克100交易型开放式指数证券投资基金联接基金(LOF)二级市场交易价格溢价风险提示公告",
-    "url": "https://fund.eastmoney.com/gonggao/003722,AN202612161832791743.html"
    }
   ],
   "changed": false
@@ -1145,6 +1145,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-21",
+    "title": "易方达纳斯达克100交易型开放式指数证券投资基金联接基金(LOF)二级市场交易价格溢价风险提示公告",
+    "url": "https://fund.eastmoney.com/gonggao/012870,AN202612201832924182.html"
+   },
+   {
     "date": "2026-12-19",
     "title": "关于易方达纳斯达克100交易型开放式指数证券投资基金联接基金(LOF)2027年因境外主要投资市场休市暂停赎回业务安排的公告",
     "url": "https://fund.eastmoney.com/gonggao/012870,AN202612181832880522.html"
@@ -1153,11 +1158,6 @@
     "date": "2026-12-18",
     "title": "易方达纳斯达克100交易型开放式指数证券投资基金联接基金(LOF)二级市场交易价格溢价风险提示公告",
     "url": "https://fund.eastmoney.com/gonggao/012870,AN202612171832832470.html"
-   },
-   {
-    "date": "2026-12-17",
-    "title": "易方达纳斯达克100交易型开放式指数证券投资基金联接基金(LOF)二级市场交易价格溢价风险提示公告",
-    "url": "https://fund.eastmoney.com/gonggao/012870,AN202612161832791743.html"
    }
   ],
   "changed": false
@@ -1240,6 +1240,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-21",
+    "title": "易方达纳斯达克100交易型开放式指数证券投资基金联接基金(LOF)二级市场交易价格溢价风险提示公告",
+    "url": "https://fund.eastmoney.com/gonggao/012871,AN202612201832924182.html"
+   },
+   {
     "date": "2026-12-19",
     "title": "关于易方达纳斯达克100交易型开放式指数证券投资基金联接基金(LOF)2027年因境外主要投资市场休市暂停赎回业务安排的公告",
     "url": "https://fund.eastmoney.com/gonggao/012871,AN202612181832880522.html"
@@ -1248,11 +1253,6 @@
     "date": "2026-12-18",
     "title": "易方达纳斯达克100交易型开放式指数证券投资基金联接基金(LOF)二级市场交易价格溢价风险提示公告",
     "url": "https://fund.eastmoney.com/gonggao/012871,AN202612171832832470.html"
-   },
-   {
-    "date": "2026-12-17",
-    "title": "易方达纳斯达克100交易型开放式指数证券投资基金联接基金(LOF)二级市场交易价格溢价风险提示公告",
-    "url": "https://fund.eastmoney.com/gonggao/012871,AN202612161832791743.html"
    }
   ],
   "changed": false
@@ -1529,15 +1529,15 @@
   },
   "holdings": [
    {
-    "code": "920162",
-    "name": "莫森泰克",
+    "code": "920157",
+    "name": "宇特光电",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
    },
    {
-    "code": "920157",
-    "name": "宇特光电",
+    "code": "920162",
+    "name": "莫森泰克",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
@@ -1639,15 +1639,15 @@
   },
   "holdings": [
    {
-    "code": "920157",
-    "name": "宇特光电",
+    "code": "920162",
+    "name": "莫森泰克",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
    },
    {
-    "code": "920162",
-    "name": "莫森泰克",
+    "code": "920157",
+    "name": "宇特光电",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
@@ -6709,7 +6709,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "0.98%",
+  "te": "",
   "feeTotal": "0.56%",
   "company": "华安基金",
   "manager": "倪斌",
@@ -6723,15 +6723,15 @@
   "salesFee": "0.00%",
   "buyRate": "--",
   "rawBuyRate": "--",
-  "sgzt": "--",
+  "sgzt": "暂停申购",
   "sgztMark": "",
-  "shzt": "--",
+  "shzt": "暂停赎回",
   "limitText": "",
   "minBuy": "--",
-  "maxBuy": "--",
+  "maxBuy": "100000000000",
   "limitSrc": "",
-  "sgztPC": "",
-  "shztPC": "",
+  "sgztPC": "暂停申购",
+  "shztPC": "暂停赎回",
   "pcOk": true,
   "canBuyPC": false,
   "sgztMatch": true,
@@ -6777,6 +6777,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-21",
+    "title": "关于华安纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)T类份额2026年境外主要市场节假日暂停申购、赎回及定期定额投资的公告",
+    "url": "https://fund.eastmoney.com/gonggao/030911,AN202612211832931250.html"
+   },
+   {
     "date": "2026-12-18",
     "title": "华安基金管理有限公司关于终止青岛意才基金销售有限公司办理本公司旗下基金相关销售业务的公告",
     "url": "https://fund.eastmoney.com/gonggao/030911,AN202612181832847448.html"
@@ -6785,14 +6790,9 @@
     "date": "2026-12-15",
     "title": "华安基金管理有限公司关于旗下基金所持停牌股票估值调整的公告",
     "url": "https://fund.eastmoney.com/gonggao/030911,AN202612141832701934.html"
-   },
-   {
-    "date": "2026-12-10",
-    "title": "华安基金管理有限公司关于旗下部分基金T类基金份额开放日常申购、赎回、转换和定期定额投资业务的公告",
-    "url": "https://fund.eastmoney.com/gonggao/030911,AN202612091832533408.html"
    }
   ],
-  "changed": false
+  "changed": true
  },
  {
   "code": "030959",
@@ -7798,19 +7798,19 @@
   },
   "notices": [
    {
+    "date": "2026-12-21",
+    "title": "国泰基金关于旗下部分基金2026年12月24日至12月25日期间因港股通非交易日及境外主要投资市场节假日暂停申购、赎回、转换、定期定额投资业务的公告",
+    "url": "https://fund.eastmoney.com/gonggao/160213,AN202612211832933188.html"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "关于旗下部分基金2026年12月24日至12月25日期间因港股通非交易日及境外主要投资市场节假日暂停申购、赎回、转换、定期定额投资业务的公告",
+    "url": "https://fund.eastmoney.com/gonggao/160213,AN202612201832924218.html"
+   },
+   {
     "date": "2026-12-17",
     "title": "国泰基金管理有限公司关于网络升级维护的通知",
     "url": "https://fund.eastmoney.com/gonggao/160213,AN202612171832827288.html"
-   },
-   {
-    "date": "2026-12-12",
-    "title": "关于国泰纳斯达克100指数证券投资基金恢复申购及定期定额投资业务(限制大额)的公告",
-    "url": "https://fund.eastmoney.com/gonggao/160213,AN202612121832640380.html"
-   },
-   {
-    "date": "2026-12-03",
-    "title": "国泰基金管理有限公司关于直销系统升级暂停网上交易系统服务的通知",
-    "url": "https://fund.eastmoney.com/gonggao/160213,AN202612031832339850.html"
    }
   ],
   "changed": false
@@ -7893,6 +7893,11 @@
   },
   "notices": [
    {
+    "date": "2026-12-21",
+    "title": "易方达纳斯达克100交易型开放式指数证券投资基金联接基金(LOF)二级市场交易价格溢价风险提示公告",
+    "url": "https://fund.eastmoney.com/gonggao/161130,AN202612201832924182.html"
+   },
+   {
     "date": "2026-12-19",
     "title": "关于易方达纳斯达克100交易型开放式指数证券投资基金联接基金(LOF)2027年因境外主要投资市场休市暂停赎回业务安排的公告",
     "url": "https://fund.eastmoney.com/gonggao/161130,AN202612181832880522.html"
@@ -7901,11 +7906,6 @@
     "date": "2026-12-18",
     "title": "易方达纳斯达克100交易型开放式指数证券投资基金联接基金(LOF)二级市场交易价格溢价风险提示公告",
     "url": "https://fund.eastmoney.com/gonggao/161130,AN202612171832832470.html"
-   },
-   {
-    "date": "2026-12-17",
-    "title": "易方达纳斯达克100交易型开放式指数证券投资基金联接基金(LOF)二级市场交易价格溢价风险提示公告",
-    "url": "https://fund.eastmoney.com/gonggao/161130,AN202612161832791743.html"
    }
   ],
   "changed": false
@@ -9546,15 +9546,15 @@
     "chgType": "新增"
    },
    {
-    "code": "DDOG",
-    "name": "Datadog Inc-A",
+    "code": "RVTY",
+    "name": "Revvity Inc",
     "pct": 0.24,
     "chg": "0.24",
     "chgType": "新增"
    },
    {
-    "code": "RVTY",
-    "name": "Revvity Inc",
+    "code": "DDOG",
+    "name": "Datadog Inc-A",
     "pct": 0.24,
     "chg": "0.24",
     "chgType": "新增"
@@ -9695,19 +9695,19 @@
   },
   "notices": [
    {
+    "date": "2026-12-21",
+    "title": "国泰基金关于旗下部分基金2026年12月24日至12月25日期间因港股通非交易日及境外主要投资市场节假日暂停申购、赎回、转换、定期定额投资业务的公告",
+    "url": "https://fund.eastmoney.com/gonggao/017028,AN202612211832933188.html"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "关于旗下部分基金2026年12月24日至12月25日期间因港股通非交易日及境外主要投资市场节假日暂停申购、赎回、转换、定期定额投资业务的公告",
+    "url": "https://fund.eastmoney.com/gonggao/017028,AN202612201832924218.html"
+   },
+   {
     "date": "2026-12-17",
     "title": "国泰基金管理有限公司关于网络升级维护的通知",
     "url": "https://fund.eastmoney.com/gonggao/017028,AN202612171832827288.html"
-   },
-   {
-    "date": "2026-12-03",
-    "title": "国泰基金管理有限公司关于直销系统升级暂停网上交易系统服务的通知",
-    "url": "https://fund.eastmoney.com/gonggao/017028,AN202612031832339850.html"
-   },
-   {
-    "date": "2026-12-03",
-    "title": "国泰基金管理有限公司调整旗下股票估值方法的公告",
-    "url": "https://fund.eastmoney.com/gonggao/017028,AN202612031832322707.html"
    }
   ],
   "changed": false
@@ -9790,19 +9790,19 @@
   },
   "notices": [
    {
+    "date": "2026-12-21",
+    "title": "国泰基金关于旗下部分基金2026年12月24日至12月25日期间因港股通非交易日及境外主要投资市场节假日暂停申购、赎回、转换、定期定额投资业务的公告",
+    "url": "https://fund.eastmoney.com/gonggao/017030,AN202612211832933188.html"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "关于旗下部分基金2026年12月24日至12月25日期间因港股通非交易日及境外主要投资市场节假日暂停申购、赎回、转换、定期定额投资业务的公告",
+    "url": "https://fund.eastmoney.com/gonggao/017030,AN202612201832924218.html"
+   },
+   {
     "date": "2026-12-17",
     "title": "国泰基金管理有限公司关于网络升级维护的通知",
     "url": "https://fund.eastmoney.com/gonggao/017030,AN202612171832827288.html"
-   },
-   {
-    "date": "2026-12-03",
-    "title": "国泰基金管理有限公司关于直销系统升级暂停网上交易系统服务的通知",
-    "url": "https://fund.eastmoney.com/gonggao/017030,AN202612031832339850.html"
-   },
-   {
-    "date": "2026-12-03",
-    "title": "国泰基金管理有限公司调整旗下股票估值方法的公告",
-    "url": "https://fund.eastmoney.com/gonggao/017030,AN202612031832322707.html"
    }
   ],
   "changed": false
@@ -11677,15 +11677,15 @@
   },
   "holdings": [
    {
-    "code": "920157",
-    "name": "宇特光电",
+    "code": "920162",
+    "name": "莫森泰克",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
    },
    {
-    "code": "920162",
-    "name": "莫森泰克",
+    "code": "920157",
+    "name": "宇特光电",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
@@ -11787,15 +11787,15 @@
   },
   "holdings": [
    {
-    "code": "920157",
-    "name": "宇特光电",
+    "code": "920162",
+    "name": "莫森泰克",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
    },
    {
-    "code": "920162",
-    "name": "莫森泰克",
+    "code": "920157",
+    "name": "宇特光电",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
@@ -13011,15 +13011,15 @@
     "chgType": "新增"
    },
    {
-    "code": "MTD",
-    "name": "梅特勒-托利多",
+    "code": "CDNS",
+    "name": "铿腾电子",
     "pct": 0.23,
     "chg": "0.23",
     "chgType": "新增"
    },
    {
-    "code": "CDNS",
-    "name": "铿腾电子",
+    "code": "MTD",
+    "name": "梅特勒-托利多",
     "pct": 0.23,
     "chg": "0.23",
     "chgType": "新增"
