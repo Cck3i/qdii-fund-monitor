@@ -3580,11 +3580,22 @@ def main():
             prev = json.load(open(snap_path, encoding="utf-8"))
         except Exception:
             prev = {}
+    def _norm_limit(t):
+        # 限额文案尾部标点（。；，等）有无不算变动，比较与落盘前统一去掉
+        return (t or "").strip().rstrip("。．.；;，,、 ").strip()
+
     changes = []
     for r in records:
         p = prev.get(r["code"])
         st_new, st_old = r["sgzt"], (p or {}).get("sgzt") or ""
-        lm_new, lm_old = r["limitText"] or "", (p or {}).get("limitText") or ""
+        lm_new, lm_old = _norm_limit(r["limitText"]), _norm_limit((p or {}).get("limitText"))
+        # 数据源偶发返回空状态/空限额：视为本次未取到，保留上期值，
+        # 不记变动，也不把空值写进快照（否则状态回来时还会再刷一批反向假变动）
+        if p and not st_new and st_old:
+            st_new = r["sgzt"] = st_old
+        if p and not lm_new and lm_old:
+            lm_new = lm_old
+        r["limitText"] = lm_new
         if p:
             # 仅当上期该字段已有值时才记为「变动」；空白→补充数据不计入变动日志（避免首次补齐口径刷屏）
             if st_old and st_old != st_new:
