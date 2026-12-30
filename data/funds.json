@@ -182,9 +182,9 @@
     "url": "https://fund.eastmoney.com/gonggao/000834,AN202612301833348816.html"
    },
    {
-    "date": "2026-12-26",
-    "title": "大成基金管理有限公司关于旗下部分基金估值调整情况的公告",
-    "url": "https://fund.eastmoney.com/gonggao/000834,AN202612261833163278.html"
+    "date": "2026-12-30",
+    "title": "大成基金管理有限公司关于旗下部分基金增加T类基金份额并根据《公开募集证券投资基金销售费用管理规定》等法律法规修改基金合同等法律文件的公告",
+    "url": "https://fund.eastmoney.com/gonggao/000834,AN202612291833319266.html"
    }
   ],
   "changed": false
@@ -557,9 +557,9 @@
     "url": "https://fund.eastmoney.com/gonggao/008971,AN202612301833348816.html"
    },
    {
-    "date": "2026-12-26",
-    "title": "大成基金管理有限公司关于旗下部分基金估值调整情况的公告",
-    "url": "https://fund.eastmoney.com/gonggao/008971,AN202612261833163278.html"
+    "date": "2026-12-30",
+    "title": "大成基金管理有限公司关于旗下部分基金增加T类基金份额并根据《公开募集证券投资基金销售费用管理规定》等法律法规修改基金合同等法律文件的公告",
+    "url": "https://fund.eastmoney.com/gonggao/008971,AN202612291833319266.html"
    }
   ],
   "changed": false
@@ -1376,24 +1376,24 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "1.9217",
-  "navDate": "2026-12-28",
-  "dayChg": -0.27,
+  "nav": "1.9080",
+  "navDate": "2026-12-29",
+  "dayChg": -0.71,
   "r": {
-   "w1": -0.23,
-   "m1": 4.82,
-   "m3": -7.5,
-   "m6": -5.26,
-   "y1": 4.83,
-   "y2": 17.38,
-   "y3": 49.67,
+   "w1": 0.28,
+   "m1": 4.07,
+   "m3": -8.23,
+   "m6": -7.79,
+   "y1": 4.55,
+   "y2": 16.54,
+   "y3": 49.4,
    "y5": null,
-   "ytd": 6.62,
-   "since": 92.17
+   "ytd": 5.86,
+   "since": 90.8
   },
   "rank": {
-   "m1": "2",
-   "sc": "360"
+   "m1": "18",
+   "sc": "177"
   },
   "sharp": "0.1456",
   "mdd": "18.2304",
@@ -1486,24 +1486,24 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "1.8948",
-  "navDate": "2026-12-28",
-  "dayChg": -0.27,
+  "nav": "1.8812",
+  "navDate": "2026-12-29",
+  "dayChg": -0.72,
   "r": {
-   "w1": -0.24,
-   "m1": 4.8,
-   "m3": -7.58,
-   "m6": -5.41,
-   "y1": 4.52,
-   "y2": 16.67,
-   "y3": 48.32,
+   "w1": 0.27,
+   "m1": 4.04,
+   "m3": -8.3,
+   "m6": -7.93,
+   "y1": 4.24,
+   "y2": 15.84,
+   "y3": 48.06,
    "y5": null,
-   "ytd": 6.3,
-   "since": 89.48
+   "ytd": 5.54,
+   "since": 88.12
   },
   "rank": {
-   "m1": "3",
-   "sc": "360"
+   "m1": "19",
+   "sc": "177"
   },
   "sharp": "0.1321",
   "mdd": "18.3435",
@@ -1514,15 +1514,15 @@
   },
   "holdings": [
    {
-    "code": "920162",
-    "name": "莫森泰克",
+    "code": "920157",
+    "name": "宇特光电",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
    },
    {
-    "code": "920157",
-    "name": "宇特光电",
+    "code": "920162",
+    "name": "莫森泰克",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
@@ -1596,24 +1596,24 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "0.2875",
-  "navDate": "2026-12-28",
-  "dayChg": -0.28,
+  "nav": "0.2859",
+  "navDate": "2026-12-29",
+  "dayChg": -0.56,
   "r": {
-   "w1": 0.1,
-   "m1": 4.36,
-   "m3": -7.11,
-   "m6": -3.59,
-   "y1": 9.94,
-   "y2": 28.18,
-   "y3": 59.1,
+   "w1": 0.81,
+   "m1": 3.77,
+   "m3": -7.8,
+   "m6": -6.14,
+   "y1": 9.79,
+   "y2": 27.46,
+   "y3": 58.83,
    "y5": null,
-   "ytd": 11.52,
-   "since": 83.0
+   "ytd": 10.9,
+   "since": 81.99
   },
   "rank": {
-   "m1": "45",
-   "sc": "360"
+   "m1": "20",
+   "sc": "177"
   },
   "sharp": "0.3674",
   "mdd": "17.9455",
@@ -1624,15 +1624,15 @@
   },
   "holdings": [
    {
-    "code": "920162",
-    "name": "莫森泰克",
+    "code": "920157",
+    "name": "宇特光电",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
    },
    {
-    "code": "920157",
-    "name": "宇特光电",
+    "code": "920162",
+    "name": "莫森泰克",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
@@ -2197,6 +2197,11 @@
   "notices": [
    {
     "date": "2026-12-30",
+    "title": "关于调整南方纳斯达克100指数发起式证券投资基金(QDII)申购、定投及转换转入业务金额限制的公告",
+    "url": "https://fund.eastmoney.com/gonggao/016452,AN202612301833378582.html"
+   },
+   {
+    "date": "2026-12-30",
     "title": "南方纳斯达克100指数发起式证券投资基金(QDII)招募说明书(2026年12月更新)",
     "url": "https://fund.eastmoney.com/gonggao/016452,AN202612301833347399.html"
    },
@@ -2204,11 +2209,6 @@
     "date": "2026-12-30",
     "title": "南方纳斯达克100指数发起式证券投资基金(QDII)托管协议",
     "url": "https://fund.eastmoney.com/gonggao/016452,AN202612301833346779.html"
-   },
-   {
-    "date": "2026-12-30",
-    "title": "南方纳斯达克100指数发起式证券投资基金(QDII)(A类份额)基金产品资料概要(2026年12月更新)",
-    "url": "https://fund.eastmoney.com/gonggao/016452,AN202612301833346775.html"
    }
   ],
   "changed": false
@@ -2363,6 +2363,11 @@
   "notices": [
    {
     "date": "2026-12-30",
+    "title": "关于调整南方纳斯达克100指数发起式证券投资基金(QDII)申购、定投及转换转入业务金额限制的公告",
+    "url": "https://fund.eastmoney.com/gonggao/016453,AN202612301833378582.html"
+   },
+   {
+    "date": "2026-12-30",
     "title": "南方纳斯达克100指数发起式证券投资基金(QDII)(C类份额)基金产品资料概要(2026年12月更新)",
     "url": "https://fund.eastmoney.com/gonggao/016453,AN202612301833347448.html"
    },
@@ -2370,11 +2375,6 @@
     "date": "2026-12-30",
     "title": "南方纳斯达克100指数发起式证券投资基金(QDII)招募说明书(2026年12月更新)",
     "url": "https://fund.eastmoney.com/gonggao/016453,AN202612301833347399.html"
-   },
-   {
-    "date": "2026-12-30",
-    "title": "南方纳斯达克100指数发起式证券投资基金(QDII)托管协议",
-    "url": "https://fund.eastmoney.com/gonggao/016453,AN202612301833346779.html"
    }
   ],
   "changed": false
@@ -4871,19 +4871,19 @@
   "salesFee": "0.00%",
   "buyRate": "0.12%",
   "rawBuyRate": "1.20%",
-  "sgzt": "限大额",
-  "sgztMark": "限大额(单日累计购买上限10元。)",
+  "sgzt": "暂停申购",
+  "sgztMark": "",
   "shzt": "开放赎回",
   "limitText": "单日累计购买上限10元",
   "minBuy": "10",
   "maxBuy": "10",
-  "limitSrc": "天天基金手机接口",
-  "sgztPC": "限大额",
+  "limitSrc": "天天基金PC详情页",
+  "sgztPC": "暂停申购",
   "shztPC": "",
   "pcOk": true,
   "canBuyPC": true,
   "sgztMatch": true,
-  "canBuy": true,
+  "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
   "nav": "1.4032",
@@ -5011,7 +5011,7 @@
     "url": "https://fund.eastmoney.com/gonggao/019736,AN202612231833013056.html"
    }
   ],
-  "changed": false
+  "changed": true
  },
  {
   "code": "019737",
@@ -5037,19 +5037,19 @@
   "salesFee": "0.25%",
   "buyRate": "0.00%",
   "rawBuyRate": "0.00%",
-  "sgzt": "限大额",
-  "sgztMark": "限大额(单日累计购买上限10元。)",
+  "sgzt": "暂停申购",
+  "sgztMark": "",
   "shzt": "开放赎回",
   "limitText": "单日累计购买上限10元",
   "minBuy": "10",
   "maxBuy": "10",
-  "limitSrc": "天天基金手机接口",
-  "sgztPC": "限大额",
+  "limitSrc": "天天基金PC详情页",
+  "sgztPC": "暂停申购",
   "shztPC": "",
   "pcOk": true,
   "canBuyPC": true,
   "sgztMatch": true,
-  "canBuy": true,
+  "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
   "nav": "1.3923",
@@ -5177,7 +5177,7 @@
     "url": "https://fund.eastmoney.com/gonggao/019737,AN202612231833013056.html"
    }
   ],
-  "changed": false
+  "changed": true
  },
  {
   "code": "019738",
@@ -5189,7 +5189,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "1.87%",
+  "te": "",
   "feeTotal": "0.65%",
   "company": "宝盈基金",
   "manager": "蔡丹",
@@ -5355,7 +5355,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "1.87%",
+  "te": "",
   "feeTotal": "0.90%",
   "company": "宝盈基金",
   "manager": "蔡丹",
@@ -5661,6 +5661,11 @@
   "notices": [
    {
     "date": "2026-12-30",
+    "title": "关于调整南方纳斯达克100指数发起式证券投资基金(QDII)申购、定投及转换转入业务金额限制的公告",
+    "url": "https://fund.eastmoney.com/gonggao/021000,AN202612301833378582.html"
+   },
+   {
+    "date": "2026-12-30",
     "title": "南方纳斯达克100指数发起式证券投资基金(QDII)(I类份额)基金产品资料概要(2026年12月更新)",
     "url": "https://fund.eastmoney.com/gonggao/021000,AN202612301833347433.html"
    },
@@ -5668,11 +5673,6 @@
     "date": "2026-12-30",
     "title": "南方纳斯达克100指数发起式证券投资基金(QDII)招募说明书(2026年12月更新)",
     "url": "https://fund.eastmoney.com/gonggao/021000,AN202612301833347399.html"
-   },
-   {
-    "date": "2026-12-30",
-    "title": "南方纳斯达克100指数发起式证券投资基金(QDII)托管协议",
-    "url": "https://fund.eastmoney.com/gonggao/021000,AN202612301833346779.html"
    }
   ],
   "changed": false
@@ -6494,7 +6494,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "1.62%",
+  "te": "",
   "feeTotal": "0.45%",
   "company": "博时基金",
   "manager": "万琼",
@@ -6589,7 +6589,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "1.63%",
+  "te": "",
   "feeTotal": "0.60%",
   "company": "天弘基金",
   "manager": "LIU DONG(刘冬),胡超",
@@ -6684,7 +6684,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "1.76%",
+  "te": "",
   "feeTotal": "0.45%",
   "company": "汇添富基金",
   "manager": "乐无穹",
@@ -6779,7 +6779,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "0.99%",
+  "te": "",
   "feeTotal": "0.56%",
   "company": "华安基金",
   "manager": "倪斌",
@@ -6874,7 +6874,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "1.01%",
+  "te": "",
   "feeTotal": "0.86%",
   "company": "广发基金",
   "manager": "刘杰",
@@ -6969,7 +6969,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "2.32%",
+  "te": "",
   "feeTotal": "0.88%",
   "company": "建信基金",
   "manager": "朱金钰",
@@ -7064,7 +7064,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "2.29%",
+  "te": "",
   "feeTotal": "0.65%",
   "company": "万家基金",
   "manager": "杨坤,贺方舟",
@@ -7159,7 +7159,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "2.06%",
+  "te": "",
   "feeTotal": "0.65%",
   "company": "招商基金",
   "manager": "刘重杰",
@@ -7254,7 +7254,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "1.52%",
+  "te": "",
   "feeTotal": "0.45%",
   "company": "南方基金",
   "manager": "张其思",
@@ -7323,6 +7323,11 @@
   "notices": [
    {
     "date": "2026-12-30",
+    "title": "关于调整南方纳斯达克100指数发起式证券投资基金(QDII)申购、定投及转换转入业务金额限制的公告",
+    "url": "https://fund.eastmoney.com/gonggao/032025,AN202612301833378582.html"
+   },
+   {
+    "date": "2026-12-30",
     "title": "南方纳斯达克100指数发起式证券投资基金(QDII)(T类份额)基金产品资料概要(2026年12月更新)",
     "url": "https://fund.eastmoney.com/gonggao/032025,AN202612301833347402.html"
    },
@@ -7330,11 +7335,6 @@
     "date": "2026-12-30",
     "title": "南方纳斯达克100指数发起式证券投资基金(QDII)招募说明书(2026年12月更新)",
     "url": "https://fund.eastmoney.com/gonggao/032025,AN202612301833347399.html"
-   },
-   {
-    "date": "2026-12-30",
-    "title": "南方纳斯达克100指数发起式证券投资基金(QDII)托管协议",
-    "url": "https://fund.eastmoney.com/gonggao/032025,AN202612301833346779.html"
    }
   ],
   "changed": false
@@ -7349,7 +7349,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "1.70%",
+  "te": "",
   "feeTotal": "0.65%",
   "company": "华泰柏瑞基金",
   "manager": "李沐阳",
@@ -8756,15 +8756,15 @@
     "chgType": "不变"
    },
    {
-    "code": "P",
-    "name": "Everpure Inc-A",
+    "code": "ILMN",
+    "name": "Illumina Inc",
     "pct": 0.26,
     "chg": "0.26",
     "chgType": "新增"
    },
    {
-    "code": "ILMN",
-    "name": "Illumina Inc",
+    "code": "P",
+    "name": "Everpure Inc-A",
     "pct": 0.26,
     "chg": "0.26",
     "chgType": "新增"
@@ -8805,15 +8805,15 @@
     "chgType": "新增"
    },
    {
-    "code": "PANW",
-    "name": "派拓网络",
+    "code": "MTD",
+    "name": "梅特勒-托利多",
     "pct": 0.23,
     "chg": "0.23",
     "chgType": "新增"
    },
    {
-    "code": "MTD",
-    "name": "梅特勒-托利多",
+    "code": "PANW",
+    "name": "派拓网络",
     "pct": 0.23,
     "chg": "0.23",
     "chgType": "新增"
@@ -8841,9 +8841,9 @@
     "url": "https://fund.eastmoney.com/gonggao/008401,AN202612301833348850.html"
    },
    {
-    "date": "2026-12-26",
-    "title": "大成基金管理有限公司关于旗下部分基金估值调整情况的公告",
-    "url": "https://fund.eastmoney.com/gonggao/008401,AN202612261833163278.html"
+    "date": "2026-12-30",
+    "title": "大成基金管理有限公司关于旗下部分基金增加T类基金份额并根据《公开募集证券投资基金销售费用管理规定》等法律法规修改基金合同等法律文件的公告",
+    "url": "https://fund.eastmoney.com/gonggao/008401,AN202612291833319266.html"
    }
   ],
   "changed": false
@@ -9329,9 +9329,9 @@
     "url": "https://fund.eastmoney.com/gonggao/013404,AN202612301833348850.html"
    },
    {
-    "date": "2026-12-26",
-    "title": "大成基金管理有限公司关于旗下部分基金估值调整情况的公告",
-    "url": "https://fund.eastmoney.com/gonggao/013404,AN202612261833163278.html"
+    "date": "2026-12-30",
+    "title": "大成基金管理有限公司关于旗下部分基金增加T类基金份额并根据《公开募集证券投资基金销售费用管理规定》等法律法规修改基金合同等法律文件的公告",
+    "url": "https://fund.eastmoney.com/gonggao/013404,AN202612291833319266.html"
    }
   ],
   "changed": false
@@ -9621,15 +9621,15 @@
     "chgType": "新增"
    },
    {
-    "code": "RVTY",
-    "name": "Revvity Inc",
+    "code": "DDOG",
+    "name": "Datadog Inc-A",
     "pct": 0.24,
     "chg": "0.24",
     "chgType": "新增"
    },
    {
-    "code": "DDOG",
-    "name": "Datadog Inc-A",
+    "code": "RVTY",
+    "name": "Revvity Inc",
     "pct": 0.24,
     "chg": "0.24",
     "chgType": "新增"
@@ -9685,9 +9685,9 @@
     "url": "https://fund.eastmoney.com/gonggao/015545,AN202612301833348850.html"
    },
    {
-    "date": "2026-12-26",
-    "title": "大成基金管理有限公司关于旗下部分基金估值调整情况的公告",
-    "url": "https://fund.eastmoney.com/gonggao/015545,AN202612261833163278.html"
+    "date": "2026-12-30",
+    "title": "大成基金管理有限公司关于旗下部分基金增加T类基金份额并根据《公开募集证券投资基金销售费用管理规定》等法律法规修改基金合同等法律文件的公告",
+    "url": "https://fund.eastmoney.com/gonggao/015545,AN202612291833319266.html"
    }
   ],
   "changed": false
@@ -10419,24 +10419,24 @@
   "canBuy": true,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "2.0377",
-  "navDate": "2026-12-28",
-  "dayChg": -0.59,
+  "nav": "2.0116",
+  "navDate": "2026-12-29",
+  "dayChg": -1.28,
   "r": {
-   "w1": -1.22,
-   "m1": 7.43,
-   "m3": -15.5,
-   "m6": -9.34,
-   "y1": -9.38,
-   "y2": 4.89,
-   "y3": 46.54,
+   "w1": 0.03,
+   "m1": 6.06,
+   "m3": -16.96,
+   "m6": -11.93,
+   "y1": -10.04,
+   "y2": 3.55,
+   "y3": 45.89,
    "y5": null,
-   "ytd": -8.0,
-   "since": 103.77
+   "ytd": -9.18,
+   "since": 101.16
   },
   "rank": {
    "m1": "1",
-   "sc": "87"
+   "sc": "10"
   },
   "sharp": "-0.3496",
   "mdd": "30.0289",
@@ -10580,24 +10580,24 @@
   "canBuy": true,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "2.0084",
-  "navDate": "2026-12-28",
-  "dayChg": -0.6,
+  "nav": "1.9827",
+  "navDate": "2026-12-29",
+  "dayChg": -1.28,
   "r": {
-   "w1": -1.22,
-   "m1": 7.4,
-   "m3": -15.59,
-   "m6": -9.53,
-   "y1": -9.75,
-   "y2": 4.06,
-   "y3": 44.8,
+   "w1": 0.03,
+   "m1": 6.02,
+   "m3": -17.04,
+   "m6": -12.1,
+   "y1": -10.4,
+   "y2": 2.73,
+   "y3": 44.16,
    "y5": null,
-   "ytd": -8.37,
-   "since": 100.84
+   "ytd": -9.54,
+   "since": 98.27
   },
   "rank": {
    "m1": "2",
-   "sc": "87"
+   "sc": "10"
   },
   "sharp": "-0.3668",
   "mdd": "30.1635",
@@ -11619,24 +11619,24 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "1.6464",
-  "navDate": "2026-12-28",
-  "dayChg": -0.15,
+  "nav": "1.6386",
+  "navDate": "2026-12-29",
+  "dayChg": -0.47,
   "r": {
-   "w1": 0.58,
-   "m1": 2.13,
-   "m3": -3.43,
-   "m6": -0.47,
-   "y1": 3.16,
-   "y2": 13.64,
-   "y3": 40.9,
+   "w1": 0.48,
+   "m1": 1.64,
+   "m3": -3.61,
+   "m6": -1.92,
+   "y1": 3.02,
+   "y2": 13.1,
+   "y3": 40.79,
    "y5": null,
-   "ytd": 4.59,
-   "since": 64.64
+   "ytd": 4.1,
+   "since": 63.86
   },
   "rank": {
-   "m1": "126",
-   "sc": "360"
+   "m1": "50",
+   "sc": "177"
   },
   "sharp": "0.1224",
   "mdd": "11.4886",
@@ -11647,15 +11647,15 @@
   },
   "holdings": [
    {
-    "code": "920157",
-    "name": "宇特光电",
+    "code": "920162",
+    "name": "莫森泰克",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
    },
    {
-    "code": "920162",
-    "name": "莫森泰克",
+    "code": "920157",
+    "name": "宇特光电",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
@@ -11729,24 +11729,24 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "1.6285",
-  "navDate": "2026-12-28",
-  "dayChg": -0.16,
+  "nav": "1.6208",
+  "navDate": "2026-12-29",
+  "dayChg": -0.47,
   "r": {
-   "w1": 0.57,
-   "m1": 2.09,
-   "m3": -3.51,
-   "m6": -0.63,
-   "y1": 2.85,
-   "y2": 12.96,
-   "y3": 39.63,
+   "w1": 0.48,
+   "m1": 1.61,
+   "m3": -3.69,
+   "m6": -2.07,
+   "y1": 2.71,
+   "y2": 12.42,
+   "y3": 39.52,
    "y5": null,
-   "ytd": 4.28,
-   "since": 62.85
+   "ytd": 3.78,
+   "since": 62.08
   },
   "rank": {
-   "m1": "128",
-   "sc": "360"
+   "m1": "54",
+   "sc": "177"
   },
   "sharp": "0.1017",
   "mdd": "11.555",
@@ -11757,15 +11757,15 @@
   },
   "holdings": [
    {
-    "code": "920162",
-    "name": "莫森泰克",
+    "code": "920157",
+    "name": "宇特光电",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
    },
    {
-    "code": "920157",
-    "name": "宇特光电",
+    "code": "920162",
+    "name": "莫森泰克",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
@@ -11839,24 +11839,24 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "0.2463",
-  "navDate": "2026-12-28",
-  "dayChg": -0.16,
+  "nav": "0.2456",
+  "navDate": "2026-12-29",
+  "dayChg": -0.28,
   "r": {
-   "w1": 0.94,
-   "m1": 1.65,
-   "m3": -3.03,
-   "m6": 1.27,
-   "y1": 8.17,
-   "y2": 24.08,
-   "y3": 49.73,
+   "w1": 1.03,
+   "m1": 1.36,
+   "m3": -3.15,
+   "m6": -0.12,
+   "y1": 8.24,
+   "y2": 23.73,
+   "y3": 49.76,
    "y5": null,
-   "ytd": 9.42,
-   "since": 69.16
+   "ytd": 9.11,
+   "since": 68.68
   },
   "rank": {
-   "m1": "132",
-   "sc": "360"
+   "m1": "64",
+   "sc": "177"
   },
   "sharp": "0.442",
   "mdd": "11.0422",
@@ -12442,7 +12442,7 @@
   "catName": "纳斯达克生物科技",
   "indexName": "纳斯达克生物科技指数",
   "indexCode": "NBI",
-  "te": "2.03%",
+  "te": "",
   "feeTotal": "0.45%",
   "company": "汇添富基金",
   "manager": "乐无穹",
@@ -12537,7 +12537,7 @@
   "catName": "纳斯达克科技",
   "indexName": "纳斯达克科技市值加权指数",
   "indexCode": "NDXTMC",
-  "te": "3.11%",
+  "te": "",
   "feeTotal": "0.88%",
   "company": "景顺长城基金",
   "manager": "汪洋,张晓南",
@@ -12727,7 +12727,7 @@
   "catName": "标普500",
   "indexName": "标准普尔500指数",
   "indexCode": "SPX",
-  "te": "1.28%",
+  "te": "",
   "feeTotal": "0.56%",
   "company": "博时基金",
   "manager": "万琼",
@@ -12851,9 +12851,9 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "2.0377",
-  "navDate": "2026-12-28",
-  "dayChg": -0.6,
+  "nav": "2.0117",
+  "navDate": "2026-12-29",
+  "dayChg": -1.28,
   "r": {
    "w1": null,
    "m1": null,
@@ -12864,11 +12864,11 @@
    "y3": null,
    "y5": null,
    "ytd": null,
-   "since": -0.23
+   "since": -1.5
   },
   "rank": {
    "m1": "",
-   "sc": "87"
+   "sc": "12"
   },
   "sharp": "--",
   "mdd": "--",
@@ -13161,9 +13161,9 @@
     "url": "https://fund.eastmoney.com/gonggao/096001,AN202612301833348850.html"
    },
    {
-    "date": "2026-12-26",
-    "title": "大成基金管理有限公司关于旗下部分基金估值调整情况的公告",
-    "url": "https://fund.eastmoney.com/gonggao/096001,AN202612261833163278.html"
+    "date": "2026-12-30",
+    "title": "大成基金管理有限公司关于旗下部分基金增加T类基金份额并根据《公开募集证券投资基金销售费用管理规定》等法律法规修改基金合同等法律文件的公告",
+    "url": "https://fund.eastmoney.com/gonggao/096001,AN202612291833319266.html"
    }
   ],
   "changed": false
@@ -13298,11 +13298,11 @@
     "chgType": "减持"
    },
    {
-    "code": "TSLA",
-    "name": "特斯拉",
+    "code": "AMD",
+    "name": "超威半导体",
     "pct": 1.37,
-    "chg": "-0.29",
-    "chgType": "减持"
+    "chg": "--",
+    "chgType": "--"
    }
   ],
   "fofHoldings": [],
