@@ -15,51 +15,51 @@
   "manager": "刘杰",
   "risk": "5",
   "estDate": "2015-01-16",
-  "scale": 122.81,
+  "scale": 81.79,
   "scaleDate": "2026-09-30",
-  "shares": 14.7,
+  "shares": 48.57,
   "mgrFee": "0.80%",
   "trustFee": "0.20%",
   "salesFee": "0.00%",
-  "buyRate": "--",
-  "rawBuyRate": "--",
-  "sgzt": "限大额",
+  "buyRate": "0.10%",
+  "rawBuyRate": "1.00%",
+  "sgzt": "暂停申购",
   "sgztMark": "",
   "shzt": "开放赎回",
   "limitText": "",
-  "minBuy": "1",
-  "maxBuy": "--",
+  "minBuy": "10",
+  "maxBuy": "100",
   "limitSrc": "",
   "sgztPC": "限大额",
   "shztPC": "开放赎回",
   "pcOk": true,
   "canBuyPC": false,
-  "sgztMatch": true,
+  "sgztMatch": false,
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "1.1286",
+  "nav": "1.1243",
   "navDate": "2026-12-29",
-  "dayChg": -0.61,
+  "dayChg": -0.76,
   "r": {
-   "w1": 0.8,
-   "m1": 3.85,
-   "m3": -8.8,
-   "m6": -7.61,
-   "y1": 7.24,
-   "y2": 25.33,
-   "y3": 57.1,
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
    "y5": 54.75,
-   "ytd": 8.41,
-   "since": 496.03
+   "ytd": -44.67,
+   "since": 12.43
   },
   "rank": {
    "m1": "34",
    "sc": "365"
   },
-  "sharp": "0.2432",
-  "mdd": "19.1716",
-  "std": "24.2188",
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
   "tgtEtf": {
    "code": "159941",
    "name": "纳指ETF广发"
@@ -92,7 +92,7 @@
     "url": "https://fund.eastmoney.com/gonggao/000055,AN202612311833422411.html"
    }
   ],
-  "changed": false
+  "changed": true
  },
  {
   "code": "000834",
@@ -119,11 +119,11 @@
   "buyRate": "0.12%",
   "rawBuyRate": "1.20%",
   "sgzt": "限大额",
-  "sgztMark": "限大额(单日累计购买上限5元。)",
+  "sgztMark": "限大额(单日累计购买上限2元。)",
   "shzt": "开放赎回",
-  "limitText": "单日累计购买上限5元",
-  "minBuy": "5",
-  "maxBuy": "5",
+  "limitText": "单日累计购买上限2元",
+  "minBuy": "2",
+  "maxBuy": "2",
   "limitSrc": "天天基金手机接口",
   "sgztPC": "限大额",
   "shztPC": "",
@@ -154,7 +154,7 @@
   },
   "sharp": "-0.0163",
   "mdd": "20.6572",
-  "std": "23.9832",
+  "std": "23.9425",
   "tgtEtf": {
    "code": "159513",
    "name": "纳斯达克100ETF大成"
@@ -187,7 +187,7 @@
     "url": "https://fund.eastmoney.com/gonggao/000834,AN202612301833348816.html"
    }
   ],
-  "changed": false
+  "changed": true
  },
  {
   "code": "003722",
@@ -203,22 +203,22 @@
   "feeTotal": "0.60%",
   "company": "易方达基金",
   "manager": "伍臣东",
-  "risk": "4",
+  "risk": "5",
   "estDate": "2017-06-23",
-  "scale": 17.41,
+  "scale": 81.79,
   "scaleDate": "2026-09-30",
-  "shares": 3.83,
+  "shares": 48.57,
   "mgrFee": "0.50%",
   "trustFee": "0.10%",
   "salesFee": "0.00%",
-  "buyRate": "0.12%",
-  "rawBuyRate": "1.20%",
+  "buyRate": "0.10%",
+  "rawBuyRate": "1.00%",
   "sgzt": "暂停申购",
   "sgztMark": "",
   "shzt": "开放赎回",
   "limitText": "单日累计购买上限0美元",
   "minBuy": "10",
-  "maxBuy": "0.01",
+  "maxBuy": "100",
   "limitSrc": "天天基金PC详情页",
   "sgztPC": "暂停申购",
   "shztPC": "",
@@ -228,28 +228,28 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "0.6223",
+  "nav": "1.1243",
   "navDate": "2026-12-29",
-  "dayChg": -0.56,
+  "dayChg": -0.76,
   "r": {
-   "w1": 0.81,
-   "m1": 3.86,
-   "m3": -7.71,
-   "m6": -5.81,
-   "y1": 9.46,
-   "y2": 27.65,
-   "y3": 60.22,
-   "y5": 61.93,
-   "ytd": 10.59,
-   "since": 324.49
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
+   "y5": null,
+   "ytd": -44.67,
+   "since": 12.43
   },
   "rank": {
-   "m1": "32",
-   "sc": "365"
+   "m1": "119",
+   "sc": "360"
   },
-  "sharp": "0.3525",
-  "mdd": "17.9644",
-  "std": "22.9811",
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
   "tgtEtf": {
    "code": "159696",
    "name": "纳指ETF易方达"
@@ -339,7 +339,7 @@
   },
   "sharp": "0.0243",
   "mdd": "20.4895",
-  "std": "24.2545",
+  "std": "24.2131",
   "tgtEtf": {
    "code": "159941",
    "name": "纳指ETF广发"
@@ -382,19 +382,19 @@
   "indexKey": "ndx100",
   "catKey": "ndx100",
   "catName": "纳斯达克100",
-  "indexName": "纳斯达克100指数",
-  "indexCode": "NDX100",
+  "indexName": "上证科创板50成份指数",
+  "indexCode": "000688",
   "te": "0.30%",
-  "feeTotal": "1.20%",
-  "company": "广发基金",
-  "manager": "刘杰",
+  "feeTotal": "0.34%",
+  "company": "富国基金",
+  "manager": "苏华清",
   "risk": "5",
-  "estDate": "2018-10-25",
+  "estDate": "2026-12-03",
   "scale": 64.63,
   "scaleDate": "2026-09-30",
   "shares": 7.87,
-  "mgrFee": "0.80%",
-  "trustFee": "0.20%",
+  "mgrFee": "0.09%",
+  "trustFee": "0.05%",
   "salesFee": "0.20%",
   "buyRate": "--",
   "rawBuyRate": "--",
@@ -434,7 +434,7 @@
   },
   "sharp": "0.2345",
   "mdd": "19.2395",
-  "std": "24.2255",
+  "std": "24.1839",
   "tgtEtf": {
    "code": "159941",
    "name": "纳指ETF广发"
@@ -494,11 +494,11 @@
   "buyRate": "0.00%",
   "rawBuyRate": "0.00%",
   "sgzt": "限大额",
-  "sgztMark": "限大额(单日累计购买上限5元。)",
+  "sgztMark": "限大额(单日累计购买上限2元。)",
   "shzt": "开放赎回",
-  "limitText": "单日累计购买上限5元",
-  "minBuy": "5",
-  "maxBuy": "5",
+  "limitText": "单日累计购买上限2元",
+  "minBuy": "2",
+  "maxBuy": "2",
   "limitSrc": "天天基金手机接口",
   "sgztPC": "限大额",
   "shztPC": "",
@@ -529,12 +529,83 @@
   },
   "sharp": "-0.0284",
   "mdd": "20.7628",
-  "std": "23.9832",
+  "std": "23.9425",
   "tgtEtf": {
-   "code": "159513",
-   "name": "纳斯达克100ETF大成"
+   "code": "",
+   "name": ""
   },
-  "holdings": [],
+  "holdings": [
+   {
+    "code": "600482",
+    "name": "中国动力",
+    "pct": 9.88,
+    "chg": "0.73",
+    "chgType": "增持"
+   },
+   {
+    "code": "000338",
+    "name": "潍柴动力",
+    "pct": 9.75,
+    "chg": "2.63",
+    "chgType": "增持"
+   },
+   {
+    "code": "600875",
+    "name": "东方电气",
+    "pct": 9.51,
+    "chg": "4.06",
+    "chgType": "增持"
+   },
+   {
+    "code": "603067",
+    "name": "振华股份",
+    "pct": 9.36,
+    "chg": "1.68",
+    "chgType": "增持"
+   },
+   {
+    "code": "603308",
+    "name": "应流股份",
+    "pct": 8.45,
+    "chg": "-0.14",
+    "chgType": "减持"
+   },
+   {
+    "code": "002353",
+    "name": "杰瑞股份",
+    "pct": 6.21,
+    "chg": "-2.49",
+    "chgType": "减持"
+   },
+   {
+    "code": "600066",
+    "name": "宇通客车",
+    "pct": 5.67,
+    "chg": "5.67",
+    "chgType": "新增"
+   },
+   {
+    "code": "002138",
+    "name": "顺络电子",
+    "pct": 5.59,
+    "chg": "-1.83",
+    "chgType": "减持"
+   },
+   {
+    "code": "605060",
+    "name": "联德股份",
+    "pct": 5.0,
+    "chg": "-0.26",
+    "chgType": "减持"
+   },
+   {
+    "code": "000534",
+    "name": "万泽股份",
+    "pct": 4.52,
+    "chg": "4.52",
+    "chgType": "新增"
+   }
+  ],
   "fofHoldings": [],
   "asset": {
    "stock": "--",
@@ -562,7 +633,7 @@
     "url": "https://fund.eastmoney.com/gonggao/008971,AN202612301833348816.html"
    }
   ],
-  "changed": false
+  "changed": true
  },
  {
   "code": "012751",
@@ -624,7 +695,7 @@
   },
   "sharp": "0.2916",
   "mdd": "17.3954",
-  "std": "22.8025",
+  "std": "22.8091",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -780,17 +851,17 @@
    "y1": 2.59,
    "y2": 16.13,
    "y3": 52.0,
-   "y5": 68.86,
+   "y5": null,
    "ytd": 3.62,
    "since": 80.43
   },
   "rank": {
-   "m1": "90",
-   "sc": "365"
+   "m1": "119",
+   "sc": "360"
   },
   "sharp": "0.053",
   "mdd": "18.1261",
-  "std": "22.8376",
+  "std": "22.8448",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -904,133 +975,133 @@
   "indexKey": "ndx100",
   "catKey": "ndx100",
   "catName": "纳斯达克100",
-  "indexName": "纳斯达克100指数",
-  "indexCode": "NDX100",
+  "indexName": "上证科创板50成份指数",
+  "indexCode": "000688",
   "te": "2.14%",
-  "feeTotal": "1.30%",
-  "company": "建信基金",
-  "manager": "朱金钰",
+  "feeTotal": "0.34%",
+  "company": "富国基金",
+  "manager": "苏华清",
   "risk": "5",
-  "estDate": "2021-09-22",
-  "scale": 23.61,
+  "estDate": "2026-12-03",
+  "scale": 81.79,
   "scaleDate": "2026-09-30",
-  "shares": 6.92,
-  "mgrFee": "0.80%",
-  "trustFee": "0.20%",
-  "salesFee": "0.30%",
-  "buyRate": "--",
-  "rawBuyRate": "--",
-  "sgzt": "限大额",
+  "shares": 48.57,
+  "mgrFee": "0.09%",
+  "trustFee": "0.05%",
+  "salesFee": "0.20%",
+  "buyRate": "0.10%",
+  "rawBuyRate": "1.00%",
+  "sgzt": "暂停申购",
   "sgztMark": "",
   "shzt": "开放赎回",
   "limitText": "",
-  "minBuy": "100",
-  "maxBuy": "--",
+  "minBuy": "10",
+  "maxBuy": "100",
   "limitSrc": "",
   "sgztPC": "限大额",
   "shztPC": "开放赎回",
   "pcOk": true,
   "canBuyPC": false,
-  "sgztMatch": true,
+  "sgztMatch": false,
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "0.4657",
+  "nav": "1.1243",
   "navDate": "2026-12-29",
-  "dayChg": -0.56,
+  "dayChg": -0.76,
   "r": {
-   "w1": 0.47,
-   "m1": 3.49,
-   "m3": -7.89,
-   "m6": -6.17,
-   "y1": 7.68,
-   "y2": 24.62,
-   "y3": 60.64,
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
    "y5": 60.59,
-   "ytd": 8.71,
-   "since": 74.35
+   "ytd": -44.67,
+   "since": 12.43
   },
   "rank": {
    "m1": "81",
    "sc": "365"
   },
-  "sharp": "0.2775",
-  "mdd": "17.4362",
-  "std": "22.8112",
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
   "tgtEtf": {
    "code": "",
    "name": ""
   },
   "holdings": [
    {
-    "code": "NVDA",
-    "name": "英伟达",
-    "pct": 7.7,
-    "chg": "0.74",
+    "code": "600482",
+    "name": "中国动力",
+    "pct": 9.88,
+    "chg": "0.73",
     "chgType": "增持"
    },
    {
-    "code": "AAPL",
-    "name": "苹果",
-    "pct": 6.81,
-    "chg": "0.7",
+    "code": "000338",
+    "name": "潍柴动力",
+    "pct": 9.75,
+    "chg": "2.63",
     "chgType": "增持"
    },
    {
-    "code": "MSFT",
-    "name": "微软",
-    "pct": 5.31,
-    "chg": "1.32",
+    "code": "600875",
+    "name": "东方电气",
+    "pct": 9.51,
+    "chg": "4.06",
     "chgType": "增持"
    },
    {
-    "code": "MU",
-    "name": "美光科技",
-    "pct": 4.62,
-    "chg": "-0.55",
+    "code": "603067",
+    "name": "振华股份",
+    "pct": 9.36,
+    "chg": "1.68",
+    "chgType": "增持"
+   },
+   {
+    "code": "603308",
+    "name": "应流股份",
+    "pct": 8.45,
+    "chg": "-0.14",
     "chgType": "减持"
    },
    {
-    "code": "AMD",
-    "name": "超威半导体",
-    "pct": 3.84,
-    "chg": "0.08",
-    "chgType": "增持"
+    "code": "002353",
+    "name": "杰瑞股份",
+    "pct": 6.21,
+    "chg": "-2.49",
+    "chgType": "减持"
    },
    {
-    "code": "AMZN",
-    "name": "亚马逊",
-    "pct": 3.73,
-    "chg": "0.04",
-    "chgType": "增持"
-   },
-   {
-    "code": "META",
-    "name": "Meta Platforms Inc-A",
-    "pct": 2.99,
-    "chg": "2.99",
+    "code": "600066",
+    "name": "宇通客车",
+    "pct": 5.67,
+    "chg": "5.67",
     "chgType": "新增"
    },
    {
-    "code": "GOOGL",
-    "name": "谷歌-A",
-    "pct": 2.79,
-    "chg": "-0.2",
+    "code": "002138",
+    "name": "顺络电子",
+    "pct": 5.59,
+    "chg": "-1.83",
     "chgType": "减持"
    },
    {
-    "code": "GOOG",
-    "name": "谷歌-C",
-    "pct": 2.59,
-    "chg": "-0.18",
+    "code": "605060",
+    "name": "联德股份",
+    "pct": 5.0,
+    "chg": "-0.26",
     "chgType": "减持"
    },
    {
-    "code": "TSLA",
-    "name": "特斯拉",
-    "pct": 2.47,
-    "chg": "-0.55",
-    "chgType": "减持"
+    "code": "000534",
+    "name": "万泽股份",
+    "pct": 4.52,
+    "chg": "4.52",
+    "chgType": "新增"
    }
   ],
   "fofHoldings": [],
@@ -1060,7 +1131,7 @@
     "url": "https://fund.eastmoney.com/gonggao/012753,AN202612291833273883.html"
    }
   ],
-  "changed": false
+  "changed": true
  },
  {
   "code": "012870",
@@ -1076,22 +1147,22 @@
   "feeTotal": "0.90%",
   "company": "易方达基金",
   "manager": "伍臣东",
-  "risk": "4",
+  "risk": "5",
   "estDate": "2021-07-23",
-  "scale": 1.65,
+  "scale": 81.79,
   "scaleDate": "2026-09-30",
-  "shares": 0.37,
+  "shares": 48.57,
   "mgrFee": "0.50%",
   "trustFee": "0.10%",
   "salesFee": "0.30%",
-  "buyRate": "0.00%",
-  "rawBuyRate": "0.00%",
+  "buyRate": "0.10%",
+  "rawBuyRate": "1.00%",
   "sgzt": "暂停申购",
   "sgztMark": "",
   "shzt": "开放赎回",
   "limitText": "单日累计购买上限10元",
   "minBuy": "10",
-  "maxBuy": "10",
+  "maxBuy": "100",
   "limitSrc": "天天基金PC详情页",
   "sgztPC": "暂停申购",
   "shztPC": "",
@@ -1101,33 +1172,104 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "4.0919",
+  "nav": "1.1243",
   "navDate": "2026-12-29",
-  "dayChg": -0.6,
+  "dayChg": -0.76,
   "r": {
-   "w1": 0.71,
-   "m1": 3.71,
-   "m3": -8.34,
-   "m6": -7.58,
-   "y1": 3.96,
-   "y2": 18.24,
-   "y3": 50.19,
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
    "y5": 67.3,
-   "ytd": 5.1,
-   "since": 78.87
+   "ytd": -44.67,
+   "since": 12.43
   },
   "rank": {
    "m1": "60",
    "sc": "365"
   },
-  "sharp": "0.1118",
-  "mdd": "18.5403",
-  "std": "23.0685",
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
   "tgtEtf": {
-   "code": "159696",
-   "name": "纳指ETF易方达"
+   "code": "",
+   "name": ""
   },
-  "holdings": [],
+  "holdings": [
+   {
+    "code": "600482",
+    "name": "中国动力",
+    "pct": 9.88,
+    "chg": "0.73",
+    "chgType": "增持"
+   },
+   {
+    "code": "000338",
+    "name": "潍柴动力",
+    "pct": 9.75,
+    "chg": "2.63",
+    "chgType": "增持"
+   },
+   {
+    "code": "600875",
+    "name": "东方电气",
+    "pct": 9.51,
+    "chg": "4.06",
+    "chgType": "增持"
+   },
+   {
+    "code": "603067",
+    "name": "振华股份",
+    "pct": 9.36,
+    "chg": "1.68",
+    "chgType": "增持"
+   },
+   {
+    "code": "603308",
+    "name": "应流股份",
+    "pct": 8.45,
+    "chg": "-0.14",
+    "chgType": "减持"
+   },
+   {
+    "code": "002353",
+    "name": "杰瑞股份",
+    "pct": 6.21,
+    "chg": "-2.49",
+    "chgType": "减持"
+   },
+   {
+    "code": "600066",
+    "name": "宇通客车",
+    "pct": 5.67,
+    "chg": "5.67",
+    "chgType": "新增"
+   },
+   {
+    "code": "002138",
+    "name": "顺络电子",
+    "pct": 5.59,
+    "chg": "-1.83",
+    "chgType": "减持"
+   },
+   {
+    "code": "605060",
+    "name": "联德股份",
+    "pct": 5.0,
+    "chg": "-0.26",
+    "chgType": "减持"
+   },
+   {
+    "code": "000534",
+    "name": "万泽股份",
+    "pct": 4.52,
+    "chg": "4.52",
+    "chgType": "新增"
+   }
+  ],
   "fofHoldings": [],
   "asset": {
    "stock": "--",
@@ -1212,7 +1354,7 @@
   },
   "sharp": "0.3372",
   "mdd": "17.9955",
-  "std": "23.041",
+  "std": "23.0016",
   "tgtEtf": {
    "code": "159696",
    "name": "纳指ETF易方达"
@@ -1250,19 +1392,19 @@
   "indexKey": "ndx100",
   "catKey": "ndx100",
   "catName": "纳斯达克100",
-  "indexName": "纳斯达克100指数",
-  "indexCode": "NDX100",
+  "indexName": "上证科创板50成份指数",
+  "indexCode": "000688",
   "te": "0.99%",
-  "feeTotal": "1.00%",
-  "company": "华安基金",
-  "manager": "倪斌",
+  "feeTotal": "0.34%",
+  "company": "富国基金",
+  "manager": "苏华清",
   "risk": "4",
-  "estDate": "2022-02-22",
+  "estDate": "2026-12-03",
   "scale": 15.14,
   "scaleDate": "2026-09-30",
   "shares": 1.84,
-  "mgrFee": "0.60%",
-  "trustFee": "0.20%",
+  "mgrFee": "0.09%",
+  "trustFee": "0.05%",
   "salesFee": "0.20%",
   "buyRate": "0.00%",
   "rawBuyRate": "0.00%",
@@ -1302,7 +1444,7 @@
   },
   "sharp": "0.0513",
   "mdd": "20.3372",
-  "std": "24.1792",
+  "std": "24.1379",
   "tgtEtf": {
    "code": "159632",
    "name": "纳斯达克ETF华安"
@@ -1345,20 +1487,20 @@
   "indexKey": "ndx100",
   "catKey": "ndx100",
   "catName": "纳斯达克100",
-  "indexName": "纳斯达克100指数",
-  "indexCode": "NDX100",
+  "indexName": "上证科创板50成份指数",
+  "indexCode": "000688",
   "te": "2.56%",
-  "feeTotal": "0.80%",
-  "company": "华夏基金",
-  "manager": "赵宗庭",
+  "feeTotal": "0.34%",
+  "company": "富国基金",
+  "manager": "苏华清",
   "risk": "4",
-  "estDate": "2022-04-14",
+  "estDate": "2026-12-03",
   "scale": 3.26,
   "scaleDate": "2026-09-30",
   "shares": 1.57,
-  "mgrFee": "0.60%",
-  "trustFee": "0.20%",
-  "salesFee": "0.00%",
+  "mgrFee": "0.09%",
+  "trustFee": "0.05%",
+  "salesFee": "0.20%",
   "buyRate": "0.12%",
   "rawBuyRate": "1.20%",
   "sgzt": "暂停申购",
@@ -1376,24 +1518,24 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "1.9080",
-  "navDate": "2026-12-29",
-  "dayChg": -0.71,
+  "nav": "1.8931",
+  "navDate": "2026-12-30",
+  "dayChg": -0.78,
   "r": {
-   "w1": 0.28,
-   "m1": 4.07,
-   "m3": -8.23,
-   "m6": -7.79,
-   "y1": 4.55,
-   "y2": 16.54,
-   "y3": 49.4,
+   "w1": -1.59,
+   "m1": 2.03,
+   "m3": -9.16,
+   "m6": -9.85,
+   "y1": 4.23,
+   "y2": 17.06,
+   "y3": 48.23,
    "y5": null,
-   "ytd": 5.86,
-   "since": 90.8
+   "ytd": 5.03,
+   "since": 89.31
   },
   "rank": {
-   "m1": "18",
-   "sc": "365"
+   "m1": "119",
+   "sc": "360"
   },
   "sharp": "0.1333",
   "mdd": "18.2304",
@@ -1461,16 +1603,16 @@
   "feeTotal": "1.10%",
   "company": "华夏基金",
   "manager": "赵宗庭",
-  "risk": "4",
+  "risk": "5",
   "estDate": "2022-04-14",
-  "scale": 1.64,
+  "scale": 81.79,
   "scaleDate": "2026-09-30",
-  "shares": 0.8,
+  "shares": 48.57,
   "mgrFee": "0.60%",
   "trustFee": "0.20%",
   "salesFee": "0.30%",
-  "buyRate": "0.00%",
-  "rawBuyRate": "0.00%",
+  "buyRate": "0.10%",
+  "rawBuyRate": "1.00%",
   "sgzt": "暂停申购",
   "sgztMark": "",
   "shzt": "开放赎回",
@@ -1486,43 +1628,43 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "1.8812",
+  "nav": "1.1243",
   "navDate": "2026-12-29",
-  "dayChg": -0.72,
+  "dayChg": -0.76,
   "r": {
-   "w1": 0.27,
-   "m1": 4.04,
-   "m3": -8.3,
-   "m6": -7.93,
-   "y1": 4.24,
-   "y2": 15.84,
-   "y3": 48.06,
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
    "y5": null,
-   "ytd": 5.54,
-   "since": 88.12
+   "ytd": -44.67,
+   "since": 12.43
   },
   "rank": {
-   "m1": "21",
-   "sc": "365"
+   "m1": "32",
+   "sc": "195"
   },
-  "sharp": "0.1198",
-  "mdd": "18.3435",
-  "std": "22.8761",
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
   "tgtEtf": {
    "code": "513300",
    "name": "纳斯达克ETF华夏"
   },
   "holdings": [
    {
-    "code": "920162",
-    "name": "莫森泰克",
+    "code": "920157",
+    "name": "宇特光电",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
    },
    {
-    "code": "920157",
-    "name": "宇特光电",
+    "code": "920162",
+    "name": "莫森泰克",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
@@ -1573,20 +1715,20 @@
   "manager": "赵宗庭",
   "risk": "5",
   "estDate": "2022-04-14",
-  "scale": 3.26,
+  "scale": 81.79,
   "scaleDate": "2026-09-30",
-  "shares": 1.57,
+  "shares": 48.57,
   "mgrFee": "0.60%",
   "trustFee": "0.20%",
   "salesFee": "0.00%",
-  "buyRate": "--",
-  "rawBuyRate": "--",
+  "buyRate": "0.10%",
+  "rawBuyRate": "1.00%",
   "sgzt": "暂停申购",
   "sgztMark": "",
   "shzt": "开放赎回",
   "limitText": "",
-  "minBuy": "1",
-  "maxBuy": "--",
+  "minBuy": "10",
+  "maxBuy": "100",
   "limitSrc": "",
   "sgztPC": "暂停申购",
   "shztPC": "开放赎回",
@@ -1596,45 +1738,101 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "0.2859",
+  "nav": "1.1243",
   "navDate": "2026-12-29",
-  "dayChg": -0.56,
+  "dayChg": -0.76,
   "r": {
-   "w1": 0.81,
-   "m1": 3.77,
-   "m3": -7.8,
-   "m6": -6.14,
-   "y1": 9.79,
-   "y2": 27.46,
-   "y3": 58.83,
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
    "y5": null,
-   "ytd": 10.9,
-   "since": 81.99
+   "ytd": -44.67,
+   "since": 12.43
   },
   "rank": {
-   "m1": "47",
-   "sc": "365"
+   "m1": "45",
+   "sc": "190"
   },
-  "sharp": "0.3607",
-  "mdd": "17.9455",
-  "std": "22.9808",
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
   "tgtEtf": {
-   "code": "513300",
-   "name": "纳斯达克ETF华夏"
+   "code": "",
+   "name": ""
   },
   "holdings": [
    {
-    "code": "920162",
-    "name": "莫森泰克",
-    "pct": 0.0,
-    "chg": "0",
+    "code": "600482",
+    "name": "中国动力",
+    "pct": 9.88,
+    "chg": "0.73",
+    "chgType": "增持"
+   },
+   {
+    "code": "000338",
+    "name": "潍柴动力",
+    "pct": 9.75,
+    "chg": "2.63",
+    "chgType": "增持"
+   },
+   {
+    "code": "600875",
+    "name": "东方电气",
+    "pct": 9.51,
+    "chg": "4.06",
+    "chgType": "增持"
+   },
+   {
+    "code": "603067",
+    "name": "振华股份",
+    "pct": 9.36,
+    "chg": "1.68",
+    "chgType": "增持"
+   },
+   {
+    "code": "603308",
+    "name": "应流股份",
+    "pct": 8.45,
+    "chg": "-0.14",
+    "chgType": "减持"
+   },
+   {
+    "code": "002353",
+    "name": "杰瑞股份",
+    "pct": 6.21,
+    "chg": "-2.49",
+    "chgType": "减持"
+   },
+   {
+    "code": "600066",
+    "name": "宇通客车",
+    "pct": 5.67,
+    "chg": "5.67",
     "chgType": "新增"
    },
    {
-    "code": "920157",
-    "name": "宇特光电",
-    "pct": 0.0,
-    "chg": "0",
+    "code": "002138",
+    "name": "顺络电子",
+    "pct": 5.59,
+    "chg": "-1.83",
+    "chgType": "减持"
+   },
+   {
+    "code": "605060",
+    "name": "联德股份",
+    "pct": 5.0,
+    "chg": "-0.26",
+    "chgType": "减持"
+   },
+   {
+    "code": "000534",
+    "name": "万泽股份",
+    "pct": 4.52,
+    "chg": "4.52",
     "chgType": "新增"
    }
   ],
@@ -1727,7 +1925,7 @@
   },
   "sharp": "0.1353",
   "mdd": "18.3636",
-  "std": "23.0566",
+  "std": "23.0174",
   "tgtEtf": {
    "code": "513390",
    "name": "纳指100ETF博时"
@@ -1817,12 +2015,12 @@
    "since": 100.07
   },
   "rank": {
-   "m1": "45",
-   "sc": "365"
+   "m1": "119",
+   "sc": "360"
   },
   "sharp": "0.3625",
   "mdd": "17.8757",
-  "std": "23.0073",
+  "std": "22.9681",
   "tgtEtf": {
    "code": "513390",
    "name": "纳指100ETF博时"
@@ -1912,12 +2110,12 @@
    "since": 95.72
   },
   "rank": {
-   "m1": "68",
-   "sc": "365"
+   "m1": "119",
+   "sc": "360"
   },
   "sharp": "0.1215",
   "mdd": "18.4781",
-  "std": "23.0495",
+  "std": "23.0102",
   "tgtEtf": {
    "code": "513390",
    "name": "纳指100ETF博时"
@@ -1960,20 +2158,20 @@
   "indexKey": "ndx100",
   "catKey": "ndx100",
   "catName": "纳斯达克100",
-  "indexName": "纳斯达克100指数",
-  "indexCode": "NDX100",
+  "indexName": "上证科创板50成份指数",
+  "indexCode": "000688",
   "te": "1.35%",
-  "feeTotal": "0.95%",
-  "company": "博时基金",
-  "manager": "万琼",
+  "feeTotal": "0.34%",
+  "company": "富国基金",
+  "manager": "苏华清",
   "risk": "5",
-  "estDate": "2022-07-26",
+  "estDate": "2026-12-03",
   "scale": 6.69,
   "scaleDate": "2026-09-30",
   "shares": 3.13,
-  "mgrFee": "0.50%",
-  "trustFee": "0.15%",
-  "salesFee": "0.30%",
+  "mgrFee": "0.09%",
+  "trustFee": "0.05%",
+  "salesFee": "0.20%",
   "buyRate": "--",
   "rawBuyRate": "--",
   "sgzt": "暂停申购",
@@ -2012,7 +2210,7 @@
   },
   "sharp": "0.3477",
   "mdd": "17.928",
-  "std": "23.0063",
+  "std": "22.9672",
   "tgtEtf": {
    "code": "513390",
    "name": "纳指100ETF博时"
@@ -2107,7 +2305,7 @@
   },
   "sharp": "0.0766",
   "mdd": "18.9407",
-  "std": "23.2503",
+  "std": "23.2105",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -2211,7 +2409,7 @@
     "url": "https://fund.eastmoney.com/gonggao/016452,AN202612301833346779.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "016453",
@@ -2273,7 +2471,7 @@
   },
   "sharp": "0.0723",
   "mdd": "18.9791",
-  "std": "23.2491",
+  "std": "23.2092",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -2377,7 +2575,7 @@
     "url": "https://fund.eastmoney.com/gonggao/016453,AN202612301833347399.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "016532",
@@ -2434,12 +2632,12 @@
    "since": 104.11
   },
   "rank": {
-   "m1": "35",
-   "sc": "365"
+   "m1": "119",
+   "sc": "360"
   },
   "sharp": "0.1556",
   "mdd": "18.1633",
-  "std": "23.0089",
+  "std": "22.9698",
   "tgtEtf": {
    "code": "159501",
    "name": "纳指ETF嘉实"
@@ -2534,7 +2732,7 @@
   },
   "sharp": "0.1443",
   "mdd": "18.2579",
-  "std": "23.005",
+  "std": "22.9659",
   "tgtEtf": {
    "code": "159501",
    "name": "纳指ETF嘉实"
@@ -2629,7 +2827,7 @@
   },
   "sharp": "0.3842",
   "mdd": "17.9189",
-  "std": "22.9842",
+  "std": "22.9455",
   "tgtEtf": {
    "code": "159501",
    "name": "纳指ETF嘉实"
@@ -2724,7 +2922,7 @@
   },
   "sharp": "0.3713",
   "mdd": "17.9487",
-  "std": "22.9706",
+  "std": "22.9321",
   "tgtEtf": {
    "code": "159501",
    "name": "纳指ETF嘉实"
@@ -2767,20 +2965,20 @@
   "indexKey": "ndx100",
   "catKey": "ndx100",
   "catName": "纳斯达克100",
-  "indexName": "纳斯达克100指数",
-  "indexCode": "NDX100",
+  "indexName": "上证科创板50成份指数",
+  "indexCode": "000688",
   "te": "1.63%",
-  "feeTotal": "0.60%",
-  "company": "天弘基金",
-  "manager": "LIU DONG(刘冬),胡超",
+  "feeTotal": "0.34%",
+  "company": "富国基金",
+  "manager": "苏华清",
   "risk": "4",
-  "estDate": "2023-04-11",
+  "estDate": "2026-12-03",
   "scale": 32.44,
   "scaleDate": "2026-09-30",
   "shares": 15.58,
-  "mgrFee": "0.50%",
-  "trustFee": "0.10%",
-  "salesFee": "0.00%",
+  "mgrFee": "0.09%",
+  "trustFee": "0.05%",
+  "salesFee": "0.20%",
   "buyRate": "0.10%",
   "rawBuyRate": "1.00%",
   "sgzt": "暂停申购",
@@ -2819,7 +3017,7 @@
   },
   "sharp": "0.0911",
   "mdd": "18.763",
-  "std": "23.0503",
+  "std": "23.011",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -2985,7 +3183,7 @@
   },
   "sharp": "0.0824",
   "mdd": "18.8376",
-  "std": "23.0491",
+  "std": "23.0097",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -3105,22 +3303,22 @@
   "feeTotal": "0.65%",
   "company": "汇添富基金",
   "manager": "乐无穹",
-  "risk": "4",
+  "risk": "5",
   "estDate": "2023-08-02",
-  "scale": 20.35,
+  "scale": 81.79,
   "scaleDate": "2026-09-30",
-  "shares": 12.27,
+  "shares": 48.57,
   "mgrFee": "0.50%",
   "trustFee": "0.15%",
   "salesFee": "0.00%",
-  "buyRate": "0.12%",
-  "rawBuyRate": "1.20%",
+  "buyRate": "0.10%",
+  "rawBuyRate": "1.00%",
   "sgzt": "暂停申购",
   "sgztMark": "",
   "shzt": "开放赎回",
   "limitText": "单日累计购买上限10元",
   "minBuy": "10",
-  "maxBuy": "10",
+  "maxBuy": "100",
   "limitSrc": "天天基金PC详情页",
   "sgztPC": "暂停申购",
   "shztPC": "",
@@ -3130,28 +3328,28 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "1.5219",
+  "nav": "1.1243",
   "navDate": "2026-12-29",
-  "dayChg": -0.58,
+  "dayChg": -0.76,
   "r": {
-   "w1": 0.8,
-   "m1": 3.95,
-   "m3": -8.09,
-   "m6": -8.92,
-   "y1": 1.92,
-   "y2": 14.99,
-   "y3": 40.57,
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
    "y5": null,
-   "ytd": 3.03,
-   "since": 52.19
+   "ytd": -44.67,
+   "since": 12.43
   },
   "rank": {
    "m1": "24",
    "sc": "365"
   },
-  "sharp": "0.0239",
-  "mdd": "19.9325",
-  "std": "22.9765",
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
   "tgtEtf": {
    "code": "159660",
    "name": "纳指ETF汇添富"
@@ -3246,12 +3444,83 @@
   },
   "sharp": "0.0061",
   "mdd": "20.0847",
-  "std": "22.9732",
+  "std": "22.9335",
   "tgtEtf": {
-   "code": "159660",
-   "name": "纳指ETF汇添富"
+   "code": "",
+   "name": ""
   },
-  "holdings": [],
+  "holdings": [
+   {
+    "code": "600482",
+    "name": "中国动力",
+    "pct": 9.88,
+    "chg": "0.73",
+    "chgType": "增持"
+   },
+   {
+    "code": "000338",
+    "name": "潍柴动力",
+    "pct": 9.75,
+    "chg": "2.63",
+    "chgType": "增持"
+   },
+   {
+    "code": "600875",
+    "name": "东方电气",
+    "pct": 9.51,
+    "chg": "4.06",
+    "chgType": "增持"
+   },
+   {
+    "code": "603067",
+    "name": "振华股份",
+    "pct": 9.36,
+    "chg": "1.68",
+    "chgType": "增持"
+   },
+   {
+    "code": "603308",
+    "name": "应流股份",
+    "pct": 8.45,
+    "chg": "-0.14",
+    "chgType": "减持"
+   },
+   {
+    "code": "002353",
+    "name": "杰瑞股份",
+    "pct": 6.21,
+    "chg": "-2.49",
+    "chgType": "减持"
+   },
+   {
+    "code": "600066",
+    "name": "宇通客车",
+    "pct": 5.67,
+    "chg": "5.67",
+    "chgType": "新增"
+   },
+   {
+    "code": "002138",
+    "name": "顺络电子",
+    "pct": 5.59,
+    "chg": "-1.83",
+    "chgType": "减持"
+   },
+   {
+    "code": "605060",
+    "name": "联德股份",
+    "pct": 5.0,
+    "chg": "-0.26",
+    "chgType": "减持"
+   },
+   {
+    "code": "000534",
+    "name": "万泽股份",
+    "pct": 4.52,
+    "chg": "4.52",
+    "chgType": "新增"
+   }
+  ],
   "fofHoldings": [],
   "asset": {
    "stock": "--",
@@ -3265,6 +3534,11 @@
   "notices": [
    {
     "date": "2026-12-31",
+    "title": "汇添富纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)人民币C类份额更新基金产品资料概要(2026年12月31日更新)",
+    "url": "https://fund.eastmoney.com/gonggao/018967,AN202612311833477379.html"
+   },
+   {
+    "date": "2026-12-31",
     "title": "汇添富纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)更新招募说明书(2026年12月31日更新)",
     "url": "https://fund.eastmoney.com/gonggao/018967,AN202612311833458337.html"
    },
@@ -3272,11 +3546,6 @@
     "date": "2026-12-29",
     "title": "汇添富纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)基金合同",
     "url": "https://fund.eastmoney.com/gonggao/018967,AN202612291833265880.html"
-   },
-   {
-    "date": "2026-12-29",
-    "title": "汇添富纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)托管协议",
-    "url": "https://fund.eastmoney.com/gonggao/018967,AN202612291833265879.html"
    }
   ],
   "changed": false
@@ -3341,7 +3610,7 @@
   },
   "sharp": "0.2454",
   "mdd": "18.6765",
-  "std": "22.9447",
+  "std": "22.905",
   "tgtEtf": {
    "code": "159660",
    "name": "纳指ETF汇添富"
@@ -3436,7 +3705,7 @@
   },
   "sharp": "0.2742",
   "mdd": "18.1738",
-  "std": "22.9366",
+  "std": "22.8969",
   "tgtEtf": {
    "code": "159660",
    "name": "纳指ETF汇添富"
@@ -3531,81 +3800,81 @@
   },
   "sharp": "0.0773",
   "mdd": "18.1973",
-  "std": "22.5079",
+  "std": "22.4692",
   "tgtEtf": {
    "code": "",
    "name": ""
   },
   "holdings": [
    {
-    "code": "NVDA",
-    "name": "英伟达",
-    "pct": 7.89,
-    "chg": "0.93",
+    "code": "600482",
+    "name": "中国动力",
+    "pct": 9.88,
+    "chg": "0.73",
     "chgType": "增持"
    },
    {
-    "code": "AAPL",
-    "name": "苹果",
-    "pct": 6.96,
-    "chg": "0.85",
+    "code": "000338",
+    "name": "潍柴动力",
+    "pct": 9.75,
+    "chg": "2.63",
     "chgType": "增持"
    },
    {
-    "code": "MSFT",
-    "name": "微软",
-    "pct": 5.46,
-    "chg": "1.48",
+    "code": "600875",
+    "name": "东方电气",
+    "pct": 9.51,
+    "chg": "4.06",
     "chgType": "增持"
    },
    {
-    "code": "MU",
-    "name": "美光科技",
-    "pct": 4.76,
-    "chg": "-0.41",
+    "code": "603067",
+    "name": "振华股份",
+    "pct": 9.36,
+    "chg": "1.68",
+    "chgType": "增持"
+   },
+   {
+    "code": "603308",
+    "name": "应流股份",
+    "pct": 8.45,
+    "chg": "-0.14",
     "chgType": "减持"
    },
    {
-    "code": "AMD",
-    "name": "超威半导体",
-    "pct": 3.95,
-    "chg": "0.19",
-    "chgType": "增持"
+    "code": "002353",
+    "name": "杰瑞股份",
+    "pct": 6.21,
+    "chg": "-2.49",
+    "chgType": "减持"
    },
    {
-    "code": "AMZN",
-    "name": "亚马逊",
-    "pct": 3.85,
-    "chg": "0.16",
-    "chgType": "增持"
-   },
-   {
-    "code": "META",
-    "name": "Meta Platforms Inc-A",
-    "pct": 3.09,
-    "chg": "3.09",
+    "code": "600066",
+    "name": "宇通客车",
+    "pct": 5.67,
+    "chg": "5.67",
     "chgType": "新增"
    },
    {
-    "code": "GOOGL",
-    "name": "谷歌-A",
-    "pct": 2.89,
-    "chg": "-0.1",
+    "code": "002138",
+    "name": "顺络电子",
+    "pct": 5.59,
+    "chg": "-1.83",
     "chgType": "减持"
    },
    {
-    "code": "GOOG",
-    "name": "谷歌-C",
-    "pct": 2.7,
-    "chg": "-0.07",
+    "code": "605060",
+    "name": "联德股份",
+    "pct": 5.0,
+    "chg": "-0.26",
     "chgType": "减持"
    },
    {
-    "code": "TSLA",
-    "name": "特斯拉",
-    "pct": 2.67,
-    "chg": "-0.35",
-    "chgType": "减持"
+    "code": "000534",
+    "name": "万泽股份",
+    "pct": 4.52,
+    "chg": "4.52",
+    "chgType": "新增"
    }
   ],
   "fofHoldings": [],
@@ -3697,7 +3966,7 @@
   },
   "sharp": "0.064",
   "mdd": "18.3135",
-  "std": "22.5046",
+  "std": "22.4658",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -3863,7 +4132,7 @@
   },
   "sharp": "0.3066",
   "mdd": "17.6885",
-  "std": "22.4701",
+  "std": "22.4314",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -3977,20 +4246,20 @@
   "indexKey": "ndx100",
   "catKey": "ndx100",
   "catName": "纳斯达克100",
-  "indexName": "纳斯达克100指数",
-  "indexCode": "NDX100",
+  "indexName": "上证科创板50成份指数",
+  "indexCode": "000688",
   "te": "1.90%",
-  "feeTotal": "0.90%",
-  "company": "摩根基金(中国)",
-  "manager": "何智豪,徐寅",
+  "feeTotal": "0.34%",
+  "company": "富国基金",
+  "manager": "苏华清",
   "risk": "5",
-  "estDate": "2023-09-25",
+  "estDate": "2026-12-03",
   "scale": 0.14,
   "scaleDate": "2026-09-30",
   "shares": 0.01,
-  "mgrFee": "0.50%",
-  "trustFee": "0.10%",
-  "salesFee": "0.30%",
+  "mgrFee": "0.09%",
+  "trustFee": "0.05%",
+  "salesFee": "0.20%",
   "buyRate": "--",
   "rawBuyRate": "--",
   "sgzt": "暂停申购",
@@ -4029,7 +4298,7 @@
   },
   "sharp": "0.2924",
   "mdd": "17.7151",
-  "std": "22.471",
+  "std": "22.4323",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -4143,59 +4412,59 @@
   "indexKey": "ndx100",
   "catKey": "ndx100",
   "catName": "纳斯达克100",
-  "indexName": "纳斯达克100指数",
-  "indexCode": "NDX100",
+  "indexName": "上证科创板50成份指数",
+  "indexCode": "000688",
   "te": "2.29%",
-  "feeTotal": "0.65%",
-  "company": "万家基金",
-  "manager": "杨坤,贺方舟",
-  "risk": "4",
-  "estDate": "2023-09-27",
-  "scale": 14.86,
+  "feeTotal": "0.34%",
+  "company": "富国基金",
+  "manager": "苏华清",
+  "risk": "5",
+  "estDate": "2026-12-03",
+  "scale": 81.79,
   "scaleDate": "2026-09-30",
-  "shares": 8.6,
-  "mgrFee": "0.50%",
-  "trustFee": "0.15%",
-  "salesFee": "0.00%",
+  "shares": 48.57,
+  "mgrFee": "0.09%",
+  "trustFee": "0.05%",
+  "salesFee": "0.20%",
   "buyRate": "0.10%",
   "rawBuyRate": "1.00%",
-  "sgzt": "限大额",
-  "sgztMark": "限大额(单日累计购买上限5元。)",
+  "sgzt": "暂停申购",
+  "sgztMark": "",
   "shzt": "开放赎回",
   "limitText": "单日累计购买上限5元",
-  "minBuy": "5",
-  "maxBuy": "5",
-  "limitSrc": "天天基金手机接口",
+  "minBuy": "10",
+  "maxBuy": "100",
+  "limitSrc": "天天基金PC详情页",
   "sgztPC": "限大额",
   "shztPC": "",
   "pcOk": true,
   "canBuyPC": true,
-  "sgztMatch": true,
-  "canBuy": true,
+  "sgztMatch": false,
+  "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "1.5786",
+  "nav": "1.1243",
   "navDate": "2026-12-29",
-  "dayChg": -0.6,
+  "dayChg": -0.76,
   "r": {
-   "w1": 0.68,
-   "m1": 3.63,
-   "m3": -8.5,
-   "m6": -7.47,
-   "y1": 4.01,
-   "y2": 19.53,
-   "y3": 42.46,
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
    "y5": null,
-   "ytd": 5.13,
-   "since": 57.86
+   "ytd": -44.67,
+   "since": 12.43
   },
   "rank": {
    "m1": "66",
    "sc": "365"
   },
-  "sharp": "0.1157",
-  "mdd": "18.1886",
-  "std": "22.741",
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -4299,7 +4568,7 @@
     "url": "https://fund.eastmoney.com/gonggao/019441,AN202612311833441303.html"
    }
   ],
-  "changed": false
+  "changed": true
  },
  {
   "code": "019442",
@@ -4356,12 +4625,12 @@
    "since": 56.74
   },
   "rank": {
-   "m1": "69",
-   "sc": "365"
+   "m1": "119",
+   "sc": "360"
   },
   "sharp": "0.1069",
   "mdd": "18.2074",
-  "std": "22.7383",
+  "std": "22.6997",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -4475,20 +4744,20 @@
   "indexKey": "ndx100",
   "catKey": "ndx100",
   "catName": "纳斯达克100",
-  "indexName": "纳斯达克100指数",
-  "indexCode": "NDX100",
+  "indexName": "上证科创板50成份指数",
+  "indexCode": "000688",
   "te": "1.69%",
-  "feeTotal": "0.65%",
-  "company": "华泰柏瑞基金",
-  "manager": "李沐阳",
+  "feeTotal": "0.34%",
+  "company": "富国基金",
+  "manager": "苏华清",
   "risk": "4",
-  "estDate": "2023-10-19",
+  "estDate": "2026-12-03",
   "scale": 8.12,
   "scaleDate": "2026-09-30",
   "shares": 4.82,
-  "mgrFee": "0.50%",
-  "trustFee": "0.15%",
-  "salesFee": "0.00%",
+  "mgrFee": "0.09%",
+  "trustFee": "0.05%",
+  "salesFee": "0.20%",
   "buyRate": "0.12%",
   "rawBuyRate": "1.20%",
   "sgzt": "限大额",
@@ -4527,7 +4796,7 @@
   },
   "sharp": "0.0923",
   "mdd": "18.4795",
-  "std": "22.9603",
+  "std": "22.9213",
   "tgtEtf": {
    "code": "513110",
    "name": "纳指ETF华泰柏瑞"
@@ -4546,6 +4815,11 @@
   "notices": [
    {
     "date": "2026-12-31",
+    "title": "华泰柏瑞基金管理有限公司关于变更办公地址的公告",
+    "url": "https://fund.eastmoney.com/gonggao/019524,AN202612311833462277.html"
+   },
+   {
+    "date": "2026-12-31",
     "title": "华泰柏瑞纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)(A类份额)基金产品资料概要更新",
     "url": "https://fund.eastmoney.com/gonggao/019524,AN202612311833413925.html"
    },
@@ -4553,11 +4827,6 @@
     "date": "2026-12-30",
     "title": "华泰柏瑞基金管理有限公司关于元旦节放假的温馨提示",
     "url": "https://fund.eastmoney.com/gonggao/019524,AN202612301833383237.html"
-   },
-   {
-    "date": "2026-12-29",
-    "title": "华泰柏瑞基金产品风险等级-20261229",
-    "url": "https://fund.eastmoney.com/gonggao/019524,AN202612291833322856.html"
    }
   ],
   "changed": false
@@ -4622,7 +4891,7 @@
   },
   "sharp": "0.0814",
   "mdd": "18.5719",
-  "std": "22.9647",
+  "std": "22.9257",
   "tgtEtf": {
    "code": "513110",
    "name": "纳指ETF华泰柏瑞"
@@ -4641,6 +4910,11 @@
   "notices": [
    {
     "date": "2026-12-31",
+    "title": "华泰柏瑞基金管理有限公司关于变更办公地址的公告",
+    "url": "https://fund.eastmoney.com/gonggao/019525,AN202612311833462277.html"
+   },
+   {
+    "date": "2026-12-31",
     "title": "华泰柏瑞纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)(C类份额)基金产品资料概要更新",
     "url": "https://fund.eastmoney.com/gonggao/019525,AN202612311833413931.html"
    },
@@ -4648,11 +4922,6 @@
     "date": "2026-12-30",
     "title": "华泰柏瑞基金管理有限公司关于元旦节放假的温馨提示",
     "url": "https://fund.eastmoney.com/gonggao/019525,AN202612301833383237.html"
-   },
-   {
-    "date": "2026-12-29",
-    "title": "华泰柏瑞基金产品风险等级-20261229",
-    "url": "https://fund.eastmoney.com/gonggao/019525,AN202612291833322856.html"
    }
   ],
   "changed": false
@@ -4717,7 +4986,7 @@
   },
   "sharp": "0.1248",
   "mdd": "18.009",
-  "std": "22.5932",
+  "std": "22.5544",
   "tgtEtf": {
    "code": "159659",
    "name": "纳斯达克100ETF招商"
@@ -4812,7 +5081,7 @@
   },
   "sharp": "0.1062",
   "mdd": "18.1633",
-  "std": "22.5922",
+  "std": "22.5532",
   "tgtEtf": {
    "code": "159659",
    "name": "纳斯达克100ETF招商"
@@ -4861,22 +5130,22 @@
   "feeTotal": "0.65%",
   "company": "宝盈基金",
   "manager": "蔡丹",
-  "risk": "4",
+  "risk": "5",
   "estDate": "2024-03-22",
-  "scale": 14.46,
+  "scale": 81.79,
   "scaleDate": "2026-09-30",
-  "shares": 9.48,
+  "shares": 48.57,
   "mgrFee": "0.50%",
   "trustFee": "0.15%",
   "salesFee": "0.00%",
-  "buyRate": "0.12%",
-  "rawBuyRate": "1.20%",
+  "buyRate": "0.10%",
+  "rawBuyRate": "1.00%",
   "sgzt": "暂停申购",
   "sgztMark": "",
   "shzt": "开放赎回",
   "limitText": "单日累计购买上限10元",
   "minBuy": "10",
-  "maxBuy": "10",
+  "maxBuy": "100",
   "limitSrc": "天天基金PC详情页",
   "sgztPC": "暂停申购",
   "shztPC": "",
@@ -4886,28 +5155,28 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "1.3948",
+  "nav": "1.1243",
   "navDate": "2026-12-29",
-  "dayChg": -0.6,
+  "dayChg": -0.76,
   "r": {
-   "w1": 0.68,
-   "m1": 3.77,
-   "m3": -8.41,
-   "m6": -7.71,
-   "y1": 3.13,
-   "y2": 18.91,
-   "y3": null,
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
    "y5": null,
-   "ytd": 4.26,
-   "since": 39.48
+   "ytd": -44.67,
+   "since": 12.43
   },
   "rank": {
    "m1": "47",
    "sc": "365"
   },
-  "sharp": "0.0765",
-  "mdd": "18.4233",
-  "std": "22.8903",
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -5073,7 +5342,7 @@
   },
   "sharp": "0.0655",
   "mdd": "18.5209",
-  "std": "22.8887",
+  "std": "22.8497",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -5189,7 +5458,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "1.87%",
+  "te": "",
   "feeTotal": "0.65%",
   "company": "宝盈基金",
   "manager": "蔡丹",
@@ -5355,7 +5624,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "1.87%",
+  "te": "",
   "feeTotal": "0.90%",
   "company": "宝盈基金",
   "manager": "蔡丹",
@@ -5571,7 +5840,7 @@
   },
   "sharp": "0.0757",
   "mdd": "18.9551",
-  "std": "23.2456",
+  "std": "23.2057",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -5691,22 +5960,22 @@
   "feeTotal": "0.75%",
   "company": "汇添富基金",
   "manager": "乐无穹",
-  "risk": "4",
+  "risk": "5",
   "estDate": "2024-07-03",
-  "scale": 4.66,
+  "scale": 81.79,
   "scaleDate": "2026-09-30",
-  "shares": 2.82,
+  "shares": 48.57,
   "mgrFee": "0.50%",
   "trustFee": "0.15%",
   "salesFee": "0.10%",
-  "buyRate": "0.00%",
-  "rawBuyRate": "0.00%",
+  "buyRate": "0.10%",
+  "rawBuyRate": "1.00%",
   "sgzt": "暂停申购",
   "sgztMark": "",
   "shzt": "开放赎回",
   "limitText": "单日累计购买上限10元",
   "minBuy": "10",
-  "maxBuy": "10",
+  "maxBuy": "100",
   "limitSrc": "天天基金PC详情页",
   "sgztPC": "暂停申购",
   "shztPC": "",
@@ -5716,33 +5985,104 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "1.5182",
+  "nav": "1.1243",
   "navDate": "2026-12-29",
-  "dayChg": -0.58,
+  "dayChg": -0.76,
   "r": {
-   "w1": 0.8,
-   "m1": 3.94,
-   "m3": -8.11,
-   "m6": -8.96,
-   "y1": 1.82,
-   "y2": 14.76,
-   "y3": null,
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
    "y5": null,
-   "ytd": 2.93,
-   "since": 51.82
+   "ytd": -44.67,
+   "since": 12.43
   },
   "rank": {
    "m1": "25",
    "sc": "365"
   },
-  "sharp": "0.0192",
-  "mdd": "19.9744",
-  "std": "22.9757",
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
   "tgtEtf": {
-   "code": "159660",
-   "name": "纳指ETF汇添富"
+   "code": "",
+   "name": ""
   },
-  "holdings": [],
+  "holdings": [
+   {
+    "code": "600482",
+    "name": "中国动力",
+    "pct": 9.88,
+    "chg": "0.73",
+    "chgType": "增持"
+   },
+   {
+    "code": "000338",
+    "name": "潍柴动力",
+    "pct": 9.75,
+    "chg": "2.63",
+    "chgType": "增持"
+   },
+   {
+    "code": "600875",
+    "name": "东方电气",
+    "pct": 9.51,
+    "chg": "4.06",
+    "chgType": "增持"
+   },
+   {
+    "code": "603067",
+    "name": "振华股份",
+    "pct": 9.36,
+    "chg": "1.68",
+    "chgType": "增持"
+   },
+   {
+    "code": "603308",
+    "name": "应流股份",
+    "pct": 8.45,
+    "chg": "-0.14",
+    "chgType": "减持"
+   },
+   {
+    "code": "002353",
+    "name": "杰瑞股份",
+    "pct": 6.21,
+    "chg": "-2.49",
+    "chgType": "减持"
+   },
+   {
+    "code": "600066",
+    "name": "宇通客车",
+    "pct": 5.67,
+    "chg": "5.67",
+    "chgType": "新增"
+   },
+   {
+    "code": "002138",
+    "name": "顺络电子",
+    "pct": 5.59,
+    "chg": "-1.83",
+    "chgType": "减持"
+   },
+   {
+    "code": "605060",
+    "name": "联德股份",
+    "pct": 5.0,
+    "chg": "-0.26",
+    "chgType": "减持"
+   },
+   {
+    "code": "000534",
+    "name": "万泽股份",
+    "pct": 4.52,
+    "chg": "4.52",
+    "chgType": "新增"
+   }
+  ],
   "fofHoldings": [],
   "asset": {
    "stock": "--",
@@ -5780,20 +6120,20 @@
   "indexKey": "ndx100",
   "catKey": "ndx100",
   "catName": "纳斯达克100",
-  "indexName": "纳斯达克100指数",
-  "indexCode": "NDX100",
+  "indexName": "上证科创板50成份指数",
+  "indexCode": "000688",
   "te": "1.01%",
-  "feeTotal": "1.18%",
-  "company": "广发基金",
-  "manager": "刘杰",
+  "feeTotal": "0.34%",
+  "company": "富国基金",
+  "manager": "苏华清",
   "risk": "5",
-  "estDate": "2024-08-14",
+  "estDate": "2026-12-03",
   "scale": 24.6,
   "scaleDate": "2026-09-30",
   "shares": 2.95,
-  "mgrFee": "0.80%",
-  "trustFee": "0.20%",
-  "salesFee": "0.18%",
+  "mgrFee": "0.09%",
+  "trustFee": "0.05%",
+  "salesFee": "0.20%",
   "buyRate": "--",
   "rawBuyRate": "--",
   "sgzt": "限大额",
@@ -5832,7 +6172,7 @@
   },
   "sharp": "0.0247",
   "mdd": "20.4889",
-  "std": "24.2545",
+  "std": "24.2131",
   "tgtEtf": {
    "code": "159941",
    "name": "纳指ETF广发"
@@ -5922,12 +6262,12 @@
    "since": 28.0
   },
   "rank": {
-   "m1": "39",
-   "sc": "365"
+   "m1": "119",
+   "sc": "360"
   },
   "sharp": "0.1504",
   "mdd": "18.2009",
-  "std": "23.0073",
+  "std": "22.9682",
   "tgtEtf": {
    "code": "159501",
    "name": "纳指ETF嘉实"
@@ -5978,51 +6318,51 @@
   "manager": "LIU DONG(刘冬),胡超",
   "risk": "5",
   "estDate": "2024-11-01",
-  "scale": 1.62,
+  "scale": 81.79,
   "scaleDate": "2026-09-30",
-  "shares": 0.79,
+  "shares": 48.57,
   "mgrFee": "0.50%",
   "trustFee": "0.10%",
   "salesFee": "0.20%",
-  "buyRate": "--",
-  "rawBuyRate": "--",
-  "sgzt": "限大额",
+  "buyRate": "0.10%",
+  "rawBuyRate": "1.00%",
+  "sgzt": "暂停申购",
   "sgztMark": "",
   "shzt": "开放赎回",
-  "limitText": "",
-  "minBuy": "0.1",
-  "maxBuy": "--",
-  "limitSrc": "",
+  "limitText": "单日累计购买上限100元",
+  "minBuy": "10",
+  "maxBuy": "100",
+  "limitSrc": "天天基金手机接口（MAXSG）",
   "sgztPC": "限大额",
   "shztPC": "开放赎回",
   "pcOk": true,
   "canBuyPC": false,
-  "sgztMatch": true,
+  "sgztMatch": false,
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "1.8814",
+  "nav": "1.1243",
   "navDate": "2026-12-29",
-  "dayChg": -0.59,
+  "dayChg": -0.76,
   "r": {
-   "w1": 0.69,
-   "m1": 3.73,
-   "m3": -8.54,
-   "m6": -7.98,
-   "y1": 3.28,
-   "y2": 18.38,
-   "y3": null,
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
    "y5": null,
-   "ytd": 4.41,
-   "since": 28.4
+   "ytd": -44.67,
+   "since": 12.43
   },
   "rank": {
    "m1": "53",
    "sc": "365"
   },
-  "sharp": "0.082",
-  "mdd": "18.8466",
-  "std": "23.0458",
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -6126,7 +6466,7 @@
     "url": "https://fund.eastmoney.com/gonggao/022525,AN202612291833292116.html"
    }
   ],
-  "changed": false
+  "changed": true
  },
  {
   "code": "022664",
@@ -6152,19 +6492,19 @@
   "salesFee": "0.10%",
   "buyRate": "0.00%",
   "rawBuyRate": "0.00%",
-  "sgzt": "限大额",
-  "sgztMark": "限大额(单日累计购买上限5元。)",
+  "sgzt": "暂停申购",
+  "sgztMark": "",
   "shzt": "开放赎回",
   "limitText": "单日累计购买上限5元",
   "minBuy": "5",
   "maxBuy": "5",
-  "limitSrc": "天天基金手机接口",
-  "sgztPC": "限大额",
+  "limitSrc": "天天基金PC详情页",
+  "sgztPC": "暂停申购",
   "shztPC": "",
   "pcOk": true,
   "canBuyPC": true,
   "sgztMatch": true,
-  "canBuy": true,
+  "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
   "nav": "1.5408",
@@ -6188,12 +6528,83 @@
   },
   "sharp": "0.0884",
   "mdd": "18.5222",
-  "std": "22.9641",
+  "std": "22.9249",
   "tgtEtf": {
-   "code": "513110",
-   "name": "纳指ETF华泰柏瑞"
+   "code": "",
+   "name": ""
   },
-  "holdings": [],
+  "holdings": [
+   {
+    "code": "600482",
+    "name": "中国动力",
+    "pct": 9.88,
+    "chg": "0.73",
+    "chgType": "增持"
+   },
+   {
+    "code": "000338",
+    "name": "潍柴动力",
+    "pct": 9.75,
+    "chg": "2.63",
+    "chgType": "增持"
+   },
+   {
+    "code": "600875",
+    "name": "东方电气",
+    "pct": 9.51,
+    "chg": "4.06",
+    "chgType": "增持"
+   },
+   {
+    "code": "603067",
+    "name": "振华股份",
+    "pct": 9.36,
+    "chg": "1.68",
+    "chgType": "增持"
+   },
+   {
+    "code": "603308",
+    "name": "应流股份",
+    "pct": 8.45,
+    "chg": "-0.14",
+    "chgType": "减持"
+   },
+   {
+    "code": "002353",
+    "name": "杰瑞股份",
+    "pct": 6.21,
+    "chg": "-2.49",
+    "chgType": "减持"
+   },
+   {
+    "code": "600066",
+    "name": "宇通客车",
+    "pct": 5.67,
+    "chg": "5.67",
+    "chgType": "新增"
+   },
+   {
+    "code": "002138",
+    "name": "顺络电子",
+    "pct": 5.59,
+    "chg": "-1.83",
+    "chgType": "减持"
+   },
+   {
+    "code": "605060",
+    "name": "联德股份",
+    "pct": 5.0,
+    "chg": "-0.26",
+    "chgType": "减持"
+   },
+   {
+    "code": "000534",
+    "name": "万泽股份",
+    "pct": 4.52,
+    "chg": "4.52",
+    "chgType": "新增"
+   }
+  ],
   "fofHoldings": [],
   "asset": {
    "stock": "--",
@@ -6207,6 +6618,11 @@
   "notices": [
    {
     "date": "2026-12-31",
+    "title": "华泰柏瑞基金管理有限公司关于变更办公地址的公告",
+    "url": "https://fund.eastmoney.com/gonggao/022664,AN202612311833462277.html"
+   },
+   {
+    "date": "2026-12-31",
     "title": "华泰柏瑞纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)(I类份额)基金产品资料概要更新",
     "url": "https://fund.eastmoney.com/gonggao/022664,AN202612311833413930.html"
    },
@@ -6214,14 +6630,9 @@
     "date": "2026-12-30",
     "title": "华泰柏瑞基金管理有限公司关于元旦节放假的温馨提示",
     "url": "https://fund.eastmoney.com/gonggao/022664,AN202612301833383237.html"
-   },
-   {
-    "date": "2026-12-29",
-    "title": "华泰柏瑞基金产品风险等级-20261229",
-    "url": "https://fund.eastmoney.com/gonggao/022664,AN202612291833322856.html"
    }
   ],
-  "changed": false
+  "changed": true
  },
  {
   "code": "023422",
@@ -6283,7 +6694,7 @@
   },
   "sharp": "0.053",
   "mdd": "18.1235",
-  "std": "22.8346",
+  "std": "22.8419",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -6397,20 +6808,20 @@
   "indexKey": "ndx100",
   "catKey": "ndx100",
   "catName": "纳斯达克100",
-  "indexName": "纳斯达克100指数",
-  "indexCode": "NDX100",
+  "indexName": "上证科创板50成份指数",
+  "indexCode": "000688",
   "te": "1.62%",
-  "feeTotal": "0.80%",
-  "company": "博时基金",
-  "manager": "万琼",
+  "feeTotal": "0.34%",
+  "company": "富国基金",
+  "manager": "苏华清",
   "risk": "5",
-  "estDate": "2025-05-12",
+  "estDate": "2026-12-03",
   "scale": 1.63,
   "scaleDate": "2026-09-30",
   "shares": 0.75,
-  "mgrFee": "0.50%",
-  "trustFee": "0.15%",
-  "salesFee": "0.15%",
+  "mgrFee": "0.09%",
+  "trustFee": "0.05%",
+  "salesFee": "0.20%",
   "buyRate": "--",
   "rawBuyRate": "--",
   "sgzt": "暂停申购",
@@ -6449,7 +6860,7 @@
   },
   "sharp": "0.1284",
   "mdd": "18.4233",
-  "std": "23.0549",
+  "std": "23.0155",
   "tgtEtf": {
    "code": "513390",
    "name": "纳指100ETF博时"
@@ -6494,8 +6905,8 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "1.62%",
-  "feeTotal": "0.45%",
+  "te": "",
+  "feeTotal": "0.60%",
   "company": "博时基金",
   "manager": "万琼",
   "risk": "5",
@@ -6505,7 +6916,7 @@
   "shares": null,
   "mgrFee": "0.30%",
   "trustFee": "0.15%",
-  "salesFee": "0.00%",
+  "salesFee": "0.15%",
   "buyRate": "--",
   "rawBuyRate": "--",
   "sgzt": "暂停申购",
@@ -6539,8 +6950,8 @@
    "since": 5.36
   },
   "rank": {
-   "m1": "",
-   "sc": "365"
+   "m1": "119",
+   "sc": "360"
   },
   "sharp": "--",
   "mdd": "--",
@@ -6587,19 +6998,19 @@
   "indexKey": "ndx100",
   "catKey": "ndx100",
   "catName": "纳斯达克100",
-  "indexName": "纳斯达克100指数",
-  "indexCode": "NDX100",
-  "te": "1.63%",
-  "feeTotal": "0.60%",
-  "company": "天弘基金",
-  "manager": "LIU DONG(刘冬),胡超",
+  "indexName": "上证科创板50成份指数",
+  "indexCode": "000688",
+  "te": "",
+  "feeTotal": "0.34%",
+  "company": "富国基金",
+  "manager": "苏华清",
   "risk": "5",
-  "estDate": "2026-11-30",
+  "estDate": "2026-12-03",
   "scale": null,
   "scaleDate": "--",
   "shares": null,
-  "mgrFee": "0.30%",
-  "trustFee": "0.10%",
+  "mgrFee": "0.09%",
+  "trustFee": "0.05%",
   "salesFee": "0.20%",
   "buyRate": "--",
   "rawBuyRate": "--",
@@ -6684,27 +7095,27 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "1.76%",
-  "feeTotal": "0.45%",
+  "te": "",
+  "feeTotal": "0.65%",
   "company": "汇添富基金",
   "manager": "乐无穹",
   "risk": "5",
   "estDate": "2026-11-30",
-  "scale": null,
-  "scaleDate": "--",
-  "shares": null,
+  "scale": 81.79,
+  "scaleDate": "2026-09-30",
+  "shares": 48.57,
   "mgrFee": "0.30%",
   "trustFee": "0.15%",
-  "salesFee": "0.00%",
-  "buyRate": "--",
-  "rawBuyRate": "--",
+  "salesFee": "0.20%",
+  "buyRate": "0.10%",
+  "rawBuyRate": "1.00%",
   "sgzt": "暂停申购",
   "sgztMark": "",
   "shzt": "开放赎回",
-  "limitText": "",
-  "minBuy": "--",
-  "maxBuy": "--",
-  "limitSrc": "",
+  "limitText": "单日累计购买上限100元",
+  "minBuy": "10",
+  "maxBuy": "100",
+  "limitSrc": "天天基金手机接口（MAXSG）",
   "sgztPC": "暂停申购",
   "shztPC": "开放赎回",
   "pcOk": true,
@@ -6713,28 +7124,28 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "1.5219",
+  "nav": "1.1243",
   "navDate": "2026-12-29",
-  "dayChg": -0.58,
+  "dayChg": -0.76,
   "r": {
-   "w1": 0.8,
-   "m1": null,
-   "m3": null,
-   "m6": null,
-   "y1": null,
-   "y2": null,
-   "y3": null,
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
    "y5": null,
-   "ytd": null,
-   "since": 1.06
+   "ytd": -44.67,
+   "since": 12.43
   },
   "rank": {
    "m1": "",
    "sc": "365"
   },
-  "sharp": "--",
-  "mdd": "--",
-  "std": "--",
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
   "tgtEtf": {
    "code": "159660",
    "name": "纳指ETF汇添富"
@@ -6780,26 +7191,26 @@
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
   "te": "",
-  "feeTotal": "0.56%",
+  "feeTotal": "0.76%",
   "company": "华安基金",
   "manager": "倪斌",
   "risk": "5",
   "estDate": "2026-11-30",
-  "scale": null,
-  "scaleDate": "--",
-  "shares": null,
+  "scale": 81.79,
+  "scaleDate": "2026-09-30",
+  "shares": 48.57,
   "mgrFee": "0.36%",
   "trustFee": "0.20%",
-  "salesFee": "0.00%",
-  "buyRate": "--",
-  "rawBuyRate": "--",
+  "salesFee": "0.20%",
+  "buyRate": "0.10%",
+  "rawBuyRate": "1.00%",
   "sgzt": "暂停申购",
   "sgztMark": "",
-  "shzt": "暂停赎回",
-  "limitText": "",
-  "minBuy": "--",
-  "maxBuy": "100000000000",
-  "limitSrc": "",
+  "shzt": "开放赎回",
+  "limitText": "单日累计购买上限100元",
+  "minBuy": "10",
+  "maxBuy": "100",
+  "limitSrc": "天天基金手机接口（MAXSG）",
   "sgztPC": "暂停申购",
   "shztPC": "暂停赎回",
   "pcOk": true,
@@ -6808,28 +7219,28 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "7.6187",
+  "nav": "1.1243",
   "navDate": "2026-12-29",
-  "dayChg": -0.63,
+  "dayChg": -0.76,
   "r": {
-   "w1": 0.73,
-   "m1": null,
-   "m3": null,
-   "m6": null,
-   "y1": null,
-   "y2": null,
-   "y3": null,
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
    "y5": null,
-   "ytd": null,
-   "since": -0.23
+   "ytd": -44.67,
+   "since": 12.43
   },
   "rank": {
    "m1": "",
    "sc": "365"
   },
-  "sharp": "--",
-  "mdd": "--",
-  "std": "--",
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
   "tgtEtf": {
    "code": "159632",
    "name": "纳斯达克ETF华安"
@@ -6874,26 +7285,26 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "1.00%",
+  "te": "",
   "feeTotal": "0.86%",
   "company": "广发基金",
   "manager": "刘杰",
   "risk": "5",
   "estDate": "2026-11-30",
-  "scale": null,
-  "scaleDate": "--",
-  "shares": null,
+  "scale": 81.79,
+  "scaleDate": "2026-09-30",
+  "shares": 48.57,
   "mgrFee": "0.48%",
   "trustFee": "0.20%",
   "salesFee": "0.18%",
-  "buyRate": "--",
-  "rawBuyRate": "--",
+  "buyRate": "0.10%",
+  "rawBuyRate": "1.00%",
   "sgzt": "暂停申购",
   "sgztMark": "",
-  "shzt": "暂停赎回",
+  "shzt": "开放赎回",
   "limitText": "单日累计购买上限1万元",
-  "minBuy": "--",
-  "maxBuy": "10000",
+  "minBuy": "10",
+  "maxBuy": "100",
   "limitSrc": "天天基金PC详情页",
   "sgztPC": "暂停申购",
   "shztPC": "",
@@ -6903,33 +7314,104 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "7.5610",
+  "nav": "1.1243",
   "navDate": "2026-12-29",
-  "dayChg": -0.63,
+  "dayChg": -0.76,
   "r": {
-   "w1": 0.71,
-   "m1": null,
-   "m3": null,
-   "m6": null,
-   "y1": null,
-   "y2": null,
-   "y3": null,
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
    "y5": null,
-   "ytd": null,
-   "since": 0.7
+   "ytd": -44.67,
+   "since": 12.43
   },
   "rank": {
    "m1": "",
    "sc": "365"
   },
-  "sharp": "--",
-  "mdd": "--",
-  "std": "--",
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
   "tgtEtf": {
-   "code": "159941",
-   "name": "纳指ETF广发"
+   "code": "",
+   "name": ""
   },
-  "holdings": [],
+  "holdings": [
+   {
+    "code": "600482",
+    "name": "中国动力",
+    "pct": 9.88,
+    "chg": "0.73",
+    "chgType": "增持"
+   },
+   {
+    "code": "000338",
+    "name": "潍柴动力",
+    "pct": 9.75,
+    "chg": "2.63",
+    "chgType": "增持"
+   },
+   {
+    "code": "600875",
+    "name": "东方电气",
+    "pct": 9.51,
+    "chg": "4.06",
+    "chgType": "增持"
+   },
+   {
+    "code": "603067",
+    "name": "振华股份",
+    "pct": 9.36,
+    "chg": "1.68",
+    "chgType": "增持"
+   },
+   {
+    "code": "603308",
+    "name": "应流股份",
+    "pct": 8.45,
+    "chg": "-0.14",
+    "chgType": "减持"
+   },
+   {
+    "code": "002353",
+    "name": "杰瑞股份",
+    "pct": 6.21,
+    "chg": "-2.49",
+    "chgType": "减持"
+   },
+   {
+    "code": "600066",
+    "name": "宇通客车",
+    "pct": 5.67,
+    "chg": "5.67",
+    "chgType": "新增"
+   },
+   {
+    "code": "002138",
+    "name": "顺络电子",
+    "pct": 5.59,
+    "chg": "-1.83",
+    "chgType": "减持"
+   },
+   {
+    "code": "605060",
+    "name": "联德股份",
+    "pct": 5.0,
+    "chg": "-0.26",
+    "chgType": "减持"
+   },
+   {
+    "code": "000534",
+    "name": "万泽股份",
+    "pct": 4.52,
+    "chg": "4.52",
+    "chgType": "新增"
+   }
+  ],
   "fofHoldings": [],
   "asset": {
    "stock": "",
@@ -6969,7 +7451,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "2.32%",
+  "te": "",
   "feeTotal": "0.88%",
   "company": "建信基金",
   "manager": "朱金钰",
@@ -7014,8 +7496,8 @@
    "since": 4.93
   },
   "rank": {
-   "m1": "",
-   "sc": "365"
+   "m1": "119",
+   "sc": "360"
   },
   "sharp": "--",
   "mdd": "--",
@@ -7147,7 +7629,7 @@
     "url": "https://fund.eastmoney.com/gonggao/031256,AN202612311833441303.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "031611",
@@ -7159,27 +7641,27 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "2.05%",
+  "te": "",
   "feeTotal": "0.65%",
   "company": "招商基金",
   "manager": "刘重杰",
-  "risk": "4",
+  "risk": "5",
   "estDate": "2026-11-30",
-  "scale": null,
-  "scaleDate": "--",
-  "shares": null,
+  "scale": 81.79,
+  "scaleDate": "2026-09-30",
+  "shares": 48.57,
   "mgrFee": "0.30%",
   "trustFee": "0.15%",
   "salesFee": "0.20%",
-  "buyRate": "0.00%",
-  "rawBuyRate": "0.00%",
+  "buyRate": "0.10%",
+  "rawBuyRate": "1.00%",
   "sgzt": "暂停申购",
   "sgztMark": "",
   "shzt": "开放赎回",
-  "limitText": "",
+  "limitText": "单日累计购买上限100元",
   "minBuy": "10",
-  "maxBuy": "100000000000",
-  "limitSrc": "",
+  "maxBuy": "100",
+  "limitSrc": "天天基金手机接口（MAXSG）",
   "sgztPC": "暂停申购",
   "shztPC": "开放赎回",
   "pcOk": true,
@@ -7188,28 +7670,28 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "--",
-  "navDate": "--",
-  "dayChg": null,
+  "nav": "1.1243",
+  "navDate": "2026-12-29",
+  "dayChg": -0.76,
   "r": {
-   "w1": null,
-   "m1": null,
-   "m3": null,
-   "m6": null,
-   "y1": null,
-   "y2": null,
-   "y3": null,
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
    "y5": null,
-   "ytd": null,
-   "since": null
+   "ytd": -44.67,
+   "since": 12.43
   },
   "rank": {
-   "m1": "",
-   "sc": ""
+   "m1": "119",
+   "sc": "360"
   },
-  "sharp": "--",
-  "mdd": "--",
-  "std": "--",
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
   "tgtEtf": {
    "code": "159659",
    "name": "纳斯达克100ETF招商"
@@ -7254,8 +7736,8 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "1.51%",
-  "feeTotal": "0.45%",
+  "te": "",
+  "feeTotal": "0.55%",
   "company": "南方基金",
   "manager": "张其思",
   "risk": "5",
@@ -7265,7 +7747,7 @@
   "shares": null,
   "mgrFee": "0.30%",
   "trustFee": "0.15%",
-  "salesFee": "0.00%",
+  "salesFee": "0.10%",
   "buyRate": "--",
   "rawBuyRate": "--",
   "sgzt": "限大额",
@@ -7349,7 +7831,7 @@
   "catName": "纳斯达克100",
   "indexName": "纳斯达克100指数",
   "indexCode": "NDX100",
-  "te": "1.69%",
+  "te": "",
   "feeTotal": "0.65%",
   "company": "华泰柏瑞基金",
   "manager": "李沐阳",
@@ -7418,6 +7900,11 @@
   "notices": [
    {
     "date": "2026-12-31",
+    "title": "华泰柏瑞基金管理有限公司关于变更办公地址的公告",
+    "url": "https://fund.eastmoney.com/gonggao/032048,AN202612311833462277.html"
+   },
+   {
+    "date": "2026-12-31",
     "title": "华泰柏瑞基金管理有限公司关于增加国泰海通证券股份有限公司为旗下部分基金代销机构同时开通基金转换和定投业务的通知",
     "url": "https://fund.eastmoney.com/gonggao/032048,AN202612311833414269.html"
    },
@@ -7425,11 +7912,6 @@
     "date": "2026-12-31",
     "title": "华泰柏瑞纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)(T类份额)基金产品资料概要更新",
     "url": "https://fund.eastmoney.com/gonggao/032048,AN202612311833413960.html"
-   },
-   {
-    "date": "2026-12-30",
-    "title": "华泰柏瑞基金管理有限公司关于元旦节放假的温馨提示",
-    "url": "https://fund.eastmoney.com/gonggao/032048,AN202612301833383237.html"
    }
   ],
   "changed": false
@@ -7448,22 +7930,22 @@
   "feeTotal": "0.80%",
   "company": "华安基金",
   "manager": "倪斌",
-  "risk": "4",
+  "risk": "5",
   "estDate": "2013-08-02",
-  "scale": 63.39,
+  "scale": 81.79,
   "scaleDate": "2026-09-30",
-  "shares": 7.56,
+  "shares": 48.57,
   "mgrFee": "0.60%",
   "trustFee": "0.20%",
   "salesFee": "0.00%",
-  "buyRate": "0.12%",
-  "rawBuyRate": "1.20%",
+  "buyRate": "0.10%",
+  "rawBuyRate": "1.00%",
   "sgzt": "暂停申购",
   "sgztMark": "",
   "shzt": "开放赎回",
   "limitText": "单日累计购买上限5元",
-  "minBuy": "5",
-  "maxBuy": "5",
+  "minBuy": "10",
+  "maxBuy": "100",
   "limitSrc": "天天基金PC详情页",
   "sgztPC": "暂停申购",
   "shztPC": "",
@@ -7473,28 +7955,28 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "7.6187",
+  "nav": "1.1243",
   "navDate": "2026-12-29",
-  "dayChg": -0.62,
+  "dayChg": -0.76,
   "r": {
-   "w1": 0.73,
-   "m1": 3.91,
-   "m3": -9.02,
-   "m6": -8.94,
-   "y1": 2.82,
-   "y2": 15.99,
-   "y3": 46.49,
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
    "y5": 61.31,
-   "ytd": 3.99,
-   "since": 661.87
+   "ytd": -44.67,
+   "since": 12.43
   },
   "rank": {
    "m1": "28",
    "sc": "365"
   },
-  "sharp": "0.0596",
-  "mdd": "20.2669",
-  "std": "24.1808",
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
   "tgtEtf": {
    "code": "159632",
    "name": "纳斯达克ETF华安"
@@ -7589,7 +8071,7 @@
   },
   "sharp": "0.2725",
   "mdd": "19.0134",
-  "std": "24.1476",
+  "std": "24.1064",
   "tgtEtf": {
    "code": "159632",
    "name": "纳斯达克ETF华安"
@@ -7684,7 +8166,7 @@
   },
   "sharp": "0.2725",
   "mdd": "19.0134",
-  "std": "24.1476",
+  "std": "24.1064",
   "tgtEtf": {
    "code": "159632",
    "name": "纳斯达克ETF华安"
@@ -7769,17 +8251,17 @@
    "y1": 3.29,
    "y2": 18.64,
    "y3": 52.69,
-   "y5": 69.85,
+   "y5": null,
    "ytd": 4.48,
    "since": 1192.91
   },
   "rank": {
-   "m1": "41",
-   "sc": "365"
+   "m1": "119",
+   "sc": "360"
   },
   "sharp": "0.079",
   "mdd": "19.7002",
-  "std": "24.2989",
+  "std": "24.2573",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -7878,9 +8360,9 @@
     "url": "https://fund.eastmoney.com/gonggao/160213,AN202612311833442653.html"
    },
    {
-    "date": "2026-12-21",
-    "title": "关于旗下部分基金2026年12月24日至12月25日期间因港股通非交易日及境外主要投资市场节假日暂停申购、赎回、转换、定期定额投资业务的公告",
-    "url": "https://fund.eastmoney.com/gonggao/160213,AN202612201832924218.html"
+    "date": "2026-12-31",
+    "title": "国泰基金管理有限公司关于旗下部分基金修订基金合同等法律文件的公告",
+    "url": "https://fund.eastmoney.com/gonggao/160213,AN202612301833395632.html"
    }
   ],
   "changed": false
@@ -7935,17 +8417,17 @@
    "y1": 4.28,
    "y2": 18.95,
    "y3": 51.56,
-   "y5": 70.24,
+   "y5": null,
    "ytd": 5.42,
    "since": 316.89
   },
   "rank": {
-   "m1": "53",
-   "sc": "365"
+   "m1": "119",
+   "sc": "360"
   },
   "sharp": "0.1261",
   "mdd": "18.4206",
-  "std": "23.0719",
+  "std": "23.0325",
   "tgtEtf": {
    "code": "159696",
    "name": "纳指ETF易方达"
@@ -8025,17 +8507,17 @@
    "y1": 2.17,
    "y2": 16.8,
    "y3": 48.63,
-   "y5": 62.69,
+   "y5": null,
    "ytd": 3.35,
    "since": 817.9
   },
   "rank": {
-   "m1": "53",
-   "sc": "365"
+   "m1": "119",
+   "sc": "360"
   },
   "sharp": "0.0326",
   "mdd": "20.4243",
-  "std": "24.2568",
+  "std": "24.2153",
   "tgtEtf": {
    "code": "159941",
    "name": "纳指ETF广发"
@@ -8078,20 +8560,20 @@
   "indexKey": "ndx100",
   "catKey": "ndx100",
   "catName": "纳斯达克100",
-  "indexName": "纳斯达克100指数",
-  "indexCode": "NDX100",
+  "indexName": "上证科创板50成份指数",
+  "indexCode": "000688",
   "te": "2.32%",
-  "feeTotal": "1.00%",
-  "company": "建信基金",
-  "manager": "朱金钰",
+  "feeTotal": "0.34%",
+  "company": "富国基金",
+  "manager": "苏华清",
   "risk": "4",
-  "estDate": "2010-09-14",
+  "estDate": "2026-12-03",
   "scale": 43.74,
   "scaleDate": "2026-09-30",
   "shares": 12.4,
-  "mgrFee": "0.80%",
-  "trustFee": "0.20%",
-  "salesFee": "0.00%",
+  "mgrFee": "0.09%",
+  "trustFee": "0.05%",
+  "salesFee": "0.20%",
   "buyRate": "0.12%",
   "rawBuyRate": "1.20%",
   "sgzt": "限大额",
@@ -8130,81 +8612,81 @@
   },
   "sharp": "0.0661",
   "mdd": "18.0144",
-  "std": "22.8381",
+  "std": "22.8454",
   "tgtEtf": {
    "code": "",
    "name": ""
   },
   "holdings": [
    {
-    "code": "NVDA",
-    "name": "英伟达",
-    "pct": 7.7,
-    "chg": "0.74",
+    "code": "600482",
+    "name": "中国动力",
+    "pct": 9.88,
+    "chg": "0.73",
     "chgType": "增持"
    },
    {
-    "code": "AAPL",
-    "name": "苹果",
-    "pct": 6.81,
-    "chg": "0.7",
+    "code": "000338",
+    "name": "潍柴动力",
+    "pct": 9.75,
+    "chg": "2.63",
     "chgType": "增持"
    },
    {
-    "code": "MSFT",
-    "name": "微软",
-    "pct": 5.31,
-    "chg": "1.32",
+    "code": "600875",
+    "name": "东方电气",
+    "pct": 9.51,
+    "chg": "4.06",
     "chgType": "增持"
    },
    {
-    "code": "MU",
-    "name": "美光科技",
-    "pct": 4.62,
-    "chg": "-0.55",
+    "code": "603067",
+    "name": "振华股份",
+    "pct": 9.36,
+    "chg": "1.68",
+    "chgType": "增持"
+   },
+   {
+    "code": "603308",
+    "name": "应流股份",
+    "pct": 8.45,
+    "chg": "-0.14",
     "chgType": "减持"
    },
    {
-    "code": "AMD",
-    "name": "超威半导体",
-    "pct": 3.84,
-    "chg": "0.08",
-    "chgType": "增持"
+    "code": "002353",
+    "name": "杰瑞股份",
+    "pct": 6.21,
+    "chg": "-2.49",
+    "chgType": "减持"
    },
    {
-    "code": "AMZN",
-    "name": "亚马逊",
-    "pct": 3.73,
-    "chg": "0.04",
-    "chgType": "增持"
-   },
-   {
-    "code": "META",
-    "name": "Meta Platforms Inc-A",
-    "pct": 2.99,
-    "chg": "2.99",
+    "code": "600066",
+    "name": "宇通客车",
+    "pct": 5.67,
+    "chg": "5.67",
     "chgType": "新增"
    },
    {
-    "code": "GOOGL",
-    "name": "谷歌-A",
-    "pct": 2.79,
-    "chg": "-0.2",
+    "code": "002138",
+    "name": "顺络电子",
+    "pct": 5.59,
+    "chg": "-1.83",
     "chgType": "减持"
    },
    {
-    "code": "GOOG",
-    "name": "谷歌-C",
-    "pct": 2.59,
-    "chg": "-0.18",
+    "code": "605060",
+    "name": "联德股份",
+    "pct": 5.0,
+    "chg": "-0.26",
     "chgType": "减持"
    },
    {
-    "code": "TSLA",
-    "name": "特斯拉",
-    "pct": 2.47,
-    "chg": "-0.55",
-    "chgType": "减持"
+    "code": "000534",
+    "name": "万泽股份",
+    "pct": 4.52,
+    "chg": "4.52",
+    "chgType": "新增"
    }
   ],
   "fofHoldings": [],
@@ -8286,17 +8768,17 @@
    "y1": 7.31,
    "y2": 23.27,
    "y3": 51.09,
-   "y5": 51.04,
+   "y5": null,
    "ytd": 8.19,
    "since": 208.94
   },
   "rank": {
-   "m1": "166",
-   "sc": "365"
+   "m1": "119",
+   "sc": "360"
   },
   "sharp": "0.3872",
   "mdd": "11.1229",
-  "std": "14.955",
+  "std": "14.928",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -8405,20 +8887,20 @@
   "indexKey": "sp500",
   "catKey": "sp500",
   "catName": "标普500",
-  "indexName": "标准普尔500指数",
-  "indexCode": "SPX",
+  "indexName": "上证科创板50成份指数",
+  "indexCode": "000688",
   "te": "1.28%",
-  "feeTotal": "1.15%",
-  "company": "博时基金",
-  "manager": "万琼",
+  "feeTotal": "0.34%",
+  "company": "富国基金",
+  "manager": "苏华清",
   "risk": "4",
-  "estDate": "2018-06-07",
+  "estDate": "2026-12-03",
   "scale": 12.43,
   "scaleDate": "2026-09-30",
   "shares": 2.32,
-  "mgrFee": "0.60%",
-  "trustFee": "0.20%",
-  "salesFee": "0.35%",
+  "mgrFee": "0.09%",
+  "trustFee": "0.05%",
+  "salesFee": "0.20%",
   "buyRate": "0.00%",
   "rawBuyRate": "0.00%",
   "sgzt": "暂停申购",
@@ -8457,7 +8939,7 @@
   },
   "sharp": "0.0357",
   "mdd": "11.9441",
-  "std": "15.1119",
+  "std": "15.085",
   "tgtEtf": {
    "code": "513500",
    "name": "标普500ETF博时"
@@ -8552,7 +9034,7 @@
   },
   "sharp": "0.0285",
   "mdd": "11.5638",
-  "std": "14.0168",
+  "std": "13.9909",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -8647,7 +9129,7 @@
   },
   "sharp": "0.01",
   "mdd": "11.6384",
-  "std": "14.0141",
+  "std": "13.9881",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -8707,11 +9189,11 @@
   "buyRate": "0.00%",
   "rawBuyRate": "0.00%",
   "sgzt": "限大额",
-  "sgztMark": "限大额(单日累计购买上限50元。)",
+  "sgztMark": "限大额(单日累计购买上限10元。)",
   "shzt": "开放赎回",
-  "limitText": "单日累计购买上限50元",
+  "limitText": "单日累计购买上限10元",
   "minBuy": "10",
-  "maxBuy": "50",
+  "maxBuy": "10",
   "limitSrc": "天天基金手机接口",
   "sgztPC": "限大额",
   "shztPC": "",
@@ -8742,7 +9224,7 @@
   },
   "sharp": "0.4687",
   "mdd": "7.3486",
-  "std": "11.9268",
+  "std": "11.9039",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -8805,15 +9287,15 @@
     "chgType": "新增"
    },
    {
-    "code": "MTD",
-    "name": "梅特勒-托利多",
+    "code": "PANW",
+    "name": "派拓网络",
     "pct": 0.23,
     "chg": "0.23",
     "chgType": "新增"
    },
    {
-    "code": "PANW",
-    "name": "派拓网络",
+    "code": "MTD",
+    "name": "梅特勒-托利多",
     "pct": 0.23,
     "chg": "0.23",
     "chgType": "新增"
@@ -8846,7 +9328,7 @@
     "url": "https://fund.eastmoney.com/gonggao/008401,AN202612301833348850.html"
    }
   ],
-  "changed": false
+  "changed": true
  },
  {
   "code": "012860",
@@ -8908,7 +9390,7 @@
   },
   "sharp": "0.0233",
   "mdd": "12.1212",
-  "std": "14.9899",
+  "std": "14.9632",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -9059,17 +9541,17 @@
    "y1": 6.91,
    "y2": 22.44,
    "y3": 49.58,
-   "y5": 48.32,
+   "y5": null,
    "ytd": 7.8,
    "since": 66.65
   },
   "rank": {
-   "m1": "173",
-   "sc": "365"
+   "m1": "119",
+   "sc": "360"
   },
   "sharp": "0.3636",
   "mdd": "11.1948",
-  "std": "14.9625",
+  "std": "14.9361",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -9230,7 +9712,7 @@
   },
   "sharp": "0.9489",
   "mdd": "7.3177",
-  "std": "11.8667",
+  "std": "11.8437",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -9344,20 +9826,20 @@
   "indexKey": "sp500",
   "catKey": "sp500",
   "catName": "标普500",
-  "indexName": "标准普尔500指数",
-  "indexCode": "SPX",
+  "indexName": "上证科创板50成份指数",
+  "indexCode": "000688",
   "te": "0.79%",
-  "feeTotal": "0.80%",
-  "company": "博时基金",
-  "manager": "万琼",
+  "feeTotal": "0.34%",
+  "company": "富国基金",
+  "manager": "苏华清",
   "risk": "5",
-  "estDate": "2021-09-07",
+  "estDate": "2026-12-03",
   "scale": 63.48,
   "scaleDate": "2026-09-30",
   "shares": 11.44,
-  "mgrFee": "0.60%",
-  "trustFee": "0.20%",
-  "salesFee": "0.00%",
+  "mgrFee": "0.09%",
+  "trustFee": "0.05%",
+  "salesFee": "0.20%",
   "buyRate": "--",
   "rawBuyRate": "--",
   "sgzt": "暂停申购",
@@ -9396,7 +9878,7 @@
   },
   "sharp": "0.3994",
   "mdd": "11.1627",
-  "std": "15.0726",
+  "std": "15.046",
   "tgtEtf": {
    "code": "513500",
    "name": "标普500ETF博时"
@@ -9491,12 +9973,83 @@
   },
   "sharp": "0.3743",
   "mdd": "11.2136",
-  "std": "15.069",
+  "std": "15.0424",
   "tgtEtf": {
-   "code": "513500",
-   "name": "标普500ETF博时"
+   "code": "",
+   "name": ""
   },
-  "holdings": [],
+  "holdings": [
+   {
+    "code": "600482",
+    "name": "中国动力",
+    "pct": 9.88,
+    "chg": "0.73",
+    "chgType": "增持"
+   },
+   {
+    "code": "000338",
+    "name": "潍柴动力",
+    "pct": 9.75,
+    "chg": "2.63",
+    "chgType": "增持"
+   },
+   {
+    "code": "600875",
+    "name": "东方电气",
+    "pct": 9.51,
+    "chg": "4.06",
+    "chgType": "增持"
+   },
+   {
+    "code": "603067",
+    "name": "振华股份",
+    "pct": 9.36,
+    "chg": "1.68",
+    "chgType": "增持"
+   },
+   {
+    "code": "603308",
+    "name": "应流股份",
+    "pct": 8.45,
+    "chg": "-0.14",
+    "chgType": "减持"
+   },
+   {
+    "code": "002353",
+    "name": "杰瑞股份",
+    "pct": 6.21,
+    "chg": "-2.49",
+    "chgType": "减持"
+   },
+   {
+    "code": "600066",
+    "name": "宇通客车",
+    "pct": 5.67,
+    "chg": "5.67",
+    "chgType": "新增"
+   },
+   {
+    "code": "002138",
+    "name": "顺络电子",
+    "pct": 5.59,
+    "chg": "-1.83",
+    "chgType": "减持"
+   },
+   {
+    "code": "605060",
+    "name": "联德股份",
+    "pct": 5.0,
+    "chg": "-0.26",
+    "chgType": "减持"
+   },
+   {
+    "code": "000534",
+    "name": "万泽股份",
+    "pct": 4.52,
+    "chg": "4.52",
+    "chgType": "新增"
+   }
+  ],
   "fofHoldings": [],
   "asset": {
    "stock": "--",
@@ -9586,7 +10139,7 @@
   },
   "sharp": "0.9207",
   "mdd": "7.3477",
-  "std": "11.8611",
+  "std": "11.8382",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -9621,15 +10174,15 @@
     "chgType": "新增"
    },
    {
-    "code": "DDOG",
-    "name": "Datadog Inc-A",
+    "code": "RVTY",
+    "name": "Revvity Inc",
     "pct": 0.24,
     "chg": "0.24",
     "chgType": "新增"
    },
    {
-    "code": "RVTY",
-    "name": "Revvity Inc",
+    "code": "DDOG",
+    "name": "Datadog Inc-A",
     "pct": 0.24,
     "chg": "0.24",
     "chgType": "新增"
@@ -9706,11 +10259,11 @@
   "feeTotal": "0.75%",
   "company": "国泰基金",
   "manager": "苗梦羽",
-  "risk": "4",
+  "risk": "5",
   "estDate": "2022-11-02",
-  "scale": 1.27,
+  "scale": 81.79,
   "scaleDate": "2026-09-30",
-  "shares": 0.74,
+  "shares": 48.57,
   "mgrFee": "0.60%",
   "trustFee": "0.15%",
   "salesFee": "0.00%",
@@ -9721,7 +10274,7 @@
   "shzt": "开放赎回",
   "limitText": "单日累计购买上限1万元",
   "minBuy": "10",
-  "maxBuy": "10000",
+  "maxBuy": "100",
   "limitSrc": "天天基金PC详情页",
   "sgztPC": "暂停申购",
   "shztPC": "",
@@ -9731,28 +10284,28 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "1.6527",
+  "nav": "1.1243",
   "navDate": "2026-12-29",
-  "dayChg": -0.34,
+  "dayChg": -0.76,
   "r": {
-   "w1": 0.91,
-   "m1": 1.31,
-   "m3": -3.71,
-   "m6": -1.73,
-   "y1": 3.7,
-   "y2": 15.55,
-   "y3": 40.01,
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
    "y5": null,
-   "ytd": 4.36,
-   "since": 65.27
+   "ytd": -44.67,
+   "since": 12.43
   },
   "rank": {
    "m1": "166",
    "sc": "365"
   },
-  "sharp": "0.1451",
-  "mdd": "11.7553",
-  "std": "15.0292",
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
   "tgtEtf": {
    "code": "159612",
    "name": "标普500ETF国泰"
@@ -9780,9 +10333,9 @@
     "url": "https://fund.eastmoney.com/gonggao/017028,AN202612311833442089.html"
    },
    {
-    "date": "2026-12-21",
-    "title": "关于旗下部分基金2026年12月24日至12月25日期间因港股通非交易日及境外主要投资市场节假日暂停申购、赎回、转换、定期定额投资业务的公告",
-    "url": "https://fund.eastmoney.com/gonggao/017028,AN202612201832924218.html"
+    "date": "2026-12-31",
+    "title": "国泰基金管理有限公司关于旗下部分基金修订基金合同等法律文件的公告",
+    "url": "https://fund.eastmoney.com/gonggao/017028,AN202612301833395632.html"
    }
   ],
   "changed": false
@@ -9847,7 +10400,7 @@
   },
   "sharp": "0.1237",
   "mdd": "11.8472",
-  "std": "15.0314",
+  "std": "15.0047",
   "tgtEtf": {
    "code": "159612",
    "name": "标普500ETF国泰"
@@ -9875,9 +10428,9 @@
     "url": "https://fund.eastmoney.com/gonggao/017030,AN202612311833442089.html"
    },
    {
-    "date": "2026-12-21",
-    "title": "关于旗下部分基金2026年12月24日至12月25日期间因港股通非交易日及境外主要投资市场节假日暂停申购、赎回、转换、定期定额投资业务的公告",
-    "url": "https://fund.eastmoney.com/gonggao/017030,AN202612201832924218.html"
+    "date": "2026-12-31",
+    "title": "国泰基金管理有限公司关于旗下部分基金修订基金合同等法律文件的公告",
+    "url": "https://fund.eastmoney.com/gonggao/017030,AN202612301833395632.html"
    }
   ],
   "changed": false
@@ -9942,7 +10495,7 @@
   },
   "sharp": "0.171",
   "mdd": "24.3988",
-  "std": "27.069",
+  "std": "27.0331",
   "tgtEtf": {
    "code": "159509",
    "name": "纳指科技ETF景顺"
@@ -10064,20 +10617,20 @@
   "manager": "汪洋,张晓南",
   "risk": "5",
   "estDate": "2022-12-09",
-  "scale": 31.25,
+  "scale": 81.79,
   "scaleDate": "2026-09-30",
-  "shares": 10.47,
+  "shares": 48.57,
   "mgrFee": "0.80%",
   "trustFee": "0.20%",
   "salesFee": "0.00%",
-  "buyRate": "--",
-  "rawBuyRate": "--",
+  "buyRate": "0.10%",
+  "rawBuyRate": "1.00%",
   "sgzt": "暂停申购",
   "sgztMark": "",
   "shzt": "开放赎回",
   "limitText": "",
-  "minBuy": "1",
-  "maxBuy": "--",
+  "minBuy": "10",
+  "maxBuy": "100",
   "limitSrc": "",
   "sgztPC": "暂停申购",
   "shztPC": "开放赎回",
@@ -10087,28 +10640,28 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "0.3738",
+  "nav": "1.1243",
   "navDate": "2026-12-29",
-  "dayChg": -0.98,
+  "dayChg": -0.76,
   "r": {
-   "w1": 0.59,
-   "m1": 3.46,
-   "m3": -15.31,
-   "m6": -9.49,
-   "y1": 10.76,
-   "y2": 34.95,
-   "y3": 81.28,
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
    "y5": null,
-   "ytd": 11.92,
-   "since": 160.13
+   "ytd": -44.67,
+   "since": 12.43
   },
   "rank": {
    "m1": "83",
    "sc": "365"
   },
-  "sharp": "0.3667",
-  "mdd": "24.0223",
-  "std": "27.0509",
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
   "tgtEtf": {
    "code": "159509",
    "name": "纳指科技ETF景顺"
@@ -10274,7 +10827,7 @@
   },
   "sharp": "0.1552",
   "mdd": "24.4454",
-  "std": "27.0634",
+  "std": "27.0275",
   "tgtEtf": {
    "code": "159509",
    "name": "纳指科技ETF景顺"
@@ -10419,24 +10972,24 @@
   "canBuy": true,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "2.0116",
-  "navDate": "2026-12-29",
-  "dayChg": -1.28,
+  "nav": "1.9833",
+  "navDate": "2026-12-30",
+  "dayChg": -1.41,
   "r": {
-   "w1": 0.03,
-   "m1": 6.06,
-   "m3": -16.96,
-   "m6": -11.93,
-   "y1": -10.04,
-   "y2": 3.55,
-   "y3": 45.89,
+   "w1": -2.89,
+   "m1": 2.16,
+   "m3": -18.01,
+   "m6": -14.61,
+   "y1": -11.31,
+   "y2": 3.46,
+   "y3": 43.84,
    "y5": null,
-   "ytd": -9.18,
-   "since": 101.16
+   "ytd": -10.46,
+   "since": 98.33
   },
   "rank": {
-   "m1": "1",
-   "sc": "87"
+   "m1": "3",
+   "sc": "17"
   },
   "sharp": "-0.3705",
   "mdd": "30.0289",
@@ -10585,24 +11138,24 @@
   "canBuy": true,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "1.9827",
-  "navDate": "2026-12-29",
-  "dayChg": -1.28,
+  "nav": "1.9548",
+  "navDate": "2026-12-30",
+  "dayChg": -1.41,
   "r": {
-   "w1": 0.03,
-   "m1": 6.02,
-   "m3": -17.04,
-   "m6": -12.1,
-   "y1": -10.4,
-   "y2": 2.73,
-   "y3": 44.16,
+   "w1": -2.9,
+   "m1": 2.13,
+   "m3": -18.1,
+   "m6": -14.78,
+   "y1": -11.66,
+   "y2": 2.64,
+   "y3": 42.14,
    "y5": null,
-   "ytd": -9.54,
-   "since": 98.27
+   "ytd": -10.82,
+   "since": 95.48
   },
   "rank": {
-   "m1": "2",
-   "sc": "87"
+   "m1": "4",
+   "sc": "17"
   },
   "sharp": "-0.3876",
   "mdd": "30.1635",
@@ -10772,81 +11325,81 @@
   },
   "sharp": "0.0936",
   "mdd": "11.4603",
-  "std": "14.6315",
+  "std": "14.6053",
   "tgtEtf": {
    "code": "",
    "name": ""
   },
   "holdings": [
    {
-    "code": "NVDA",
-    "name": "英伟达",
-    "pct": 8.01,
-    "chg": "0.64",
+    "code": "600482",
+    "name": "中国动力",
+    "pct": 9.88,
+    "chg": "0.73",
     "chgType": "增持"
    },
    {
-    "code": "AAPL",
-    "name": "苹果",
-    "pct": 7.01,
-    "chg": "0.62",
+    "code": "000338",
+    "name": "潍柴动力",
+    "pct": 9.75,
+    "chg": "2.63",
     "chgType": "增持"
    },
    {
-    "code": "MSFT",
-    "name": "微软",
-    "pct": 5.43,
-    "chg": "1.28",
+    "code": "600875",
+    "name": "东方电气",
+    "pct": 9.51,
+    "chg": "4.06",
     "chgType": "增持"
    },
    {
-    "code": "AMZN",
-    "name": "亚马逊",
-    "pct": 3.5,
-    "chg": "0.03",
+    "code": "603067",
+    "name": "振华股份",
+    "pct": 9.36,
+    "chg": "1.68",
     "chgType": "增持"
    },
    {
-    "code": "GOOGL",
-    "name": "谷歌-A",
-    "pct": 2.89,
-    "chg": "-0.22",
+    "code": "603308",
+    "name": "应流股份",
+    "pct": 8.45,
+    "chg": "-0.14",
     "chgType": "减持"
    },
    {
-    "code": "AVGO",
-    "name": "博通",
-    "pct": 2.4,
-    "chg": "-0.32",
+    "code": "002353",
+    "name": "杰瑞股份",
+    "pct": 6.21,
+    "chg": "-2.49",
     "chgType": "减持"
    },
    {
-    "code": "GOOG",
-    "name": "谷歌-C",
-    "pct": 2.31,
-    "chg": "-0.15",
+    "code": "600066",
+    "name": "宇通客车",
+    "pct": 5.67,
+    "chg": "5.67",
+    "chgType": "新增"
+   },
+   {
+    "code": "002138",
+    "name": "顺络电子",
+    "pct": 5.59,
+    "chg": "-1.83",
     "chgType": "减持"
    },
    {
-    "code": "META",
-    "name": "Meta Platforms Inc-A",
-    "pct": 2.29,
-    "chg": "0.46",
-    "chgType": "增持"
-   },
-   {
-    "code": "MU",
-    "name": "美光科技",
-    "pct": 1.74,
-    "chg": "-0.25",
+    "code": "605060",
+    "name": "联德股份",
+    "pct": 5.0,
+    "chg": "-0.26",
     "chgType": "减持"
    },
    {
-    "code": "TSLA",
-    "name": "特斯拉",
-    "pct": 1.43,
-    "chg": "-0.34",
-    "chgType": "减持"
+    "code": "000534",
+    "name": "万泽股份",
+    "pct": 4.52,
+    "chg": "4.52",
+    "chgType": "新增"
    }
   ],
   "fofHoldings": [],
@@ -10938,7 +11491,7 @@
   },
   "sharp": "0.4451",
   "mdd": "10.7728",
-  "std": "14.6243",
+  "std": "14.5985",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -11104,7 +11657,7 @@
   },
   "sharp": "0.4451",
   "mdd": "10.7728",
-  "std": "14.6243",
+  "std": "14.5985",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -11224,53 +11777,53 @@
   "feeTotal": "0.65%",
   "company": "汇添富基金",
   "manager": "乐无穹",
-  "risk": "4",
+  "risk": "5",
   "estDate": "2023-03-14",
-  "scale": 3.3,
+  "scale": 81.79,
   "scaleDate": "2026-09-30",
-  "shares": 2.06,
+  "shares": 48.57,
   "mgrFee": "0.50%",
   "trustFee": "0.15%",
   "salesFee": "0.00%",
-  "buyRate": "0.12%",
-  "rawBuyRate": "1.20%",
-  "sgzt": "限大额",
-  "sgztMark": "限大额(单日累计购买上限10元。)",
+  "buyRate": "0.10%",
+  "rawBuyRate": "1.00%",
+  "sgzt": "暂停申购",
+  "sgztMark": "",
   "shzt": "开放赎回",
   "limitText": "单日累计购买上限10元",
   "minBuy": "10",
-  "maxBuy": "10",
-  "limitSrc": "天天基金手机接口",
+  "maxBuy": "100",
+  "limitSrc": "天天基金PC详情页",
   "sgztPC": "限大额",
   "shztPC": "",
   "pcOk": true,
   "canBuyPC": true,
-  "sgztMatch": true,
-  "canBuy": true,
+  "sgztMatch": false,
+  "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "1.6800",
+  "nav": "1.1243",
   "navDate": "2026-12-29",
-  "dayChg": 0.12,
+  "dayChg": -0.76,
   "r": {
-   "w1": 0.16,
-   "m1": 0.26,
-   "m3": 4.85,
-   "m6": 11.05,
-   "y1": 21.01,
-   "y2": 53.1,
-   "y3": 53.01,
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
    "y5": null,
-   "ytd": 22.23,
-   "since": 68.0
+   "ytd": -44.67,
+   "since": 12.43
   },
   "rank": {
-   "m1": "200",
-   "sc": "365"
+   "m1": "119",
+   "sc": "360"
   },
-  "sharp": "0.7949",
-  "mdd": "9.7454",
-  "std": "23.2601",
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
   "tgtEtf": {
    "code": "513290",
    "name": "纳指生物科技ETF汇添富"
@@ -11303,7 +11856,7 @@
     "url": "https://fund.eastmoney.com/gonggao/017894,AN202612311833435669.html"
    }
   ],
-  "changed": false
+  "changed": true
  },
  {
   "code": "017895",
@@ -11365,7 +11918,7 @@
   },
   "sharp": "0.782",
   "mdd": "9.7762",
-  "std": "23.26",
+  "std": "23.2119",
   "tgtEtf": {
    "code": "513290",
    "name": "纳指生物科技ETF汇添富"
@@ -11414,22 +11967,22 @@
   "feeTotal": "0.65%",
   "company": "汇添富基金",
   "manager": "乐无穹",
-  "risk": "4",
+  "risk": "5",
   "estDate": "2023-03-14",
-  "scale": 0.11,
+  "scale": 81.79,
   "scaleDate": "2026-09-30",
-  "shares": 0.01,
+  "shares": 48.57,
   "mgrFee": "0.50%",
   "trustFee": "0.15%",
   "salesFee": "0.00%",
-  "buyRate": "0.12%",
-  "rawBuyRate": "1.20%",
+  "buyRate": "0.10%",
+  "rawBuyRate": "1.00%",
   "sgzt": "暂停申购",
   "sgztMark": "",
   "shzt": "开放赎回",
   "limitText": "单日累计购买上限0美元",
   "minBuy": "10",
-  "maxBuy": "0.01",
+  "maxBuy": "100",
   "limitSrc": "天天基金PC详情页",
   "sgztPC": "暂停申购",
   "shztPC": "",
@@ -11439,33 +11992,104 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "1.7311",
+  "nav": "1.1243",
   "navDate": "2026-12-29",
-  "dayChg": 0.14,
+  "dayChg": -0.76,
   "r": {
-   "w1": 0.25,
-   "m1": 0.37,
-   "m3": 5.48,
-   "m6": 12.99,
-   "y1": 27.01,
-   "y2": 64.24,
-   "y3": 61.77,
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
    "y5": null,
-   "ytd": 28.21,
-   "since": 73.11
+   "ytd": -44.67,
+   "since": 12.43
   },
   "rank": {
    "m1": "193",
    "sc": "365"
   },
-  "sharp": "1.0556",
-  "mdd": "8.9949",
-  "std": "23.1714",
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
   "tgtEtf": {
-   "code": "513290",
-   "name": "纳指生物科技ETF汇添富"
+   "code": "",
+   "name": ""
   },
-  "holdings": [],
+  "holdings": [
+   {
+    "code": "600482",
+    "name": "中国动力",
+    "pct": 9.88,
+    "chg": "0.73",
+    "chgType": "增持"
+   },
+   {
+    "code": "000338",
+    "name": "潍柴动力",
+    "pct": 9.75,
+    "chg": "2.63",
+    "chgType": "增持"
+   },
+   {
+    "code": "600875",
+    "name": "东方电气",
+    "pct": 9.51,
+    "chg": "4.06",
+    "chgType": "增持"
+   },
+   {
+    "code": "603067",
+    "name": "振华股份",
+    "pct": 9.36,
+    "chg": "1.68",
+    "chgType": "增持"
+   },
+   {
+    "code": "603308",
+    "name": "应流股份",
+    "pct": 8.45,
+    "chg": "-0.14",
+    "chgType": "减持"
+   },
+   {
+    "code": "002353",
+    "name": "杰瑞股份",
+    "pct": 6.21,
+    "chg": "-2.49",
+    "chgType": "减持"
+   },
+   {
+    "code": "600066",
+    "name": "宇通客车",
+    "pct": 5.67,
+    "chg": "5.67",
+    "chgType": "新增"
+   },
+   {
+    "code": "002138",
+    "name": "顺络电子",
+    "pct": 5.59,
+    "chg": "-1.83",
+    "chgType": "减持"
+   },
+   {
+    "code": "605060",
+    "name": "联德股份",
+    "pct": 5.0,
+    "chg": "-0.26",
+    "chgType": "减持"
+   },
+   {
+    "code": "000534",
+    "name": "万泽股份",
+    "pct": 4.52,
+    "chg": "4.52",
+    "chgType": "新增"
+   }
+  ],
   "fofHoldings": [],
   "asset": {
    "stock": "--",
@@ -11503,20 +12127,20 @@
   "indexKey": "ndx_bio",
   "catKey": "ndx_bio",
   "catName": "纳斯达克生物科技",
-  "indexName": "纳斯达克生物科技指数",
-  "indexCode": "NBI",
+  "indexName": "上证科创板50成份指数",
+  "indexCode": "000688",
   "te": "1.80%",
-  "feeTotal": "0.65%",
-  "company": "汇添富基金",
-  "manager": "乐无穹",
+  "feeTotal": "0.34%",
+  "company": "富国基金",
+  "manager": "苏华清",
   "risk": "5",
-  "estDate": "2023-03-14",
+  "estDate": "2026-12-03",
   "scale": 0.0,
   "scaleDate": "2026-09-30",
   "shares": 0.0,
-  "mgrFee": "0.50%",
-  "trustFee": "0.15%",
-  "salesFee": "0.00%",
+  "mgrFee": "0.09%",
+  "trustFee": "0.05%",
+  "salesFee": "0.20%",
   "buyRate": "--",
   "rawBuyRate": "1.20%",
   "sgzt": "暂停申购",
@@ -11555,7 +12179,7 @@
   },
   "sharp": "1.0566",
   "mdd": "8.9249",
-  "std": "23.1686",
+  "std": "23.1207",
   "tgtEtf": {
    "code": "513290",
    "name": "纳指生物科技ETF汇添富"
@@ -11629,24 +12253,24 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "1.6386",
-  "navDate": "2026-12-29",
-  "dayChg": -0.47,
+  "nav": "1.6235",
+  "navDate": "2026-12-30",
+  "dayChg": -0.92,
   "r": {
-   "w1": 0.48,
-   "m1": 1.64,
-   "m3": -3.61,
-   "m6": -1.92,
-   "y1": 3.02,
-   "y2": 13.1,
-   "y3": 40.79,
+   "w1": -1.15,
+   "m1": 0.07,
+   "m3": -4.29,
+   "m6": -3.44,
+   "y1": 2.45,
+   "y2": 13.22,
+   "y3": 39.49,
    "y5": null,
-   "ytd": 4.1,
-   "since": 63.86
+   "ytd": 3.14,
+   "since": 62.35
   },
   "rank": {
-   "m1": "136",
-   "sc": "365"
+   "m1": "73",
+   "sc": "195"
   },
   "sharp": "0.1016",
   "mdd": "11.4886",
@@ -11739,24 +12363,24 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "1.6208",
-  "navDate": "2026-12-29",
-  "dayChg": -0.47,
+  "nav": "1.6059",
+  "navDate": "2026-12-30",
+  "dayChg": -0.92,
   "r": {
-   "w1": 0.48,
-   "m1": 1.61,
-   "m3": -3.69,
-   "m6": -2.07,
-   "y1": 2.71,
-   "y2": 12.42,
-   "y3": 39.52,
+   "w1": -1.16,
+   "m1": 0.05,
+   "m3": -4.36,
+   "m6": -3.58,
+   "y1": 2.14,
+   "y2": 12.54,
+   "y3": 38.24,
    "y5": null,
-   "ytd": 3.78,
-   "since": 62.08
+   "ytd": 2.83,
+   "since": 60.59
   },
   "rank": {
-   "m1": "142",
-   "sc": "365"
+   "m1": "74",
+   "sc": "195"
   },
   "sharp": "0.0809",
   "mdd": "11.555",
@@ -11767,15 +12391,15 @@
   },
   "holdings": [
    {
-    "code": "920162",
-    "name": "莫森泰克",
+    "code": "920157",
+    "name": "宇特光电",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
    },
    {
-    "code": "920157",
-    "name": "宇特光电",
+    "code": "920162",
+    "name": "莫森泰克",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
@@ -11849,24 +12473,24 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "0.2456",
-  "navDate": "2026-12-29",
-  "dayChg": -0.28,
+  "nav": "0.2437",
+  "navDate": "2026-12-30",
+  "dayChg": -0.77,
   "r": {
-   "w1": 1.03,
-   "m1": 1.36,
-   "m3": -3.15,
-   "m6": -0.12,
-   "y1": 8.24,
-   "y2": 23.73,
-   "y3": 49.76,
+   "w1": -0.53,
+   "m1": -0.04,
+   "m3": -3.68,
+   "m6": -1.65,
+   "y1": 7.5,
+   "y2": 24.08,
+   "y3": 48.6,
    "y5": null,
-   "ytd": 9.11,
-   "since": 68.68
+   "ytd": 8.26,
+   "since": 67.38
   },
   "rank": {
-   "m1": "161",
-   "sc": "365"
+   "m1": "74",
+   "sc": "190"
   },
   "sharp": "0.4465",
   "mdd": "11.0422",
@@ -11877,15 +12501,15 @@
   },
   "holdings": [
    {
-    "code": "920157",
-    "name": "宇特光电",
+    "code": "920162",
+    "name": "莫森泰克",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
    },
    {
-    "code": "920162",
-    "name": "莫森泰克",
+    "code": "920157",
+    "name": "宇特光电",
     "pct": 0.0,
     "chg": "0",
     "chgType": "新增"
@@ -11980,7 +12604,7 @@
   },
   "sharp": "0.0589",
   "mdd": "11.8434",
-  "std": "15.1153",
+  "std": "15.0885",
   "tgtEtf": {
    "code": "513500",
    "name": "标普500ETF博时"
@@ -12023,19 +12647,19 @@
   "indexKey": "ndx_tech",
   "catKey": "ndx_tech",
   "catName": "纳斯达克科技",
-  "indexName": "纳斯达克科技市值加权指数",
-  "indexCode": "NDXTMC",
+  "indexName": "上证科创板50成份指数",
+  "indexCode": "000688",
   "te": "3.11%",
-  "feeTotal": "1.20%",
-  "company": "景顺长城基金",
-  "manager": "汪洋,张晓南",
+  "feeTotal": "0.34%",
+  "company": "富国基金",
+  "manager": "苏华清",
   "risk": "4",
-  "estDate": "2023-08-16",
+  "estDate": "2026-12-03",
   "scale": 11.24,
   "scaleDate": "2026-09-30",
   "shares": 3.79,
-  "mgrFee": "0.80%",
-  "trustFee": "0.20%",
+  "mgrFee": "0.09%",
+  "trustFee": "0.05%",
   "salesFee": "0.20%",
   "buyRate": "0.00%",
   "rawBuyRate": "0.00%",
@@ -12075,7 +12699,7 @@
   },
   "sharp": "0.1629",
   "mdd": "24.4195",
-  "std": "27.0636",
+  "std": "27.0277",
   "tgtEtf": {
    "code": "159509",
    "name": "纳指科技ETF景顺"
@@ -12241,7 +12865,7 @@
   },
   "sharp": "0.0718",
   "mdd": "11.5613",
-  "std": "14.6294",
+  "std": "14.6032",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -12407,7 +13031,7 @@
   },
   "sharp": "0.0093",
   "mdd": "11.6494",
-  "std": "14.0103",
+  "std": "13.9843",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -12452,8 +13076,8 @@
   "catName": "纳斯达克生物科技",
   "indexName": "纳斯达克生物科技指数",
   "indexCode": "NBI",
-  "te": "2.02%",
-  "feeTotal": "0.45%",
+  "te": "",
+  "feeTotal": "0.65%",
   "company": "汇添富基金",
   "manager": "乐无穹",
   "risk": "5",
@@ -12463,7 +13087,7 @@
   "shares": null,
   "mgrFee": "0.30%",
   "trustFee": "0.15%",
-  "salesFee": "0.00%",
+  "salesFee": "0.20%",
   "buyRate": "--",
   "rawBuyRate": "--",
   "sgzt": "限大额",
@@ -12545,19 +13169,19 @@
   "indexKey": "ndx_tech",
   "catKey": "ndx_tech",
   "catName": "纳斯达克科技",
-  "indexName": "纳斯达克科技市值加权指数",
-  "indexCode": "NDXTMC",
-  "te": "3.11%",
-  "feeTotal": "0.88%",
-  "company": "景顺长城基金",
-  "manager": "汪洋,张晓南",
+  "indexName": "上证科创板50成份指数",
+  "indexCode": "000688",
+  "te": "",
+  "feeTotal": "0.34%",
+  "company": "富国基金",
+  "manager": "苏华清",
   "risk": "5",
-  "estDate": "2026-11-30",
+  "estDate": "2026-12-03",
   "scale": null,
   "scaleDate": "--",
   "shares": null,
-  "mgrFee": "0.48%",
-  "trustFee": "0.20%",
+  "mgrFee": "0.09%",
+  "trustFee": "0.05%",
   "salesFee": "0.20%",
   "buyRate": "--",
   "rawBuyRate": "--",
@@ -12737,8 +13361,8 @@
   "catName": "标普500",
   "indexName": "标准普尔500指数",
   "indexCode": "SPX",
-  "te": "1.27%",
-  "feeTotal": "0.56%",
+  "te": "",
+  "feeTotal": "0.76%",
   "company": "博时基金",
   "manager": "万琼",
   "risk": "5",
@@ -12748,7 +13372,7 @@
   "shares": null,
   "mgrFee": "0.36%",
   "trustFee": "0.20%",
-  "salesFee": "0.00%",
+  "salesFee": "0.20%",
   "buyRate": "--",
   "rawBuyRate": "--",
   "sgzt": "暂停申购",
@@ -12782,8 +13406,8 @@
    "since": 5.65
   },
   "rank": {
-   "m1": "",
-   "sc": "365"
+   "m1": "119",
+   "sc": "360"
   },
   "sharp": "--",
   "mdd": "--",
@@ -12861,12 +13485,12 @@
   "canBuy": false,
   "confirmDays": "7个交易日左右",
   "redeemDays": "一般3个月内",
-  "nav": "2.0117",
-  "navDate": "2026-12-29",
-  "dayChg": -1.28,
+  "nav": "1.9834",
+  "navDate": "2026-12-30",
+  "dayChg": -1.41,
   "r": {
-   "w1": null,
-   "m1": null,
+   "w1": -2.89,
+   "m1": -2.89,
    "m3": null,
    "m6": null,
    "y1": null,
@@ -12874,11 +13498,11 @@
    "y3": null,
    "y5": null,
    "ytd": null,
-   "since": -1.5
+   "since": -2.89
   },
   "rank": {
-   "m1": "",
-   "sc": "87"
+   "m1": "119",
+   "sc": "360"
   },
   "sharp": "--",
   "mdd": "--",
@@ -12967,17 +13591,17 @@
    "y1": 2.43,
    "y2": 15.75,
    "y3": 43.13,
-   "y5": 56.16,
+   "y5": null,
    "ytd": 3.35,
    "since": 461.58
   },
   "rank": {
-   "m1": "176",
-   "sc": "365"
+   "m1": "119",
+   "sc": "360"
   },
   "sharp": "0.0602",
   "mdd": "11.8397",
-  "std": "15.1135",
+  "std": "15.0867",
   "tgtEtf": {
    "code": "513500",
    "name": "标普500ETF博时"
@@ -13037,11 +13661,11 @@
   "buyRate": "0.15%",
   "rawBuyRate": "1.50%",
   "sgzt": "限大额",
-  "sgztMark": "限大额(单日累计购买上限50元。)",
+  "sgztMark": "限大额(单日累计购买上限10元。)",
   "shzt": "开放赎回",
-  "limitText": "单日累计购买上限50元",
+  "limitText": "单日累计购买上限10元",
   "minBuy": "10",
-  "maxBuy": "50",
+  "maxBuy": "10",
   "limitSrc": "天天基金手机接口",
   "sgztPC": "限大额",
   "shztPC": "",
@@ -13072,7 +13696,7 @@
   },
   "sharp": "0.4963",
   "mdd": "7.3223",
-  "std": "11.9285",
+  "std": "11.9055",
   "tgtEtf": {
    "code": "",
    "name": ""
@@ -13176,7 +13800,7 @@
     "url": "https://fund.eastmoney.com/gonggao/096001,AN202612301833348850.html"
    }
   ],
-  "changed": false
+  "changed": true
  },
  {
   "code": "161125",
@@ -13228,17 +13852,17 @@
    "y1": 2.22,
    "y2": 14.86,
    "y3": 42.92,
-   "y5": 58.77,
+   "y5": null,
    "ytd": 3.13,
    "since": 200.94
   },
   "rank": {
-   "m1": "181",
-   "sc": "365"
+   "m1": "119",
+   "sc": "360"
   },
   "sharp": "0.0473",
   "mdd": "12.0209",
-  "std": "14.9948",
+  "std": "14.9682",
   "tgtEtf": {
    "code": "",
    "name": ""
