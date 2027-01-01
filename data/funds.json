@@ -329,7 +329,7 @@
     "url": "https://fund.eastmoney.com/gonggao/000834,AN202612311833422407.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "003722",
@@ -656,7 +656,7 @@
     "url": "https://fund.eastmoney.com/gonggao/006479,AN202612311833422411.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "006480",
@@ -822,7 +822,7 @@
     "url": "https://fund.eastmoney.com/gonggao/006480,AN202612311833422411.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "008971",
@@ -988,7 +988,7 @@
     "url": "https://fund.eastmoney.com/gonggao/008971,AN202612311833422407.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "012751",
@@ -1154,7 +1154,7 @@
     "url": "https://fund.eastmoney.com/gonggao/012751,AN202612291833273883.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "012752",
@@ -1320,7 +1320,7 @@
     "url": "https://fund.eastmoney.com/gonggao/012752,AN202612291833273883.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "012753",
@@ -3302,7 +3302,7 @@
     "url": "https://fund.eastmoney.com/gonggao/016452,AN202612301833346779.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "016453",
@@ -3468,7 +3468,7 @@
     "url": "https://fund.eastmoney.com/gonggao/016453,AN202612301833347399.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "016532",
@@ -6124,7 +6124,7 @@
     "url": "https://fund.eastmoney.com/gonggao/019442,AN202612311833441303.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "019524",
@@ -6290,7 +6290,7 @@
     "url": "https://fund.eastmoney.com/gonggao/019524,AN202612301833383237.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "019525",
@@ -6456,7 +6456,7 @@
     "url": "https://fund.eastmoney.com/gonggao/019525,AN202612301833383237.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "019547",
@@ -7132,7 +7132,7 @@
   "catName": "纳斯达克100",
   "indexName": "上证科创板50成份指数",
   "indexCode": "000688",
-  "te": "1.87%",
+  "te": "",
   "feeTotal": "0.34%",
   "company": "富国基金",
   "manager": "苏华清",
@@ -7286,7 +7286,7 @@
     "url": "https://fund.eastmoney.com/gonggao/019738,AN202612311833444964.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "019739",
@@ -7298,7 +7298,7 @@
   "catName": "纳斯达克100",
   "indexName": "上证科创板50成份指数",
   "indexCode": "000688",
-  "te": "1.87%",
+  "te": "",
   "feeTotal": "0.34%",
   "company": "富国基金",
   "manager": "苏华清",
@@ -7452,7 +7452,7 @@
     "url": "https://fund.eastmoney.com/gonggao/019739,AN202612311833444964.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "021000",
@@ -7618,7 +7618,7 @@
     "url": "https://fund.eastmoney.com/gonggao/021000,AN202612301833347399.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "021773",
@@ -7950,7 +7950,7 @@
     "url": "https://fund.eastmoney.com/gonggao/021778,AN202612311833422411.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "021838",
@@ -8614,7 +8614,7 @@
     "url": "https://fund.eastmoney.com/gonggao/023422,AN202612291833273883.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "024237",
@@ -8792,7 +8792,7 @@
   "catName": "纳斯达克100",
   "indexName": "上证科创板50成份指数",
   "indexCode": "000688",
-  "te": "1.62%",
+  "te": "",
   "feeTotal": "0.34%",
   "company": "富国基金",
   "manager": "苏华清",
@@ -8958,7 +8958,7 @@
   "catName": "纳斯达克100",
   "indexName": "上证科创板50成份指数",
   "indexCode": "000688",
-  "te": "1.63%",
+  "te": "",
   "feeTotal": "0.34%",
   "company": "富国基金",
   "manager": "苏华清",
@@ -9112,7 +9112,7 @@
     "url": "https://fund.eastmoney.com/gonggao/030178,AN202612291833292117.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "030574",
@@ -9124,7 +9124,7 @@
   "catName": "纳斯达克100",
   "indexName": "上证科创板50成份指数",
   "indexCode": "000688",
-  "te": "1.76%",
+  "te": "",
   "feeTotal": "0.34%",
   "company": "富国基金",
   "manager": "苏华清",
@@ -9290,7 +9290,7 @@
   "catName": "纳斯达克100",
   "indexName": "上证科创板50成份指数",
   "indexCode": "000688",
-  "te": "0.99%",
+  "te": "",
   "feeTotal": "0.34%",
   "company": "富国基金",
   "manager": "苏华清",
@@ -9456,7 +9456,7 @@
   "catName": "纳斯达克100",
   "indexName": "上证科创板50成份指数",
   "indexCode": "000688",
-  "te": "1.00%",
+  "te": "",
   "feeTotal": "0.34%",
   "company": "富国基金",
   "manager": "苏华清",
@@ -9622,7 +9622,7 @@
   "catName": "纳斯达克100",
   "indexName": "上证科创板50成份指数",
   "indexCode": "000688",
-  "te": "2.32%",
+  "te": "",
   "feeTotal": "0.34%",
   "company": "富国基金",
   "manager": "苏华清",
@@ -9788,7 +9788,7 @@
   "catName": "纳斯达克100",
   "indexName": "上证科创板50成份指数",
   "indexCode": "000688",
-  "te": "2.29%",
+  "te": "",
   "feeTotal": "0.34%",
   "company": "富国基金",
   "manager": "苏华清",
@@ -9942,7 +9942,7 @@
     "url": "https://fund.eastmoney.com/gonggao/031256,AN202612311833441303.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "031611",
@@ -9954,7 +9954,7 @@
   "catName": "纳斯达克100",
   "indexName": "上证科创板50成份指数",
   "indexCode": "000688",
-  "te": "2.05%",
+  "te": "",
   "feeTotal": "0.34%",
   "company": "富国基金",
   "manager": "苏华清",
@@ -10120,7 +10120,7 @@
   "catName": "纳斯达克100",
   "indexName": "上证科创板50成份指数",
   "indexCode": "000688",
-  "te": "1.51%",
+  "te": "",
   "feeTotal": "0.34%",
   "company": "富国基金",
   "manager": "苏华清",
@@ -10274,7 +10274,7 @@
     "url": "https://fund.eastmoney.com/gonggao/032025,AN202612301833347399.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "032048",
@@ -10286,7 +10286,7 @@
   "catName": "纳斯达克100",
   "indexName": "上证科创板50成份指数",
   "indexCode": "000688",
-  "te": "1.70%",
+  "te": "",
   "feeTotal": "0.34%",
   "company": "富国基金",
   "manager": "苏华清",
@@ -10440,7 +10440,173 @@
     "url": "https://fund.eastmoney.com/gonggao/032048,AN202612311833413960.html"
    }
   ],
-  "changed": true
+  "changed": false
+ },
+ {
+  "code": "033391",
+  "name": "大成纳斯达克100ETF联接(QDII)T",
+  "ftype": "",
+  "currency": "人民币",
+  "indexKey": "ndx100",
+  "catKey": "ndx100",
+  "catName": "纳斯达克100",
+  "indexName": "上证科创板50成份指数",
+  "indexCode": "000688",
+  "te": "",
+  "feeTotal": "0.34%",
+  "company": "富国基金",
+  "manager": "苏华清",
+  "risk": "5",
+  "estDate": "2026-12-03",
+  "scale": 81.79,
+  "scaleDate": "2026-09-30",
+  "shares": 48.57,
+  "mgrFee": "0.09%",
+  "trustFee": "0.05%",
+  "salesFee": "0.20%",
+  "buyRate": "0.10%",
+  "rawBuyRate": "1.00%",
+  "sgzt": "暂停申购",
+  "sgztMark": "",
+  "shzt": "开放赎回",
+  "limitText": "单日累计购买上限100元",
+  "minBuy": "10",
+  "maxBuy": "100",
+  "limitSrc": "天天基金手机接口（MAXSG）",
+  "sgztPC": "",
+  "shztPC": "",
+  "pcOk": true,
+  "canBuyPC": false,
+  "sgztMatch": true,
+  "canBuy": false,
+  "confirmDays": "7个交易日左右",
+  "redeemDays": "一般3个月内",
+  "nav": "1.1243",
+  "navDate": "2026-12-29",
+  "dayChg": -0.76,
+  "r": {
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
+   "y5": null,
+   "ytd": -44.67,
+   "since": 12.43
+  },
+  "rank": {
+   "m1": "119",
+   "sc": "360"
+  },
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
+  "tgtEtf": {
+   "code": "",
+   "name": ""
+  },
+  "holdings": [
+   {
+    "code": "600482",
+    "name": "中国动力",
+    "pct": 9.88,
+    "chg": "0.73",
+    "chgType": "增持"
+   },
+   {
+    "code": "000338",
+    "name": "潍柴动力",
+    "pct": 9.75,
+    "chg": "2.63",
+    "chgType": "增持"
+   },
+   {
+    "code": "600875",
+    "name": "东方电气",
+    "pct": 9.51,
+    "chg": "4.06",
+    "chgType": "增持"
+   },
+   {
+    "code": "603067",
+    "name": "振华股份",
+    "pct": 9.36,
+    "chg": "1.68",
+    "chgType": "增持"
+   },
+   {
+    "code": "603308",
+    "name": "应流股份",
+    "pct": 8.45,
+    "chg": "-0.14",
+    "chgType": "减持"
+   },
+   {
+    "code": "002353",
+    "name": "杰瑞股份",
+    "pct": 6.21,
+    "chg": "-2.49",
+    "chgType": "减持"
+   },
+   {
+    "code": "600066",
+    "name": "宇通客车",
+    "pct": 5.67,
+    "chg": "5.67",
+    "chgType": "新增"
+   },
+   {
+    "code": "002138",
+    "name": "顺络电子",
+    "pct": 5.59,
+    "chg": "-1.83",
+    "chgType": "减持"
+   },
+   {
+    "code": "605060",
+    "name": "联德股份",
+    "pct": 5.0,
+    "chg": "-0.26",
+    "chgType": "减持"
+   },
+   {
+    "code": "000534",
+    "name": "万泽股份",
+    "pct": 4.52,
+    "chg": "4.52",
+    "chgType": "新增"
+   }
+  ],
+  "fofHoldings": [],
+  "asset": {
+   "stock": "",
+   "bond": "",
+   "cash": "",
+   "fund": "",
+   "other": "",
+   "net": "",
+   "date": ""
+  },
+  "notices": [
+   {
+    "date": "2027-01-01",
+    "title": "大成纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)更新招募说明书",
+    "url": "https://fund.eastmoney.com/gonggao/033391,AN202701011833544191.html"
+   },
+   {
+    "date": "2027-01-01",
+    "title": "大成纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)(T类份额)基金产品资料概要更新",
+    "url": "https://fund.eastmoney.com/gonggao/033391,AN202701011833542789.html"
+   },
+   {
+    "date": "2026-12-31",
+    "title": "关于大成纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)调整大额申购(含定期定额申购)的公告",
+    "url": "https://fund.eastmoney.com/gonggao/033391,AN202612311833422407.html"
+   }
+  ],
+  "changed": false
  },
  {
   "code": "040046",
@@ -11104,7 +11270,7 @@
     "url": "https://fund.eastmoney.com/gonggao/160213,AN202701011833533275.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "161130",
@@ -11431,7 +11597,7 @@
     "url": "https://fund.eastmoney.com/gonggao/270042,AN202612311833435778.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "539001",
@@ -11597,7 +11763,7 @@
     "url": "https://fund.eastmoney.com/gonggao/539001,AN202612291833273883.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "003718",
@@ -12422,7 +12588,7 @@
     "url": "https://fund.eastmoney.com/gonggao/008401,AN202612311833420604.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "012860",
@@ -12910,7 +13076,7 @@
     "url": "https://fund.eastmoney.com/gonggao/013404,AN202612311833420604.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "013425",
@@ -13408,7 +13574,7 @@
     "url": "https://fund.eastmoney.com/gonggao/015545,AN202612311833420604.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "017028",
@@ -13570,8 +13736,8 @@
    },
    {
     "date": "2026-12-31",
-    "title": "国泰标普500交易型开放式指数证券投资基金发起式联接基金(QDII)更新招募说明书(2027年第一号)",
-    "url": "https://fund.eastmoney.com/gonggao/017028,AN202701011833533166.html"
+    "title": "国泰标普500交易型开放式指数证券投资基金发起式联接基金(QDII)基金合同",
+    "url": "https://fund.eastmoney.com/gonggao/017028,AN202612311833442913.html"
    }
   ],
   "changed": false
@@ -13736,8 +13902,8 @@
    },
    {
     "date": "2026-12-31",
-    "title": "国泰标普500交易型开放式指数证券投资基金发起式联接基金(QDII)更新招募说明书(2027年第一号)",
-    "url": "https://fund.eastmoney.com/gonggao/017030,AN202701011833533166.html"
+    "title": "国泰标普500交易型开放式指数证券投资基金发起式联接基金(QDII)基金合同",
+    "url": "https://fund.eastmoney.com/gonggao/017030,AN202612311833442913.html"
    }
   ],
   "changed": false
@@ -14404,7 +14570,7 @@
     "url": "https://fund.eastmoney.com/gonggao/017436,AN202612311833434901.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "017437",
@@ -14570,7 +14736,7 @@
     "url": "https://fund.eastmoney.com/gonggao/017437,AN202612311833434901.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "017641",
@@ -15400,7 +15566,7 @@
     "url": "https://fund.eastmoney.com/gonggao/017895,AN202612311833435669.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "017951",
@@ -16894,7 +17060,7 @@
     "url": "https://fund.eastmoney.com/gonggao/022523,AN202612291833292177.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "030547",
@@ -16906,7 +17072,7 @@
   "catName": "纳斯达克生物科技",
   "indexName": "上证科创板50成份指数",
   "indexCode": "000688",
-  "te": "2.02%",
+  "te": "",
   "feeTotal": "0.34%",
   "company": "富国基金",
   "manager": "苏华清",
@@ -17060,7 +17226,7 @@
     "url": "https://fund.eastmoney.com/gonggao/030547,AN202612311833435669.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "030815",
@@ -17072,7 +17238,7 @@
   "catName": "纳斯达克科技",
   "indexName": "上证科创板50成份指数",
   "indexCode": "000688",
-  "te": "3.11%",
+  "te": "",
   "feeTotal": "0.34%",
   "company": "富国基金",
   "manager": "苏华清",
@@ -17392,7 +17558,7 @@
     "url": "https://fund.eastmoney.com/gonggao/031530,AN202612291833292177.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "031837",
@@ -17404,7 +17570,7 @@
   "catName": "标普500",
   "indexName": "上证科创板50成份指数",
   "indexCode": "000688",
-  "te": "1.28%",
+  "te": "",
   "feeTotal": "0.34%",
   "company": "富国基金",
   "manager": "苏华清",
@@ -17724,7 +17890,173 @@
     "url": "https://fund.eastmoney.com/gonggao/032204,AN202612311833434901.html"
    }
   ],
-  "changed": true
+  "changed": false
+ },
+ {
+  "code": "033396",
+  "name": "大成标普500等权重指数(QDII)T人民币",
+  "ftype": "",
+  "currency": "人民币",
+  "indexKey": "sp500_ew",
+  "catKey": "sp500_ew",
+  "catName": "标普500等权重",
+  "indexName": "上证科创板50成份指数（等权重）",
+  "indexCode": "000688",
+  "te": "",
+  "feeTotal": "0.34%",
+  "company": "富国基金",
+  "manager": "苏华清",
+  "risk": "5",
+  "estDate": "2026-12-03",
+  "scale": 81.79,
+  "scaleDate": "2026-09-30",
+  "shares": 48.57,
+  "mgrFee": "0.09%",
+  "trustFee": "0.05%",
+  "salesFee": "0.20%",
+  "buyRate": "0.10%",
+  "rawBuyRate": "1.00%",
+  "sgzt": "暂停申购",
+  "sgztMark": "",
+  "shzt": "开放赎回",
+  "limitText": "单日累计购买上限100元",
+  "minBuy": "10",
+  "maxBuy": "100",
+  "limitSrc": "天天基金手机接口（MAXSG）",
+  "sgztPC": "",
+  "shztPC": "",
+  "pcOk": true,
+  "canBuyPC": false,
+  "sgztMatch": true,
+  "canBuy": false,
+  "confirmDays": "7个交易日左右",
+  "redeemDays": "一般3个月内",
+  "nav": "1.1243",
+  "navDate": "2026-12-29",
+  "dayChg": -0.76,
+  "r": {
+   "w1": -0.42,
+   "m1": 0.27,
+   "m3": -33.13,
+   "m6": -30.52,
+   "y1": -47.21,
+   "y2": 26.0,
+   "y3": 47.53,
+   "y5": null,
+   "ytd": -44.67,
+   "since": 12.43
+  },
+  "rank": {
+   "m1": "119",
+   "sc": "360"
+  },
+  "sharp": "-0.7794",
+  "mdd": "68.2509",
+  "std": "59.263",
+  "tgtEtf": {
+   "code": "",
+   "name": ""
+  },
+  "holdings": [
+   {
+    "code": "600482",
+    "name": "中国动力",
+    "pct": 9.88,
+    "chg": "0.73",
+    "chgType": "增持"
+   },
+   {
+    "code": "000338",
+    "name": "潍柴动力",
+    "pct": 9.75,
+    "chg": "2.63",
+    "chgType": "增持"
+   },
+   {
+    "code": "600875",
+    "name": "东方电气",
+    "pct": 9.51,
+    "chg": "4.06",
+    "chgType": "增持"
+   },
+   {
+    "code": "603067",
+    "name": "振华股份",
+    "pct": 9.36,
+    "chg": "1.68",
+    "chgType": "增持"
+   },
+   {
+    "code": "603308",
+    "name": "应流股份",
+    "pct": 8.45,
+    "chg": "-0.14",
+    "chgType": "减持"
+   },
+   {
+    "code": "002353",
+    "name": "杰瑞股份",
+    "pct": 6.21,
+    "chg": "-2.49",
+    "chgType": "减持"
+   },
+   {
+    "code": "600066",
+    "name": "宇通客车",
+    "pct": 5.67,
+    "chg": "5.67",
+    "chgType": "新增"
+   },
+   {
+    "code": "002138",
+    "name": "顺络电子",
+    "pct": 5.59,
+    "chg": "-1.83",
+    "chgType": "减持"
+   },
+   {
+    "code": "605060",
+    "name": "联德股份",
+    "pct": 5.0,
+    "chg": "-0.26",
+    "chgType": "减持"
+   },
+   {
+    "code": "000534",
+    "name": "万泽股份",
+    "pct": 4.52,
+    "chg": "4.52",
+    "chgType": "新增"
+   }
+  ],
+  "fofHoldings": [],
+  "asset": {
+   "stock": "",
+   "bond": "",
+   "cash": "",
+   "fund": "",
+   "other": "",
+   "net": "",
+   "date": ""
+  },
+  "notices": [
+   {
+    "date": "2027-01-01",
+    "title": "大成标普500等权重指数证券投资基金更新招募说明书",
+    "url": "https://fund.eastmoney.com/gonggao/033396,AN202701011833548467.html"
+   },
+   {
+    "date": "2027-01-01",
+    "title": "大成标普500等权重指数证券投资基金(人民币T类份额)基金产品资料概要更新",
+    "url": "https://fund.eastmoney.com/gonggao/033396,AN202701011833542362.html"
+   },
+   {
+    "date": "2026-12-31",
+    "title": "关于大成标普500等权重指数证券投资基金调整大额申购(含定期定额申购)的公告",
+    "url": "https://fund.eastmoney.com/gonggao/033396,AN202612311833420604.html"
+   }
+  ],
+  "changed": false
  },
  {
   "code": "050025",
@@ -18056,7 +18388,7 @@
     "url": "https://fund.eastmoney.com/gonggao/096001,AN202612311833420604.html"
    }
   ],
-  "changed": true
+  "changed": false
  },
  {
   "code": "161125",
